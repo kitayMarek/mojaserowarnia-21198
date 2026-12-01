@@ -89,8 +89,8 @@
       "zrodlo": "ISAP Sejmu (Dz.U. 2022 poz. 1971, Dz.U. 2015 poz. 1703, tekst jednolity Dz.U. 2026 poz. 1399), Ministerstwo Finansów, ARiMR",
       "rodzaj": "recznie",
       "co_ile_dni": 90,
-      "ostatnio_z": { "url": "https://mojaserowarnia.pl/dane/prawo-rhd.json", "pole": "stan_prawny_na" },
-      "jak": "porównać src/pages/RHD.tsx i public/prawo/rhd.html z tekstami aktów, poprawić obie warstwy i „Ostatnią zmianę treści” w mirrorze, potem `python scripts/gen-dane-prawo.py` (bierze z niej stan_prawny_na) i wdrożenie. Też w pierwszym tygodniu stycznia i po sygnale huba o zmianie aktu",
+      "ostatnio": "2026-11-11",
+      "jak": "porównać src/pages/RHD.tsx i public/prawo/rhd.html z tekstami aktów, poprawić obie warstwy i „Ostatnią zmianę treści” w mirrorze, potem `python scripts/gen-dane-prawo.py` (bierze z niej stan_prawny_na) i wdrożenie. Też w pierwszym tygodniu stycznia i po sygnale huba o zmianie aktu. Data to pełny przegląd z tekstami aktów, nie każda drobna zmiana treści",
       "opiekun": "Serowarnia Główna"
     },
     {
@@ -263,21 +263,12 @@
       "opiekun": "Serowarnia Główna"
     },
     {
-      "id": "termin-wni-2026",
-      "co": "Termin WNI z 18.06.2026 w ramce „Uwaga (2026)” na stronie RHD (RHD.tsx i prawo/rhd.html): minął, a tekst dalej go podaje",
-      "zrodlo": "ARiMR",
-      "rodzaj": "fakt",
-      "wazne_do": "2026-06-18",
-      "jak": "przepisać ramkę na stan po terminie albo ją zdjąć; React i mirror razem, potem `python scripts/gen-dane-prawo.py`",
-      "opiekun": "Serowarnia Główna"
-    },
-    {
       "id": "dotacja-rhd-nabor",
-      "co": "Dotacja na RHD: nabór 1.10 do 2.11.2026 (86,156 mln zł) i zdanie „kolejny nie jest ogłoszony” w ok. 12 miejscach (stan na 3.11.2026)",
+      "co": "Dotacja na RHD: nabór 1.10 do 2.11.2026 (86,156 mln zł) i zdanie „kolejny nie jest ogłoszony” w ok. 12 miejscach (stan na 1.12.2026)",
       "zrodlo": "ARiMR, interwencja I.10.6.1 (zarządzenie Prezesa nr 85/2026); nabory ARiMR zbiera moduł Terminy huba",
       "rodzaj": "fakt",
-      "wazne_do": "2026-12-03",
-      "jak": "sprawdzić stronę ARiMR i https://danerolne.com/terminy/dane/terminy.json; przy nowym naborze poprawić wszystkie miejsca naraz (RHD, MOL, dokumenty, rzeźnia, /prawo, llms.txt, indeks.json, index-mirror); bez zmian przesunąć wazne_do o miesiąc",
+      "wazne_do": "2027-01-03",
+      "jak": "sprawdzić harmonogram naborów ARiMR (https://www.gov.pl/web/arimr/harmonogram-naborow-wnioskow-ps-wpr-na-lata-2023-2027; na 2027 zwykle pod koniec grudnia) i https://danerolne.com/terminy/dane/terminy.json; przy nowym naborze poprawić wszystkie miejsca naraz (RHD, MOL, dokumenty, rzeźnia, /prawo, llms.txt, indeks.json, index-mirror); bez zmian przesunąć wazne_do o miesiąc",
       "opiekun": "Serowarnia Główna"
     },
     {

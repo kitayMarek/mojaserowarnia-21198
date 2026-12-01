@@ -51,7 +51,7 @@ export const metaStron: Record<string, MetaStrony> = {
     mirror: "prawo/nazwy-chronione.html",
   },
   "/prawo/rhd/dotacja": {
-    // Nabor I.10.6.1 zakonczony 2.11.2026, kolejny nieogloszony (stan na 3.11.2026).
+    // Nabor I.10.6.1 zakonczony 2.11.2026, kolejny nieogloszony (stan na 1.12.2026, harmonogram ARiMR i Terminy huba).
     title: "Dotacja na RHD 30–120 tys. zł: nabór 2026 zakończony",
     description:
       "Nabór ARiMR na dotację dla RHD zakończył się 2 listopada 2026. Zasady: ryczałt 30, 60 lub 120 tys. zł, do 65% kosztów. Kolejny nabór nie jest ogłoszony.",

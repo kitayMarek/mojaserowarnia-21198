@@ -97,7 +97,7 @@ const RHDDotacja = () => {
               <strong>Nabór 2026 jest zakończony.</strong> Wnioski można było składać od 1 października do
               2 listopada 2026 r., wyłącznie przez Platformę Usług Elektronicznych ARiMR (PUE). Teraz wniosku złożyć
               się nie da. ARiMR rozpatruje złożone wnioski do 3 miesięcy od zakończenia naboru. Kolejny nabór na tę
-              interwencję nie jest ogłoszony. Stan na 3 listopada 2026 r.
+              interwencję nie jest ogłoszony. Stan na 1 grudnia 2026 r.
             </div>
 
             <TLDRSection>

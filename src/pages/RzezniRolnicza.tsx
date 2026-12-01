@@ -633,7 +633,7 @@ const RzezniRolnicza = () => {
                   <li><strong>Beneficjenci:</strong> rolnicy prowadzący lub rozpoczynający RHD; wsparcie obejmuje RHD, sprzedaż bezpośrednią i MOL.</li>
                   <li><strong>Kwalifikowane:</strong> modernizacja przetwórstwa w gospodarstwie, innowacje, infrastruktura środowiskowa, cyfrowe narzędzia sprzedaży i zarządzania.</li>
                 </ul>
-                <p className="text-muted-foreground">Kolejny nabór nie jest ogłoszony (stan na 3 listopada 2026 r.). Warunki i terminy sprawdzaj w ARiMR.</p>
+                <p className="text-muted-foreground">Kolejny nabór nie jest ogłoszony (stan na 1 grudnia 2026 r.). Warunki i terminy sprawdzaj w ARiMR.</p>
               </CardContent>
             </Card>
 

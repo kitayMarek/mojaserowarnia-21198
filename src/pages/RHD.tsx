@@ -526,7 +526,7 @@ const RHD = () => {
                   </p>
                 </div>
                 <div className="bg-primary/10 p-4 rounded-lg text-sm">
-                  <strong>Uwaga (2026):</strong> od <strong>18 marca 2026 r.</strong> (ustawa o zdrowiu zwierząt) WNI musi uzyskać każdy podmiot utrzymujący zwierzęta (bydło, trzoda, drób, pszczoły) — niezależnie od skali; termin rejestracji upływa <strong>18 czerwca 2026 r.</strong> WNI to odrębny numer — nie zastępuje numeru siedziby stada ARiMR.
+                  <strong>Uwaga:</strong> od <strong>18 marca 2026 r.</strong> (ustawa o zdrowiu zwierząt, Dz.U. 2025 poz. 1795) WNI musi mieć każdy podmiot utrzymujący zwierzęta (bydło, trzoda, drób, pszczoły), niezależnie od skali. Gospodarstwa, które miały zwierzęta przed tą datą, mogły się zarejestrować do <strong>18 czerwca 2026 r.</strong> i ten termin już minął. Jeśli nie masz jeszcze WNI, zgłoś się do powiatowego lekarza weterynarii. WNI to odrębny numer i nie zastępuje numeru siedziby stada ARiMR.
                 </div>
               </CardContent>
             </Card>
