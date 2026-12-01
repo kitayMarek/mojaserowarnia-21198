@@ -2,8 +2,8 @@
   "nazwa": "Rolniczy handel detaliczny (RHD): najczęstsze pytania, progi i terminy",
   "opis": "Dane z artykułu Moja Serowarnia o RHD, przygotowane do odczytu przez programy i asystentów AI. Ta sama treść co na stronie, w uporządkowanej formie.",
   "strona": "https://mojaserowarnia.pl/prawo/rhd",
-  "stan_prawny_na": "2026-11-11",
-  "zweryfikowano": "2026-11-11",
+  "stan_prawny_na": "2026-12-01",
+  "zweryfikowano": "2026-12-01",
   "uwaga": "Informacja, nie porada prawna. Przepisy się zmieniają: przed rozpoczęciem sprzedaży sprawdź aktualne wymagania u powiatowego lekarza weterynarii lub w Sanepidzie i w urzędzie skarbowym.",
   "licencja": "CC BY 4.0",
   "licencja_url": "https://creativecommons.org/licenses/by/4.0/deed.pl",
@@ -142,8 +142,9 @@
     }
   ],
   "dostep_dla_asystentow": {
-    "stan": "w przygotowaniu",
-    "opis": "Przygotowujemy dostęp dla asystentów AI z aktualnymi progami RHD i MOL oraz cenami kultur. Chcesz z niego korzystać? Napisz, do czego.",
-    "kontakt": "https://mojaserowarnia.pl/kontakt"
+    "stan": "dostępny",
+    "opis": "W ChatGPT i Claude akty prawne o RHD i MOL z datą sprawdzenia oraz kultury z cenami z tej bazy poda łącznik Dane Rolne.",
+    "lacznik": "https://danerolne.com/mcp",
+    "jak_dodac": "https://mojaserowarnia.pl/asystenci-ai"
   }
 }

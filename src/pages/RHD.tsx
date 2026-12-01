@@ -185,9 +185,9 @@ const RHD = () => {
             <a href="/dane/prawo-rhd.json" className="text-primary underline">
               dane o RHD w formacie JSON
             </a>{" "}
-            (licencja CC BY 4.0, z datą stanu prawnego). Przygotowujemy dostęp dla asystentów AI z aktualnymi progami RHD i MOL oraz cenami kultur. Chcesz z niego korzystać?{" "}
-            <Link to="/kontakt" className="text-primary underline">
-              Napisz, do czego
+            (licencja CC BY 4.0, z datą stanu prawnego). W ChatGPT i Claude akty prawne o RHD i MOL oraz kultury z cenami poda łącznik Dane Rolne:{" "}
+            <Link to="/asystenci-ai" className="text-primary underline">
+              jak go dodać
             </Link>
             .
           </p>

@@ -262,15 +262,6 @@
       "opiekun": "Serowarnia Główna"
     },
     {
-      "id": "prawo-rhd-dostep-asystentow",
-      "co": "„Dostęp dla asystentów: w przygotowaniu” w /dane/prawo-rhd.json czeka na wynik progu pobrań pliku przez czaty (termin 30.11.2026)",
-      "zrodlo": "tabela bot_visits w Supabase Serowarni",
-      "rodzaj": "fakt",
-      "wazne_do": "2026-11-30",
-      "jak": "Wynik 1.12.2026 (supabase/sql-do-wklejenia/odczyt-pobrania-prawo-rhd.sql): od 19.10 zero pobrań przez ChatGPT-User, Claude-User i Perplexity-User, tylko roboty wyszukiwarek (Meta 7, Google 2, po 1 OpenAI, Anthropic, Perplexity, Bing). Próg nieosiągnięty; Marek decyduje, co zamiast „w przygotowaniu” (np. odesłanie do łącznika Dane Rolne). Potem przepisać zdanie w pliku i na stronie",
-      "opiekun": "Serowarnia Główna"
-    },
-    {
       "id": "kasa-fiskalna-2027",
       "co": "Zwolnienie RHD z kasy fiskalnej do 31.12.2027 (Dz.U. 2024 poz. 1902), podane na stronie RHD",
       "zrodlo": "rozporządzenie Ministra Finansów w sprawie zwolnień z obowiązku kasy (ISAP)",

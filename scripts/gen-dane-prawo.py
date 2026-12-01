@@ -101,11 +101,15 @@ def main():
             "klucze": ["bezpieczenstwo-zywnosci", "rhd-limity", "sprzedaz-bezposrednia"],
         },
         "pytania": pytania,
+        # Do 1.12.2026 stalo tu „w przygotowaniu” (krok 0: prog 10 pobran tego pliku przez
+        # czaty; od 19.10 do 1.12 nie bylo ani jednego). Marek 1.12.2026: zamiast tego
+        # odeslanie do lacznika Dane Rolne, ktory juz podaje przepisy huba i kultury.
         "dostep_dla_asystentow": {
-            "stan": "w przygotowaniu",
-            "opis": "Przygotowujemy dostęp dla asystentów AI z aktualnymi progami RHD i MOL oraz cenami kultur. "
-                    "Chcesz z niego korzystać? Napisz, do czego.",
-            "kontakt": "https://mojaserowarnia.pl/kontakt",
+            "stan": "dostępny",
+            "opis": "W ChatGPT i Claude akty prawne o RHD i MOL z datą sprawdzenia oraz kultury z cenami "
+                    "z tej bazy poda łącznik Dane Rolne.",
+            "lacznik": "https://danerolne.com/mcp",
+            "jak_dodac": "https://mojaserowarnia.pl/asystenci-ai",
         },
     }
 
