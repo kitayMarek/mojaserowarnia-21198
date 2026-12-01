@@ -4,7 +4,7 @@ import { ExternalLink, ShoppingCart, Store, Truck } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Checkbox } from "@/components/ui/checkbox";
-import { supabase } from "@/integrations/supabase/client";
+import { pobierzSklepyZHuba } from "@/hooks/useCultures";
 import { trackShopClick } from "@/utils/trackShopClick";
 import { kulturyPrzepisow, type PowodWyboru } from "@/data/kulturyPrzepisow";
 import {
@@ -74,21 +74,12 @@ function adresOferty(o: Oferta): string | null {
 
 // ─── Dostawa z katalogu Dane Rolne (kopia sklepy_z_huba, odświeżana co godzinę) ───
 
+// Tylko sklepy z ofert tego przepisu, wspólną pamięcią z kartami kultur (useCultures.ts).
 interface Dostawa { opis?: string; sprawdzono?: string }
-let dostawy: Promise<Map<string, Dostawa>> | null = null;
 
-function pobierzDostawy(): Promise<Map<string, Dostawa>> {
-  dostawy ??= Promise.resolve(supabase.from("sklepy_z_huba").select("sklep_id, dostawa"))
-    .then(({ data: wiersze, error }) => {
-      if (error) throw error;
-      return new Map((wiersze ?? []).map((w) => [w.sklep_id, (w.dostawa ?? {}) as Dostawa]));
-    })
-    .catch((err: unknown) => {
-      console.error("[sklepy_z_huba dostawa]", err);
-      dostawy = null;
-      return new Map<string, Dostawa>();
-    });
-  return dostawy;
+async function pobierzDostawy(ids: string[]): Promise<Map<string, Dostawa>> {
+  const sklepy = await pobierzSklepyZHuba(ids);
+  return new Map(ids.map((id) => [id, (sklepy.get(id)?.dostawa ?? {}) as Dostawa]));
 }
 
 // ─── Karta oferty ─────────────────────────────────────────────────────────────
@@ -265,12 +256,6 @@ export default function ListaZakupowSera({ recipe }: { recipe: Recipe }) {
   const [wybrane, setWybrane] = useState<Record<string, string>>({});
   const [mapaDostaw, setMapaDostaw] = useState<Map<string, Dostawa>>(new Map());
 
-  useEffect(() => {
-    let zywy = true;
-    pobierzDostawy().then((m) => zywy && setMapaDostaw(m));
-    return () => { zywy = false; };
-  }, []);
-
   const liczbaZPola = (t: string) => {
     const x = Number(t.replace(",", ".").trim());
     return t.trim() && Number.isFinite(x) && x > 0 ? x : null;
@@ -281,6 +266,18 @@ export default function ListaZakupowSera({ recipe }: { recipe: Recipe }) {
     () => (mapa ? listaZakupow(recipe.id, { litry, pasteryzowane, wydajnosc }) : null),
     [mapa, recipe.id, litry, pasteryzowane, wydajnosc],
   );
+
+  const idySklepow = useMemo(
+    () => [...new Set((lista?.wiersze ?? []).flatMap((w) => w.oferty.map((o) => o.sklepId)).filter((id): id is string => Boolean(id)))].sort().join(","),
+    [lista],
+  );
+  useEffect(() => {
+    if (!idySklepow) return;
+    let zywy = true;
+    pobierzDostawy(idySklepow.split(",")).then((m) => zywy && setMapaDostaw(m));
+    return () => { zywy = false; };
+  }, [idySklepow]);
+
   if (!mapa || !lista) return null;
 
   const suma = podsumuj(lista, wybrane, { litry, cenaMlekaZl: liczbaZPola(cenaMleka), wydajnosc, cenaSoliZaKg: liczbaZPola(cenaSoli) });

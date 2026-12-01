@@ -48,34 +48,53 @@ export interface Culture {
 
 // ─── Sklepy z huba ───────────────────────────────────────────────────────────
 
-interface SklepZHuba {
+export interface SklepZHuba {
   nazwa: string;
   strona: string;
+  /** Opis dostawy z katalogu Dane Rolne (lista zakupów na stronie przepisu). */
+  dostawa: unknown;
 }
 
 // Hub danerolne.com jest jedynym źródłem nazwy i adresu sklepu (plan „Sklepy
 // i oferty”, krok 6). Kopia w sklepy_z_huba odświeża się co godzinę. Kolumny
 // cultures.shop i shop_url zostają jako zapas, dopóki używają ich skrypty cen,
 // i na wypadek, gdyby kopia nie odpowiedziała: wtedy strona pokazuje je jak dawniej.
-let sklepyZHuba: Promise<Map<string, SklepZHuba>> | null = null;
+//
+// TYLKO SKLEPY, O KTÓRE PYTAMY (1.12.2026). Kopia ma cały katalog huba (388 wpisów),
+// a kultury sprzedaje 8 sklepów. Do 1.12 każda strona z kulturami pobierała całość
+// (13 kB po kompresji, 67 kB danych) i osobno jeszcze raz z dostawą. Spis odczytów
+// bazy dla huba: transfer Supabase w planie darmowym jest wspólny z Moją Paszą
+// i licznikami całej rodziny. null w mapie = sklepu nie ma w kopii, nie pytamy drugi raz.
+const sklepyZHuba = new Map<string, SklepZHuba | null>();
+// Kolejka: dwa komponenty pytające naraz nie pobiorą tego samego sklepu dwa razy.
+let kolejkaSklepow: Promise<unknown> = Promise.resolve();
 
-async function wczytajSklepyZHuba(): Promise<Map<string, SklepZHuba>> {
-  const { data, error } = await supabase.from("sklepy_z_huba").select("sklep_id, nazwa, strona");
-  if (error) throw error;
-  return new Map((data ?? []).map((s) => [s.sklep_id, { nazwa: s.nazwa, strona: s.strona }]));
-}
-
-export function pobierzSklepyZHuba(): Promise<Map<string, SklepZHuba>> {
-  sklepyZHuba ??= wczytajSklepyZHuba().catch((err: unknown) => {
-    console.error("[sklepy_z_huba]", err);
-    sklepyZHuba = null;
-    return new Map<string, SklepZHuba>();
+export function pobierzSklepyZHuba(
+  ids: Iterable<string | null | undefined>,
+): Promise<Map<string, SklepZHuba | null>> {
+  const potrzebne = [...new Set([...ids].filter((id): id is string => Boolean(id)))];
+  const wczytanie = kolejkaSklepow.then(async () => {
+    const brak = potrzebne.filter((id) => !sklepyZHuba.has(id));
+    if (brak.length === 0) return;
+    try {
+      const { data, error } = await supabase
+        .from("sklepy_z_huba")
+        .select("sklep_id, nazwa, strona, dostawa")
+        .in("sklep_id", brak);
+      if (error) throw error;
+      for (const id of brak) sklepyZHuba.set(id, null);
+      for (const s of data ?? []) sklepyZHuba.set(s.sklep_id, { nazwa: s.nazwa, strona: s.strona, dostawa: s.dostawa });
+    } catch (err: unknown) {
+      // Bez zapisu do mapy: następne pytanie spróbuje jeszcze raz.
+      console.error("[sklepy_z_huba]", err);
+    }
   });
-  return sklepyZHuba;
+  kolejkaSklepow = wczytanie;
+  return wczytanie.then(() => sklepyZHuba);
 }
 
 // Mapowanie z formatu bazy danych na format zgodny z poprzednim interfejsem
-function mapDbRow(row: Record<string, unknown>, sklepy: Map<string, SklepZHuba>): Culture {
+function mapDbRow(row: Record<string, unknown>, sklepy: Map<string, SklepZHuba | null>): Culture {
   const sklep = sklepy.get(row.sklep_id as string);
   return {
     id:           row.id as string,
@@ -104,6 +123,47 @@ function mapDbRow(row: Record<string, unknown>, sklepy: Map<string, SklepZHuba>)
   };
 }
 
+// ─── Katalog kultur: jedno pobranie na wizytę ────────────────────────────────
+
+// Karta kultury potrzebuje całego katalogu (zamienniki liczy grupa składu), więc
+// pobieramy go raz i trzymamy w pamięci karty przeglądarki. Do 1.12.2026 każda
+// strona z kulturami i każde przejście między kartami w aplikacji pobierało go
+// od nowa (29 kB po kompresji). Ceny zmieniają się raz na kilka tygodni, więc pół
+// godziny pamięci niczego nie psuje, a dłużej otwarta karta pobierze go świeży.
+const PAMIEC_KATALOGU_MS = 30 * 60 * 1000;
+const katalogi = new Map<boolean, { kiedy: number; obietnica: Promise<Culture[]>; dane?: Culture[] }>();
+
+async function wczytajKatalog(onlyActive: boolean): Promise<Culture[]> {
+  let query = supabase.from("cultures").select("*").order("name", { ascending: true });
+  if (onlyActive) query = query.eq("is_active", true);
+  const { data, error } = await query;
+  if (error) throw error;
+  const wiersze = data ?? [];
+  const sklepy = await pobierzSklepyZHuba(wiersze.map((w) => w.sklep_id));
+  return wiersze.map((row) => mapDbRow(row, sklepy));
+}
+
+function swiezyWpis(onlyActive: boolean) {
+  const wpis = katalogi.get(onlyActive);
+  return wpis && Date.now() - wpis.kiedy < PAMIEC_KATALOGU_MS ? wpis : null;
+}
+
+function pobierzKatalog(onlyActive: boolean): Promise<Culture[]> {
+  const wpis = swiezyWpis(onlyActive);
+  if (wpis) return wpis.obietnica;
+  const nowy: { kiedy: number; obietnica: Promise<Culture[]>; dane?: Culture[] } = {
+    kiedy: Date.now(),
+    obietnica: wczytajKatalog(onlyActive),
+  };
+  katalogi.set(onlyActive, nowy);
+  nowy.obietnica.then(
+    (dane) => { nowy.dane = dane; },
+    // Błąd nie zostaje w pamięci: następne wejście spróbuje jeszcze raz.
+    () => { if (katalogi.get(onlyActive) === nowy) katalogi.delete(onlyActive); },
+  );
+  return nowy.obietnica;
+}
+
 // ─── Główny hook ─────────────────────────────────────────────────────────────
 
 interface UseCulturesOptions {
@@ -126,8 +186,9 @@ interface UseCulturesReturn {
 export function useCultures(options: UseCulturesOptions = {}): UseCulturesReturn {
   const { type, shop, search, onlyActive = true } = options;
 
-  const [allCultures, setAllCultures] = useState<Culture[]>([]);
-  const [loading, setLoading] = useState(true);
+  // Katalog już wczytany w tej karcie przeglądarki: od razu, bez „Wczytuję…”.
+  const [allCultures, setAllCultures] = useState<Culture[]>(() => swiezyWpis(onlyActive)?.dane ?? []);
+  const [loading, setLoading] = useState(() => !swiezyWpis(onlyActive)?.dane);
   const [error, setError] = useState<string | null>(null);
   const [refreshTick, setRefreshTick] = useState(0);
 
@@ -135,24 +196,13 @@ export function useCultures(options: UseCulturesOptions = {}): UseCulturesReturn
     let cancelled = false;
 
     async function fetchCultures() {
-      setLoading(true);
+      if (!swiezyWpis(onlyActive)?.dane) setLoading(true);
       setError(null);
 
       try {
-        let query = supabase
-          .from("cultures")
-          .select("*")
-          .order("name", { ascending: true });
-
-        if (onlyActive) {
-          query = query.eq("is_active", true);
-        }
-
-        const [{ data, error: sbError }, sklepy] = await Promise.all([query, pobierzSklepyZHuba()]);
-
-        if (sbError) throw sbError;
+        const dane = await pobierzKatalog(onlyActive);
         if (!cancelled) {
-          setAllCultures((data ?? []).map((row) => mapDbRow(row, sklepy)));
+          setAllCultures(dane);
         }
       } catch (err: unknown) {
         if (!cancelled) {
@@ -208,7 +258,10 @@ export function useCultures(options: UseCulturesOptions = {}): UseCulturesReturn
     cultures,
     loading,
     error,
-    refresh: () => setRefreshTick(t => t + 1),
+    refresh: () => {
+      katalogi.delete(onlyActive);
+      setRefreshTick(t => t + 1);
+    },
     uniqueTypes,
     uniqueShops,
   };
@@ -246,7 +299,7 @@ export function useCultureDetail(id: string | null): UseCultureDetailReturn {
 
     async function fetchDetail() {
       try {
-        const [cultureRes, historyRes, sklepy] = await Promise.all([
+        const [cultureRes, historyRes] = await Promise.all([
           supabase.from("cultures").select("*").eq("id", id).single(),
           supabase
             .from("price_history")
@@ -254,10 +307,10 @@ export function useCultureDetail(id: string | null): UseCultureDetailReturn {
             .eq("culture_id", id)
             .order("recorded_at", { ascending: false })
             .limit(20),
-          pobierzSklepyZHuba(),
         ]);
 
         if (cultureRes.error) throw cultureRes.error;
+        const sklepy = await pobierzSklepyZHuba([cultureRes.data?.sklep_id]);
 
         if (!cancelled) {
           setCulture(mapDbRow(cultureRes.data as Record<string, unknown>, sklepy));

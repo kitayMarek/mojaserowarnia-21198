@@ -257,18 +257,18 @@ export function useListItems(listId: string | null) {
     enabled: !!listId,
     staleTime: 30_000,
     queryFn: async (): Promise<UserListItem[]> => {
-      const [{ data, error }, sklepy] = await Promise.all([
-        (supabase as any)
-          .from("user_culture_list_items")
-          .select(
-            "id, list_id, culture_id, notes, added_at, cultures(id, name, type, shop, sklep_id, price_label, application, temperature, product_url)"
-          )
-          .eq("list_id", listId)
-          .order("added_at", { ascending: false }),
-        pobierzSklepyZHuba(),
-      ]);
+      const { data, error } = await (supabase as any)
+        .from("user_culture_list_items")
+        .select(
+          "id, list_id, culture_id, notes, added_at, cultures(id, name, type, shop, sklep_id, price_label, application, temperature, product_url)"
+        )
+        .eq("list_id", listId)
+        .order("added_at", { ascending: false });
 
       if (error) throw error;
+      const sklepy = await pobierzSklepyZHuba(
+        ((data ?? []) as { cultures?: { sklep_id?: string } | null }[]).map((item) => item.cultures?.sklep_id),
+      );
 
       return (data ?? []).map((item: any) => ({
         id: item.id,
