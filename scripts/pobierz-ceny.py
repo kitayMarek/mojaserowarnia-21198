@@ -36,6 +36,7 @@ UZYCIE:
       (do odczytu pojemnosci bez drugiego pobierania; poza repo, to cudze strony)
 """
 import difflib
+import gzip
 import hashlib
 import io
 import json
@@ -93,6 +94,10 @@ def pobierz(url, prob=3):
             with urllib.request.urlopen(zad, timeout=30) as odp:
                 surowe = odp.read()
                 koncowy = odp.geturl()
+            # Nomart.pl odsyla czesc stron spakowanych gzipem, choc o to nie prosimy
+            # (1.12.2026: strona PP). Bez rozpakowania wychodzilo „BRAK CENY”.
+            if surowe[:2] == b"\x1f\x8b":
+                surowe = gzip.decompress(surowe)
             try:
                 return surowe.decode("utf-8"), koncowy
             except UnicodeDecodeError:
@@ -179,10 +184,31 @@ def cena_z_tekstu(html):
     return None, None
 
 
+CENA_META = re.compile(r'<meta[^>]+property="product:price:amount"[^>]+content="([\d.,]+)"', re.I)
+
+
+def cena_z_meta(html):
+    """Znacznik Open Graph produktu. Nomart.pl i Jelux (od 10.11.2026) nie maja
+    ani ceny w JSON-LD, ktora umiemy odczytac, ani etykiety „Cena:”, za to oba
+    podaja cene glownego produktu w <meta property="product:price:amount">.
+    Mikrodane itemprop="price" sa tam tez, ale obejmuja produkty polecane
+    (na stronie ABY: 28, 18, 115, 144…), wiec do nich nie siegamy.
+    Sprawdzane po etykiecie, zeby nie zmienic odczytu w dawnych sklepach."""
+    m = CENA_META.search(html)
+    if m:
+        try:
+            return float(m.group(1).replace(",", ".")), "meta"
+        except ValueError:
+            pass
+    return None, None
+
+
 def cena_ze_strony(html):
     cena, zrodlo = cena_z_jsonld(html)
     if cena is None:
         cena, zrodlo = cena_z_tekstu(html)
+    if cena is None:
+        cena, zrodlo = cena_z_meta(html)
     return cena, zrodlo
 
 

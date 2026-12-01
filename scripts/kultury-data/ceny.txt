@@ -1,189 +1,216 @@
 # nazwa | sklep | cena w bazie | cena teraz | zrodlo | status | dostepnosc | sprawdzone
-ARTiVEG ME-30 | Artiser.pl | 15.0 | 15.0 | json-ld | bez zmian | InStock (na wyczerpaniu) | 2026-10-27
-ARTiVEG TH-33 | Artiser.pl | 15.0 | 15.0 | json-ld | bez zmian | InStock (na wyczerpaniu) | 2026-10-27
-ARTiVEG YO PRO-12 | Artiser.pl | 15.0 | 15.0 | json-ld | bez zmian | InStock (średnia ilość) | 2026-10-27
-ARTiVEG YO-9 | Artiser.pl | 15.0 | 15.0 | json-ld | bez zmian | InStock (średnia ilość) | 2026-10-27
-BTH | Artiser.pl | 18.5 | 18.5 | json-ld | bez zmian | InStock (duża ilość) | 2026-10-27
-BTMH | Artiser.pl | 18.5 | 18.5 | json-ld | bez zmian | InStock (duża ilość) | 2026-10-27
-Brevibacterium Linens | Artiser.pl | 18.5 | 18.5 | json-ld | bez zmian | InStock (duża ilość) | 2026-10-27
-CLC | Artiser.pl | 18.5 | 18.5 | json-ld | bez zmian | InStock (duża ilość) | 2026-10-27
-CLCH | Artiser.pl | 18.5 | 18.5 | json-ld | bez zmian | InStock (duża ilość) | 2026-10-27
-F-YO | Artiser.pl | 18.5 | 18.5 | json-ld | bez zmian | InStock (duża ilość) | 2026-10-27
-Geotrichum Candidum | Artiser.pl | 18.5 | 18.5 | json-ld | bez zmian | InStock (duża ilość) | 2026-10-27
-KFF | Artiser.pl | 18.5 | 18.5 | json-ld | bez zmian | InStock (duża ilość) | 2026-10-27
-ML | Artiser.pl | 18.5 | 18.5 | json-ld | bez zmian | InStock (duża ilość) | 2026-10-27
-ML-O | Artiser.pl | 18.5 | 18.5 | json-ld | bez zmian | InStock (średnia ilość) | 2026-10-27
-MLE | Artiser.pl | 18.5 | 18.5 | json-ld | bez zmian | InStock (duża ilość) | 2026-10-27
-MLL | Artiser.pl | 18.5 | 18.5 | json-ld | bez zmian | InStock (duża ilość) | 2026-10-27
-P-YO | Artiser.pl | 18.5 | 18.5 | json-ld | bez zmian | InStock (na wyczerpaniu) | 2026-10-27
-Penicillium Candidum | Artiser.pl | 18.5 | 18.5 | json-ld | bez zmian | InStock (duża ilość) | 2026-10-27
-Penicillium Roqueforti | Artiser.pl | 18.5 | 18.5 | json-ld | bez zmian | InStock (duża ilość) | 2026-10-27
-Propionibacterium | Artiser.pl | 18.5 | 18.5 | json-ld | bez zmian | InStock (duża ilość) | 2026-10-27
-Brevibacterium linens | GAP Poland | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-EF LYO | GAP Poland | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-HL 06 LYO | GAP Poland | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-Kefir 41 LYO | GAP Poland | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-MP 62 LYO | GAP Poland | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-PB LYO | GAP Poland | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-PBat 91 LYO | GAP Poland | 95.0 | 95.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-Penicillium candidum | GAP Poland | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-Penicillium roqueforti | GAP Poland | 23.0 | 23.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-Protective LYO | GAP Poland | 52.7 | 52.7 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-SH LYO | GAP Poland | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-SM 02 LYO | GAP Poland | 6.0 | 6.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-SR 62 LYO | GAP Poland | 85.9 | 85.9 | etykieta | NIEDOSTEPNY (sprawdzone recznie: pod tym adresem sklep sprzedaje teraz SR 82 LYO na 2 500 l, za 85,90 zl) | InStock (duża ilość) | 2026-10-27
-TW 31 LYO | GAP Poland | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-VEGE C LYO | GAP Poland | 30.0 | 30.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-Y 92 LYO | GAP Poland | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-YO 56 LYO | GAP Poland | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-YO-B1 LYO | GAP Poland | 14.85 | 14.85 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-YPB LYO | GAP Poland | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-ALPHA 10 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-ALPHA 12 | Lactic.pl | 42.0 | 42.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-ALPHA 3 | Lactic.pl | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-ALPHA 6 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-ALPHA BLEU | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-BETA 1 | Lactic.pl | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-BETA 8 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-Beaugel 10 25l | Lactic.pl | 33.0 | 33.0 | etykieta | bez zmian | InStock (średnia ilość) | 2026-10-27
-Beaugel 11 25l | Lactic.pl | 30.0 | 30.0 | etykieta | bez zmian | InStock (średnia ilość) | 2026-10-27
-Beaugel 12 | Lactic.pl | 13.0 | 13.0 | etykieta | bez zmian | InStock (średnia ilość) | 2026-10-27
-Beaugel Acid 1 | Lactic.pl | 11.5 | 11.5 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-Beaugel Bifi 1 | Lactic.pl | 11.5 | 11.5 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-Beaugel Elben | Lactic.pl | 11.5 | 11.5 | etykieta | bez zmian | InStock (średnia ilość) | 2026-10-27
-Beaugel Kefir 2 | Lactic.pl | 11.5 | 11.5 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-Beaugel Kefir 3 | Lactic.pl | 11.5 | 11.5 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-Beaugel Raieb 1 | Lactic.pl | 12.0 | 12.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-Beaugel Soja 1 | Lactic.pl | 12.0 | 12.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-Beaugel Yog 1 | Lactic.pl | 11.5 | 11.5 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-Beaugel Yog 2 | Lactic.pl | 11.5 | 11.5 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-Beaugel Yog 3 | Lactic.pl | 11.5 | 11.5 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-Beaugel Yog 4 | Lactic.pl | 11.5 | 11.5 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-DELTA 1 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-DELTA 2 | Lactic.pl | 18.0 | 19.0 | etykieta | ZMIANA +1.00 | InStock (duża ilość) | 2026-10-27
-GAMMA 1 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-GAMMA 3 | Lactic.pl |  |  |  | NIEDOSTEPNY (sprawdzone recznie: strona pusta, bez nazwy i ceny, tak jak 8.09.2026) |  | 2026-10-27
-IOTA 1 | Lactic.pl | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-IOTA 2 | Lactic.pl | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-IOTA 4 | Lactic.pl | 18.0 | 19.0 | etykieta | ZMIANA +1.00 | InStock (duża ilość) | 2026-10-27
-IOTA CL1 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-IOTA CL2 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-IOTA Ca/1 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-IOTA Ca/2 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-IOTA FETA | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-IOTA FF1 | Lactic.pl | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-IOTA FF2 | Lactic.pl | 38.5 | 38.5 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-IOTA KEFIR 2 | Lactic.pl | 17.0 | 19.0 | etykieta | ZMIANA +2.00 | InStock (duża ilość) | 2026-10-27
-IOTA KEFIR 3 | Lactic.pl | 17.0 | 19.0 | etykieta | ZMIANA +2.00 | InStock (duża ilość) | 2026-10-27
-IOTA M | Lactic.pl | 22.0 | 22.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-IOTA PETIT BLEU | Lactic.pl | 21.0 | 21.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-IOTA PROBI 1 | Lactic.pl | 17.0 | 19.0 | etykieta | ZMIANA +2.00 | InStock (duża ilość) | 2026-10-27
-IOTA RACLETTE | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-IOTA ST NECTAIRE 1 | Lactic.pl | 18.0 | 18.0 | etykieta | bez zmian | InStock (średnia ilość) | 2026-10-27
-IOTA V | Lactic.pl | 22.0 | 22.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-KAPPA 1 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-KAPPA 2 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-KAPPA 3 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-KAPPA 4 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-LAMBDA 10 | Lactic.pl | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-LAMBDA 12 | Lactic.pl | 17.0 | 17.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-LAMBDA 3 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-LAMBDA 6 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-LAMBDA 7 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-LAMBDA 8 | Lactic.pl | 17.0 | 17.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-LAMBDA 9 | Lactic.pl | 42.0 | 42.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-OMEGA 1 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-OMEGA 2 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-OMEGA 3 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-OMEGA 4 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-SIGMA 15 | Lactic.pl | 32.0 | 32.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-SIGMA 17 | Lactic.pl | 32.0 | 32.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-SIGMA 22 (Debaryomyces Hansenii) | Lactic.pl | 25.0 | 25.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-SIGMA 30 | Lactic.pl | 32.0 | 32.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-SIGMA 41 | Lactic.pl | 25.0 | 25.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-SIGMA 43 | Lactic.pl | 23.0 | 23.0 | etykieta | bez zmian | OutOfStock (brak towaru) | 2026-10-27
-SIGMA 54 | Lactic.pl | 32.0 | 32.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-SIGMA 55 | Lactic.pl | 32.0 | 32.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-SIGMA 63 | Lactic.pl | 32.0 | 32.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-SIGMA 75 | Lactic.pl | 32.0 | 32.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-SIGMA 96 SP | Lactic.pl | 28.0 | 28.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-SIGMA 97 | Lactic.pl | 32.0 | 32.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-ABY | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-AT | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-Brevibacterium Linens | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-CL | Serowar.pl | 50.0 | 50.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-EM | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-GEO | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-Grzybek kefirowy tybetański | Serowar.pl | 49.9 | 49.9 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-KFA1 | Serowar.pl | 55.0 | 55.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-KFB1/2 | Serowar.pl | 50.0 | 55.0 | etykieta | ZMIANA +5.00 | InStock (duża ilość) | 2026-10-27
-Kefir 31 | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-Kefir 51 | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-LCR | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-LHT | Serowar.pl | 50.0 | 50.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-LHTB | Serowar.pl | 50.0 | 50.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-LHTBME | Serowar.pl | 50.0 | 50.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-LP | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-M | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-MA | Serowar.pl | 50.0 | 50.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-ME | Serowar.pl | 50.0 | 50.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-MFC | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-MO | Serowar.pl | 50.0 | 50.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-MSE | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-MSE-910 | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-MSO | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-MSO-11 | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-MST | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-MSY | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-MYE | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-PC | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-PG | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-PP | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-RQ | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-SLBH | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-TB | Serowar.pl | 50.0 | 50.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-TME | Serowar.pl | 50.0 | 50.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-YO 122 | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-10-27
-Camembert Mix | Wańczykówka | 24.0 | 24.0 | json-ld | bez zmian | InStock | 2026-10-27
-Choozit ARN | Wańczykówka | 69.0 | 69.0 | json-ld | bez zmian | InStock | 2026-10-27
-Choozit Alp | Wańczykówka | 59.0 | 59.0 | json-ld | bez zmian | InStock | 2026-10-27
-Choozit DH 2D | Wańczykówka | 31.0 | 31.0 | json-ld | bez zmian | InStock | 2026-10-27
-Choozit FR 13 | Wańczykówka | 69.0 | 69.0 | json-ld | bez zmian | InStock | 2026-10-27
-Choozit FT 001 | Wańczykówka | 36.0 | 36.0 | json-ld | bez zmian | InStock | 2026-10-27
-Choozit GEO 13 | Wańczykówka | 39.0 | 39.0 | json-ld | bez zmian | InStock | 2026-10-27
-Choozit GEO 17 | Wańczykówka | 36.0 | 36.0 | json-ld | bez zmian | InStock | 2026-10-27
-Choozit KAZU | Wańczykówka | 36.0 | 36.0 | json-ld | bez zmian | InStock | 2026-10-27
-Choozit KL 71 | Wańczykówka | 31.0 | 31.0 | json-ld | bez zmian | InStock | 2026-10-27
-Choozit LH 100 | Wańczykówka | 38.0 | 38.0 | json-ld | bez zmian | InStock | 2026-10-27
-Choozit LM 57 | Wańczykówka | 99.0 | 99.0 | json-ld | bez zmian | InStock | 2026-10-27
-Choozit MA 14 | Wańczykówka | 20.0 | 20.0 | json-ld | bez zmian | OutOfStock | 2026-10-27
-Choozit MA 4001 | Wańczykówka | 24.0 | 25.0 | json-ld | ZMIANA +1.00 | InStock | 2026-10-27
-Choozit SR3 | Wańczykówka | 36.0 | 36.0 | json-ld | bez zmian | InStock | 2026-10-27
-Choozit TA 61 | Wańczykówka | 62.0 | 62.0 | json-ld | bez zmian | InStock | 2026-10-27
-Flav 54 | Wańczykówka | 36.0 | 36.0 | json-ld | bez zmian | OutOfStock | 2026-10-27
-HOLDBAC LC | Wańczykówka | 78.0 | 72.0 | json-ld | ZMIANA -6.00 | InStock | 2026-10-27
-Kefir DA | Wańczykówka | 24.9 | 24.9 | json-ld | bez zmian | InStock | 2026-10-27
-LHT | Wańczykówka | 20.0 | 20.0 | json-ld | bez zmian | OutOfStock | 2026-10-27
-Penicillium Candidum PC 22 | Wańczykówka | 18.4 | 18.4 | json-ld | bez zmian | InStock | 2026-10-27
-Penicillium Candidum PC Neige | Wańczykówka | 38.0 | 39.0 | json-ld | ZMIANA +1.00 | InStock | 2026-10-27
-Penicillium roqueforti PA | Wańczykówka | 25.45 | 25.45 | json-ld | bez zmian | InStock | 2026-10-27
-Penicillium roqueforti PV | Wańczykówka | 25.45 | 25.45 | json-ld | bez zmian | InStock | 2026-10-27
-Probat 222 | Wańczykówka | 23.0 | 23.0 | json-ld | bez zmian | InStock | 2026-10-27
-Propionibakterium PX | Wańczykówka | 43.9 | 43.9 | json-ld | bez zmian | InStock | 2026-10-27
-Yo-Mix 215 | Wańczykówka | 19.9 | 19.9 | json-ld | bez zmian | InStock | 2026-10-27
-Yo-Mix 401 | Wańczykówka | 17.9 | 17.9 | json-ld | bez zmian | InStock | 2026-10-27
-Yo-Mix 495 | Wańczykówka | 17.9 | 17.9 | json-ld | bez zmian | InStock | 2026-10-27
-Yo-Mix 601 | Wańczykówka | 15.9 | 15.9 | json-ld | bez zmian | InStock | 2026-10-27
-Yo-Mix 883 | Wańczykówka | 17.9 | 17.9 | json-ld | bez zmian | InStock | 2026-10-27
-microMilk Kefir KFB1 | Wańczykówka | 39.0 | 39.0 | json-ld | bez zmian | InStock | 2026-10-27
-microMilk LHTB | Wańczykówka | 32.0 | 32.0 | json-ld | bez zmian | InStock | 2026-10-27
-microMilk LHTBM | Wańczykówka | 20.0 | 20.0 | json-ld | bez zmian | InStock | 2026-10-27
-microMilk ME | Wańczykówka | 32.0 | 32.0 | json-ld | bez zmian | InStock | 2026-10-27
-microMilk MO (Feta) | Wańczykówka | 32.0 | 32.0 | json-ld | bez zmian | InStock | 2026-10-27
-microMilk T (Mozzarella) | Wańczykówka | 20.0 | 20.0 | json-ld | bez zmian | InStock | 2026-10-27
-microMilk TB (Taleggio) | Wańczykówka | 20.0 | 20.0 | json-ld | bez zmian | InStock | 2026-10-27
-microMilk TB/B (Caciotta) | Wańczykówka | 20.0 | 20.0 | json-ld | bez zmian | InStock | 2026-10-27
-microMilk TME | Wańczykówka | 20.0 | 20.0 | json-ld | bez zmian | InStock | 2026-10-27
-microMilk Y | Wańczykówka | 20.0 | 20.0 | json-ld | bez zmian | InStock | 2026-10-27
-microMilk Y-Probiotyczny | Wańczykówka | 22.0 | 22.0 | json-ld | bez zmian | InStock | 2026-10-27
-microMilk YG (Jogurt Grecki) | Wańczykówka | 20.0 | 20.0 | json-ld | bez zmian | InStock | 2026-10-27
+ARTiVEG ME-30 | Artiser.pl | 15.0 | 15.0 | json-ld | bez zmian | InStock (średnia ilość) | 2026-12-01
+ARTiVEG TH-33 | Artiser.pl | 15.0 | 15.0 | json-ld | bez zmian | InStock (na wyczerpaniu) | 2026-12-01
+ARTiVEG YO PRO-12 | Artiser.pl | 15.0 | 15.0 | json-ld | bez zmian | InStock (na wyczerpaniu) | 2026-12-01
+ARTiVEG YO-9 | Artiser.pl | 15.0 | 15.0 | json-ld | bez zmian | InStock (na wyczerpaniu) | 2026-12-01
+BTH | Artiser.pl | 18.5 | 18.5 | json-ld | bez zmian | InStock (średnia ilość) | 2026-12-01
+BTMH | Artiser.pl | 18.5 | 18.5 | json-ld | bez zmian | InStock (średnia ilość) | 2026-12-01
+Brevibacterium Linens | Artiser.pl | 18.5 | 18.5 | json-ld | bez zmian | InStock (na wyczerpaniu) | 2026-12-01
+CLC | Artiser.pl | 18.5 | 18.5 | json-ld | bez zmian | OutOfStock (tymczasowo niedostępny) | 2026-12-01
+CLCH | Artiser.pl | 18.5 | 18.5 | json-ld | bez zmian | InStock (na wyczerpaniu) | 2026-12-01
+F-YO | Artiser.pl | 18.5 | 18.5 | json-ld | bez zmian | InStock (na wyczerpaniu) | 2026-12-01
+Geotrichum Candidum | Artiser.pl | 18.5 | 18.5 | json-ld | bez zmian | InStock (średnia ilość) | 2026-12-01
+KFF | Artiser.pl | 18.5 | 18.5 | json-ld | bez zmian | InStock (średnia ilość) | 2026-12-01
+ML | Artiser.pl | 18.5 | 18.5 | json-ld | bez zmian | InStock (średnia ilość) | 2026-12-01
+ML-O | Artiser.pl | 18.5 | 18.5 | json-ld | bez zmian | InStock (na wyczerpaniu) | 2026-12-01
+MLE | Artiser.pl | 18.5 | 18.5 | json-ld | bez zmian | InStock (średnia ilość) | 2026-12-01
+MLL | Artiser.pl | 18.5 | 18.5 | json-ld | bez zmian | OutOfStock (tymczasowo niedostępny) | 2026-12-01
+P-YO | Artiser.pl | 18.5 | 18.5 | json-ld | bez zmian | InStock (duża ilość) | 2026-12-01
+Penicillium Candidum | Artiser.pl | 18.5 | 18.5 | json-ld | bez zmian | InStock (średnia ilość) | 2026-12-01
+Penicillium Roqueforti | Artiser.pl | 18.5 | 18.5 | json-ld | bez zmian | InStock (średnia ilość) | 2026-12-01
+Propionibacterium | Artiser.pl | 18.5 | 18.5 | json-ld | bez zmian | InStock (na wyczerpaniu) | 2026-12-01
+Kultury bakterii do jogurtu | Browin | 20.79 | 20.79 | json-ld | bez zmian | InStock | 2026-12-01
+Kultury bakterii do kefiru i kwaśnego mleka | Browin | 20.49 | 20.49 | json-ld | bez zmian | InStock | 2026-12-01
+Kultury bakterii do sera gouda | Browin | 20.79 | 20.79 | json-ld | bez zmian | InStock | 2026-12-01
+Kultury bakterii do sera greckiego | Browin | 20.79 | 20.79 | json-ld | bez zmian | InStock | 2026-12-01
+Kultury bakterii do twarogu | Browin | 20.79 | 20.79 | json-ld | bez zmian | InStock | 2026-12-01
+Brevibacterium linens | GAP Poland | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+EF LYO | GAP Poland | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+HL 06 LYO | GAP Poland | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+Kefir 41 LYO | GAP Poland | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+MP 62 LYO | GAP Poland | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+PB LYO | GAP Poland | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+PBat 91 LYO | GAP Poland | 95.0 | 95.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+Penicillium candidum | GAP Poland | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+Penicillium roqueforti | GAP Poland | 23.0 | 23.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+Protective LYO | GAP Poland | 52.7 | 52.7 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+SH LYO | GAP Poland | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+SM 02 LYO | GAP Poland | 6.0 | 6.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+SR 62 LYO | GAP Poland |  | 85.9 | etykieta | DO SPRAWDZENIA RECZNIE (adres -> /pl/p/SR-82-LYO-/22902182) | InStock (duża ilość) | 2026-12-01
+TW 31 LYO | GAP Poland | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+VEGE C LYO | GAP Poland | 30.0 | 30.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+Y 92 LYO | GAP Poland | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+YO 56 LYO | GAP Poland | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+YO-B1 LYO | GAP Poland | 14.85 | 14.85 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+YPB LYO | GAP Poland | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+Kultury bakterii do jogurtu | Jelux | 21.0 | 21.0 | meta | bez zmian |  | 2026-12-01
+Kultury bakterii do sera greckiego | Jelux | 21.0 | 21.0 | meta | bez zmian |  | 2026-12-01
+Kultury bakterii do twarogu | Jelux | 21.0 | 21.0 | meta | bez zmian |  | 2026-12-01
+ALPHA 10 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+ALPHA 12 | Lactic.pl | 42.0 | 42.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+ALPHA 3 | Lactic.pl | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+ALPHA 6 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+ALPHA BLEU | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+BETA 1 | Lactic.pl | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+BETA 8 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+Beaugel 10 25l | Lactic.pl | 33.0 | 33.0 | etykieta | bez zmian | InStock (średnia ilość) | 2026-12-01
+Beaugel 11 25l | Lactic.pl | 30.0 | 30.0 | etykieta | bez zmian | InStock (średnia ilość) | 2026-12-01
+Beaugel 12 | Lactic.pl | 13.0 | 13.0 | etykieta | bez zmian | InStock (średnia ilość) | 2026-12-01
+Beaugel Acid 1 | Lactic.pl | 11.5 | 11.5 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+Beaugel Bifi 1 | Lactic.pl | 11.5 | 11.5 | etykieta | bez zmian | InStock (średnia ilość) | 2026-12-01
+Beaugel Elben | Lactic.pl | 11.5 | 11.5 | etykieta | bez zmian | InStock (średnia ilość) | 2026-12-01
+Beaugel Kefir 2 | Lactic.pl | 11.5 | 11.5 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+Beaugel Kefir 3 | Lactic.pl | 11.5 | 11.5 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+Beaugel Raieb 1 | Lactic.pl | 12.0 | 12.0 | etykieta | bez zmian | OutOfStock (brak towaru) | 2026-12-01
+Beaugel Soja 1 | Lactic.pl | 12.0 | 12.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+Beaugel Yog 1 | Lactic.pl | 11.5 | 11.5 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+Beaugel Yog 2 | Lactic.pl | 11.5 | 11.5 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+Beaugel Yog 3 | Lactic.pl | 11.5 | 11.5 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+Beaugel Yog 4 | Lactic.pl | 11.5 | 11.5 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+DELTA 1 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+DELTA 2 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+GAMMA 1 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+GAMMA 3 | Lactic.pl |  |  |  | NIEDOSTEPNY (recznie: strona „Ten produkt jest niedostępny”) |  | 2026-12-01
+IOTA 1 | Lactic.pl | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+IOTA 2 | Lactic.pl | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+IOTA 4 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+IOTA CL1 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+IOTA CL2 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+IOTA Ca/1 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+IOTA Ca/2 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (średnia ilość) | 2026-12-01
+IOTA FETA | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+IOTA FF1 | Lactic.pl | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+IOTA FF2 | Lactic.pl | 38.5 | 38.5 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+IOTA KEFIR 2 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+IOTA KEFIR 3 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+IOTA M | Lactic.pl | 22.0 | 22.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+IOTA PETIT BLEU | Lactic.pl | 21.0 | 21.0 | etykieta | bez zmian | InStock (średnia ilość) | 2026-12-01
+IOTA PROBI 1 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+IOTA RACLETTE | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+IOTA ST NECTAIRE 1 | Lactic.pl | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+IOTA V | Lactic.pl | 22.0 | 22.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+KAPPA 1 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+KAPPA 2 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+KAPPA 3 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+KAPPA 4 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+LAMBDA 10 | Lactic.pl | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+LAMBDA 12 | Lactic.pl | 17.0 | 17.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+LAMBDA 3 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+LAMBDA 6 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+LAMBDA 7 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+LAMBDA 8 | Lactic.pl | 17.0 | 17.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+LAMBDA 9 | Lactic.pl | 42.0 | 42.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+OMEGA 1 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+OMEGA 2 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+OMEGA 3 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+OMEGA 4 | Lactic.pl | 19.0 | 19.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+SIGMA 15 | Lactic.pl | 32.0 | 32.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+SIGMA 17 | Lactic.pl | 32.0 | 32.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+SIGMA 22 (Debaryomyces Hansenii) | Lactic.pl | 25.0 | 25.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+SIGMA 30 | Lactic.pl | 32.0 | 32.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+SIGMA 41 | Lactic.pl | 25.0 | 25.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+SIGMA 43 | Lactic.pl | 23.0 | 23.0 | etykieta | bez zmian | OutOfStock (brak towaru) | 2026-12-01
+SIGMA 54 | Lactic.pl | 32.0 | 32.0 | etykieta | bez zmian | InStock (średnia ilość) | 2026-12-01
+SIGMA 55 | Lactic.pl | 32.0 | 32.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+SIGMA 63 | Lactic.pl | 32.0 | 32.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+SIGMA 75 | Lactic.pl | 32.0 | 32.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+SIGMA 96 SP | Lactic.pl | 28.0 | 28.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+SIGMA 97 | Lactic.pl | 32.0 | 32.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+ABY | Nomart.pl | 28.0 | 28.0 | meta | bez zmian | InStock | 2026-12-01
+EM | Nomart.pl | 28.0 | 28.0 | meta | bez zmian | InStock | 2026-12-01
+GEO | Nomart.pl | 28.0 | 28.0 | meta | bez zmian | InStock | 2026-12-01
+Kefir 31 | Nomart.pl | 28.0 | 28.0 | meta | bez zmian | InStock | 2026-12-01
+Kultury bakterii do jogurtu | Nomart.pl | 18.0 | 18.0 | meta | bez zmian | InStock (recznie: w sklepie „Liofilizowane kultury bakteryjne do jogurtu”) | 2026-12-01
+Kultury bakterii do sera gouda | Nomart.pl | 16.5 | 16.5 | meta | bez zmian | InStock (recznie: w sklepie „Liofilizowane kult. bakteryjne do sera typu gouda”) | 2026-12-01
+Kultury bakterii do sera greckiego | Nomart.pl | 18.3 | 18.3 | meta | bez zmian | InStock | 2026-12-01
+Kultury bakterii do twarogu | Nomart.pl | 16.5 | 16.5 | meta | bez zmian | InStock | 2026-12-01
+LCR | Nomart.pl | 28.0 | 28.0 | meta | bez zmian | InStock | 2026-12-01
+M | Nomart.pl | 28.0 | 28.0 | meta | bez zmian | InStock | 2026-12-01
+MFC | Nomart.pl | 28.0 | 28.0 | meta | bez zmian | InStock | 2026-12-01
+MSE | Nomart.pl | 28.0 |  |  | NIEDOSTEPNY (recznie: adres przekierowuje do wyszukiwarki sklepu) |  | 2026-12-01
+MSO | Nomart.pl | 28.0 | 28.0 | meta | bez zmian | InStock | 2026-12-01
+MSO-11 | Nomart.pl | 28.0 | 28.0 | meta | bez zmian | InStock | 2026-12-01
+MST | Nomart.pl | 28.0 | 28.0 | meta | bez zmian | InStock | 2026-12-01
+PC | Nomart.pl | 28.0 | 28.0 | meta | bez zmian | InStock | 2026-12-01
+PG | Nomart.pl | 28.0 | 28.0 | meta | bez zmian | InStock | 2026-12-01
+PP | Nomart.pl | 28.0 | 28.0 | meta | bez zmian | InStock | 2026-12-01
+RQ | Nomart.pl | 28.0 | 28.0 | meta | bez zmian | InStock | 2026-12-01
+ABY | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+AT | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+Brevibacterium Linens | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+CL | Serowar.pl | 50.0 | 50.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+EM | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+GEO | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+Grzybek kefirowy tybetański | Serowar.pl | 49.9 | 49.9 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+KFA1 | Serowar.pl | 55.0 | 55.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+KFB1/2 | Serowar.pl | 55.0 | 55.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+Kefir 31 | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+Kefir 51 | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+LCR | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+LHT | Serowar.pl | 50.0 | 50.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+LHTB | Serowar.pl | 50.0 | 50.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+LHTBME | Serowar.pl | 50.0 | 50.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+LP | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+M | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+MA | Serowar.pl | 50.0 | 50.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+ME | Serowar.pl | 50.0 | 50.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+MFC | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+MO | Serowar.pl | 50.0 | 50.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+MSE | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+MSE-910 | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+MSO | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+MSO-11 | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+MST | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+MSY | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+MYE | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+PC | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+PG | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+PP | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+RQ | Serowar.pl | 20.0 | 10.0 | etykieta | ZMIANA -10.00 | InStock (duża ilość) | 2026-12-01
+SLBH | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+TB | Serowar.pl | 50.0 | 50.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+TME | Serowar.pl | 50.0 | 50.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+YO 122 | Serowar.pl | 20.0 | 20.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
+Camembert Mix | Wańczykówka | 24.0 | 24.0 | json-ld | bez zmian | InStock | 2026-12-01
+Choozit ARN | Wańczykówka | 69.0 | 69.0 | json-ld | bez zmian | InStock | 2026-12-01
+Choozit Alp | Wańczykówka | 59.0 | 59.0 | json-ld | bez zmian | InStock | 2026-12-01
+Choozit DH 2D | Wańczykówka | 31.0 | 31.0 | json-ld | bez zmian | InStock | 2026-12-01
+Choozit FR 13 | Wańczykówka | 69.0 | 69.0 | json-ld | bez zmian | InStock | 2026-12-01
+Choozit FT 001 | Wańczykówka | 36.0 | 36.0 | json-ld | bez zmian | InStock | 2026-12-01
+Choozit GEO 13 | Wańczykówka | 39.0 | 39.0 | json-ld | bez zmian | InStock | 2026-12-01
+Choozit GEO 17 | Wańczykówka | 36.0 | 39.0 | json-ld | ZMIANA +3.00 | InStock | 2026-12-01
+Choozit KAZU | Wańczykówka | 36.0 | 36.0 | json-ld | bez zmian | InStock | 2026-12-01
+Choozit KL 71 | Wańczykówka | 31.0 | 31.0 | json-ld | bez zmian | InStock | 2026-12-01
+Choozit LH 100 | Wańczykówka | 38.0 | 38.0 | json-ld | bez zmian | InStock | 2026-12-01
+Choozit LM 57 | Wańczykówka | 99.0 | 99.0 | json-ld | bez zmian | InStock | 2026-12-01
+Choozit MA 14 | Wańczykówka | 20.0 | 20.0 | json-ld | bez zmian | OutOfStock | 2026-12-01
+Choozit MA 4001 | Wańczykówka | 25.0 | 26.0 | json-ld | ZMIANA +1.00 | InStock | 2026-12-01
+Choozit SR3 | Wańczykówka | 36.0 | 36.0 | json-ld | bez zmian | InStock | 2026-12-01
+Choozit TA 61 | Wańczykówka | 62.0 | 62.0 | json-ld | bez zmian | InStock | 2026-12-01
+Flav 54 | Wańczykówka | 36.0 | 36.0 | json-ld | bez zmian | InStock | 2026-12-01
+HOLDBAC LC | Wańczykówka | 72.0 | 72.0 | json-ld | bez zmian | InStock | 2026-12-01
+Kefir DA | Wańczykówka | 24.9 | 24.9 | json-ld | bez zmian | InStock | 2026-12-01
+LHT | Wańczykówka | 20.0 | 20.0 | json-ld | bez zmian | OutOfStock | 2026-12-01
+Penicillium Candidum PC 22 | Wańczykówka | 18.4 | 18.4 | json-ld | bez zmian | InStock | 2026-12-01
+Penicillium Candidum PC Neige | Wańczykówka | 39.0 | 39.0 | json-ld | bez zmian | InStock | 2026-12-01
+Penicillium roqueforti PA | Wańczykówka | 25.45 | 25.45 | json-ld | bez zmian | InStock | 2026-12-01
+Penicillium roqueforti PV | Wańczykówka | 25.45 | 25.45 | json-ld | bez zmian | InStock | 2026-12-01
+Probat 222 | Wańczykówka | 23.0 | 23.0 | json-ld | bez zmian | InStock | 2026-12-01
+Propionibakterium PX | Wańczykówka | 43.9 | 43.9 | json-ld | bez zmian | InStock | 2026-12-01
+Yo-Mix 215 | Wańczykówka | 19.9 | 19.9 | json-ld | bez zmian | InStock | 2026-12-01
+Yo-Mix 401 | Wańczykówka | 17.9 | 17.9 | json-ld | bez zmian | InStock | 2026-12-01
+Yo-Mix 495 | Wańczykówka | 17.9 | 17.9 | json-ld | bez zmian | InStock | 2026-12-01
+Yo-Mix 601 | Wańczykówka | 15.9 | 15.9 | json-ld | bez zmian | InStock | 2026-12-01
+Yo-Mix 883 | Wańczykówka | 17.9 | 17.9 | json-ld | bez zmian | InStock | 2026-12-01
+microMilk Kefir KFB1 | Wańczykówka | 39.0 | 39.0 | json-ld | bez zmian | InStock | 2026-12-01
+microMilk LHTB | Wańczykówka | 32.0 | 32.0 | json-ld | bez zmian | InStock | 2026-12-01
+microMilk LHTBM | Wańczykówka | 20.0 | 20.0 | json-ld | bez zmian | InStock | 2026-12-01
+microMilk ME | Wańczykówka | 32.0 | 32.0 | json-ld | bez zmian | InStock | 2026-12-01
+microMilk MO (Feta) | Wańczykówka | 32.0 | 32.0 | json-ld | bez zmian | InStock | 2026-12-01
+microMilk T (Mozzarella) | Wańczykówka | 20.0 | 20.0 | json-ld | bez zmian | InStock | 2026-12-01
+microMilk TB (Taleggio) | Wańczykówka | 20.0 | 20.0 | json-ld | bez zmian | InStock | 2026-12-01
+microMilk TB/B (Caciotta) | Wańczykówka | 20.0 | 20.0 | json-ld | bez zmian | InStock | 2026-12-01
+microMilk TME | Wańczykówka | 20.0 | 20.0 | json-ld | bez zmian | InStock | 2026-12-01
+microMilk Y | Wańczykówka | 20.0 | 20.0 | json-ld | bez zmian | InStock | 2026-12-01
+microMilk Y-Probiotyczny | Wańczykówka | 22.0 | 22.0 | json-ld | bez zmian | InStock | 2026-12-01
+microMilk YG (Jogurt Grecki) | Wańczykówka | 20.0 | 20.0 | json-ld | bez zmian | InStock | 2026-12-01

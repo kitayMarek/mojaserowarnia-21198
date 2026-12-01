@@ -15,6 +15,12 @@ Zrodla:
 Wynik: supabase/sql-do-wklejenia/<RRRRMMDD>-ceny-kultur.sql do uruchomienia
 w Supabase -> SQL Editor. Claude nie pisze do bazy bez zgody Marka.
 
+HISTORIA CEN (od 1.12.2026): SQL dopisuje do price_history wiersz za kazde
+sprawdzenie (zrodlo 'sprawdzenie'); z niej karta kultury pisze „Cenę sprawdzaliśmy
+N razy”. Wgrania z 27.10 i 10.11.2026 tego nie robily, wiec ostatni wpis byl
+z 19.05.2026. Brakujace sprawdzenia uzupelnia z daty last_checked w zrzucie:
+cena w bazie to cena z tamtego sprawdzenia, bo pozniej nikt jej nie zmienial.
+
 STATUSY w ceny.txt, ktore generator rozumie:
   bez zmian          -> tylko last_checked
   nowa               -> cena bez poprzedniej (np. produkt wrocil)
@@ -41,6 +47,7 @@ import json
 import os
 import re
 import sys
+from collections import Counter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CENY = os.path.join(ROOT, "scripts", "kultury-data", "ceny.txt")
@@ -51,8 +58,9 @@ KATALOG = os.path.join(ROOT, "supabase", "sql-do-wklejenia")
 # produktow (nazwa | sklad | przeznaczenie | temperatura | cena | litry |
 # dawkowanie | url | zdjecie | uwagi). Wstawiane tylko, gdy takiej pozycji nie ma.
 NOWE_SKLEPY = {
-    # Dodany 27.10.2026 na prosbe Marka: najpopularniejszy sklep, wczesniej pominiety.
-    "browin": ("Browin", "https://browin.pl/", "Browin (marka własna)"),
+    # Przyklad: "browin": ("Browin", "https://browin.pl/", "Browin (marka własna)"),
+    # Browin wszedl do bazy 27.10.2026, Nomart i Jelux 10.11.2026. Wpis Browina zostawal
+    # tu i do kazdego SQL dokladal zbedne INSERT-y (nic nie robily, bo NOT EXISTS).
 }
 
 # Zmiany zauwazone wczesniej, ale nigdy niewgrane do bazy: SQL z 8.09.2026
@@ -235,6 +243,41 @@ def naloz_na_zrzut(zmiany, nowe, we, wy):
     print("Zrzut z nalozonymi zmianami: %s (%d aktualizacji, %d nowych)" % (wy, trafione, len(dodane)))
 
 
+def historia(zmiany, zrzut, dzien):
+    """Wiersze (nazwa, sklep, etykieta, cena, dzien) do price_history.
+
+    Dzisiejsze sprawdzenie: cena po zmianie albo, gdy bez zmian, cena z bazy.
+    Wczesniejsze: z last_checked w zrzucie, dla pozycji sprawdzonych przed dzisiaj."""
+    stan = {(r["name"], r["shop"]): r for r in zrzut}
+    wiersze = []
+    for nazwa, sklep, ustaw, rodzaj in zmiany:
+        if rodzaj not in ("bez zmian", "zmiana", "nowa", "niedostepny"):
+            continue
+        przed = stan.get((nazwa, sklep), {})
+        etykieta = ustaw.get("price_label", przed.get("price_label"))
+        cena = ustaw["price_numeric"] if "price_numeric" in ustaw else przed.get("price_numeric")
+        if etykieta:
+            wiersze.append((nazwa, sklep, etykieta, cena, ustaw.get("last_checked", dzien)))
+    for r in zrzut:
+        d = (r.get("last_checked") or "")[:10]
+        if d and d < dzien and r.get("price_label"):
+            wiersze.append((r["name"], r["shop"], r["price_label"], r.get("price_numeric"), d))
+    return wiersze
+
+
+def historia_sql(wiersze):
+    def cena(v):
+        return "NULL::numeric" if v is None else "%.2f" % v
+    wartosci = ",\n    ".join("(%s, %s, %s, %s, DATE '%s')" % (sql_txt(n), sql_txt(s), sql_txt(e), cena(c), d)
+                              for n, s, e, c, d in sorted(wiersze, key=lambda w: (w[4], w[1], w[0])))
+    return ("INSERT INTO public.price_history (culture_id, price_label, price_numeric, source, recorded_at)\n"
+            "SELECT c.id, v.etykieta, v.cena, 'sprawdzenie', v.dzien::timestamptz\n"
+            "  FROM (VALUES\n    %s\n  ) AS v(nazwa, sklep, etykieta, cena, dzien)\n"
+            "  JOIN public.cultures c ON c.name = v.nazwa AND c.shop = v.sklep AND c.is_active\n"
+            " WHERE NOT EXISTS (SELECT 1 FROM public.price_history h\n"
+            "                    WHERE h.culture_id = c.id AND h.recorded_at::date = v.dzien);\n" % wartosci)
+
+
 def main():
     if len(sys.argv) < 2 or sys.argv[1].startswith("--"):
         sys.exit(__doc__)
@@ -247,12 +290,20 @@ def main():
     rodzaje = {}
     for z in zmiany:
         rodzaje.setdefault(z[3], []).append(z)
+    hist = historia(zmiany, wczytaj_zrzut(sys.argv[1]), dzien)
 
     czesci = ["""-- ============================================================
--- cultures: odswiezenie cen kultur, %s
--- Do uruchomienia w Supabase -> SQL Editor. Wygenerowane przez
--- scripts/gen-ceny-sql.py z scripts/kultury-data/ceny.txt i pojemnosc.txt.
--- Kazde polecenie ustawia jawne wartosci, wiec drugie uruchomienie nic nie psuje.
+-- cultures i price_history: odswiezenie cen kultur, %s
+-- SERWIS: mojaserowarnia.pl, baza Supabase projektu Serowarni (hsgxmbhunclhgzumafrk),
+--   NIE baza huba Dane Rolne.
+-- GDZIE: Supabase -> projekt Serowarni -> SQL Editor -> wkleic calosc -> Run.
+-- CO ZMIENIA: ceny, dostepnosc i date sprawdzenia kultur (tabela cultures) oraz
+--   dopisuje historie cen (price_history). Nic nie kasuje.
+-- POWTORZENIE: bezpieczne. Kazde UPDATE ustawia jawne wartosci, a historia ma
+--   warunek NOT EXISTS (jeden wiersz na kulture i dzien).
+-- PO WGRANIU: python scripts/gen-cultures-ts.py <swiezy zrzut>, mirrory,
+--   npm run deploy i npm run deploy:magazyn.
+-- Wygenerowane przez scripts/gen-ceny-sql.py z scripts/kultury-data/ceny.txt i pojemnosc.txt.
 --
 --   %3d sprawdzonych bez zmiany ceny
 --   %3d zmian ceny (z zapisem poprzedniej)
@@ -261,15 +312,14 @@ def main():
 --   %3d nowych albo poprawionych pojemnosci opakowania
 --   %3d pominietych (zostaje stara data sprawdzenia)
 --   %3d nowych pozycji z nowego sklepu (tylko gdy jeszcze ich nie ma)
---
--- Zastepuje niewgrany plik 20260908-ceny-kultur.sql (usuniety z repo):
--- tamte zmiany sa tu ujete na nowo, sprawdzone na zywo.
+--   %3d wierszy historii cen (%s)
 -- ============================================================
 
 BEGIN;
 """ % (dzien, len(rodzaje.get("bez zmian", [])), len(rodzaje.get("zmiana", [])),
        len(rodzaje.get("nowa", [])), len(rodzaje.get("niedostepny", [])),
-       len(rodzaje.get("pojemnosc", [])), len(pominiete), len(nowe))]
+       len(rodzaje.get("pojemnosc", [])), len(pominiete), len(nowe),
+       len(hist), ", ".join("%s: %d" % (d, n) for d, n in sorted(Counter(w[4] for w in hist).items())))]
 
     if rodzaje.get("zmiana") or rodzaje.get("nowa"):
         czesci.append("\n-- 1. Zmiany ceny\n")
@@ -304,6 +354,11 @@ BEGIN;
         for w in wiersze:
             czesci.append(insert(w))
 
+    if hist:
+        czesci.append("\n-- 6. Historia cen: wiersz za kazde sprawdzenie (karta kultury: Cenę sprawdzaliśmy N razy).\n"
+                      "--    Daty sprzed dzisiaj uzupelniaja wgrania, ktore historii nie dopisaly.\n")
+        czesci.append(historia_sql(hist))
+
     czesci.append("\nCOMMIT;\n")
     if pominiete:
         czesci.append("\n-- Pominiete (do recznego sprawdzenia, stara data zostaje):\n")
@@ -315,6 +370,8 @@ BEGIN;
 --    where is_active = true group by 1 order by 1;
 --   select count(*) filter (where pack_liters is null) as bez_pojemnosci
 --     from public.cultures where is_active = true;
+--   select recorded_at::date, source, count(*) from public.price_history
+--    group by 1, 2 order by 1 desc limit 5;
 """)
 
     wyjscie = os.path.join(KATALOG, "%s-ceny-kultur.sql" % dzien.replace("-", ""))
