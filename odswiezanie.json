@@ -79,7 +79,7 @@
       "zrodlo": "https://danerolne.com/przepisy/dane/przepisy.json",
       "rodzaj": "recznie",
       "co_ile_dni": 30,
-      "ostatnio": "2026-11-11",
+      "ostatnio": "2026-12-01",
       "jak": "`python scripts/przepisy-z-huba.py`, potem wdrożenie; także po każdej zmianie aktu w module Przepisy huba",
       "opiekun": "Serowarnia Główna"
     },

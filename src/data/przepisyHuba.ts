@@ -4,7 +4,7 @@
 export const przepisyHuba = {
   "zrodlo": "https://danerolne.com/przepisy/dane/przepisy.json",
   "strona": "https://danerolne.com/przepisy",
-  "wygenerowano_w_hubie": "2026-11-11T12:54:50.396Z",
+  "wygenerowano_w_hubie": "2026-12-01T11:02:33.455Z",
   "akty": [
     {
       "klucz": "bezpieczenstwo-zywnosci",
@@ -26,7 +26,7 @@ export const przepisyHuba = {
         }
       ],
       "isap": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20061711225",
-      "sprawdzono": "2026-11-11"
+      "sprawdzono": "2026-12-01"
     },
     {
       "klucz": "rhd-limity",
@@ -37,7 +37,7 @@ export const przepisyHuba = {
       "tekst_jednolity": null,
       "zmiany_po_tekscie_jednolitym": [],
       "isap": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20220001971",
-      "sprawdzono": "2026-11-11"
+      "sprawdzono": "2026-12-01"
     },
     {
       "klucz": "sprzedaz-bezposrednia",
@@ -48,7 +48,7 @@ export const przepisyHuba = {
       "tekst_jednolity": null,
       "zmiany_po_tekscie_jednolitym": [],
       "isap": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20150001703",
-      "sprawdzono": "2026-11-11"
+      "sprawdzono": "2026-12-01"
     },
     {
       "klucz": "mol",
@@ -59,7 +59,7 @@ export const przepisyHuba = {
       "tekst_jednolity": null,
       "zmiany_po_tekscie_jednolitym": [],
       "isap": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20160000451",
-      "sprawdzono": "2026-11-11"
+      "sprawdzono": "2026-12-01"
     },
     {
       "klucz": "produkty-zwierzece",
@@ -73,7 +73,7 @@ export const przepisyHuba = {
       },
       "zmiany_po_tekscie_jednolitym": [],
       "isap": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20060170127",
-      "sprawdzono": "2026-11-11"
+      "sprawdzono": "2026-12-01"
     },
     {
       "klucz": "jakosc-handlowa",
@@ -95,7 +95,7 @@ export const przepisyHuba = {
         }
       ],
       "isap": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20010050044",
-      "sprawdzono": "2026-11-11"
+      "sprawdzono": "2026-12-01"
     },
     {
       "klucz": "rolnictwo-ekologiczne",
@@ -109,7 +109,7 @@ export const przepisyHuba = {
       },
       "zmiany_po_tekscie_jednolitym": [],
       "isap": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20220001370",
-      "sprawdzono": "2026-11-11"
+      "sprawdzono": "2026-12-01"
     }
   ]
 } as const;
