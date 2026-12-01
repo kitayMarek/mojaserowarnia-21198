@@ -3,7 +3,7 @@
   <!-- STRONA GŁÓWNA -->
   <url>
     <loc>https://mojaserowarnia.pl/</loc>
-    <lastmod>2026-09-05</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -11,7 +11,7 @@
   <!-- BAZY DANYCH -->
   <url>
     <loc>https://mojaserowarnia.pl/kto-produkuje-kultury</loc>
-    <lastmod>2026-08-22</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -23,13 +23,13 @@
   </url>
   <url>
     <loc>https://mojaserowarnia.pl/baza-kultur</loc>
-    <lastmod>2026-08-22</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://mojaserowarnia.pl/porownywarka-kultur</loc>
-    <lastmod>2026-08-22</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -213,7 +213,7 @@
   </url>
   <url>
     <loc>https://mojaserowarnia.pl/przepisy/zsiadle-mleko</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -225,7 +225,7 @@
   </url>
   <url>
     <loc>https://mojaserowarnia.pl/przepisy/ser-z-jogurtu</loc>
-    <lastmod>2026-11-10</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -653,7 +653,7 @@
   </url>
   <url>
     <loc>https://mojaserowarnia.pl/boty-ai</loc>
-    <lastmod>2026-09-14</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -665,7 +665,7 @@
   </url>
   <url>
     <loc>https://mojaserowarnia.pl/asystenci-ai</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

@@ -139,6 +139,14 @@ console.log(`\nKatalog: ${KATALOG}`);
   }
 }
 
+// Liczby o bazie kultur w tekstach pisanych ręcznie (llms.txt, mirrory, opisy stron) liczy
+// scripts/sync-liczby.py z migawki kultur, a spis stron dla huba (public/indeks.json) składa
+// gen-indeks.py. Od 1.12.2026 oba idą przy każdym wdrożeniu, bo ręcznie nikt ich nie uruchamiał:
+// po 10.11 przez trzy tygodnie teksty mówiły „193 kultury z 6 sklepów”, a w bazie było 215 z 8.
+// Gdy coś zmienią, zostają zmienione pliki: zacommitować je razem z wdrożeniem.
+uruchom("python", ["scripts/sync-liczby.py", "--apply"], { PYTHONIOENCODING: "utf-8" });
+uruchom("python", ["scripts/gen-indeks.py"], { PYTHONIOENCODING: "utf-8" });
+
 // Indeks strony /szukaj w Workerze (od 24.11.2026) świeżo z src/data/searchIndex.ts, żeby Worker
 // szukał w tym samym indeksie co okno Ctrl+K w budowanej aplikacji. Gdy przepisy albo kultury
 // się zmieniły, po wdrożeniu zostaje zmieniony worker/indeks-szukaj.json: zacommitować go razem z nimi.

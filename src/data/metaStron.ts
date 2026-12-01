@@ -261,11 +261,11 @@ export const metaStron: Record<string, MetaStrony> = {
     // Stan przed zmiana (2026-09-01): 2859 wyswietlen, 61 klikniec, pozycja 11,2.
     // 85% wyswietlen przychodzi z pozycji 11+, wiec to zmiana na TRAFNOSC, nie na CTR.
     //
-    // Liczby wpisane na sztywno, bo sync-seo-mirrory.py czyta tu zwykly napis.
-    // Po zmianie bazy poprawic recznie (27.10.2026: 193 kultury, 6 sklepow).
-    title: "Bakterie do sera, twarogu i zsiadłego mleka: 193 kultury",
+    // Liczby wpisane w napis, bo sync-seo-mirrory.py czyta tu zwykly napis.
+    // Poprawia je scripts/sync-liczby.py przy kazdym `npm run deploy` (od 1.12.2026).
+    title: "Bakterie do sera, twarogu i zsiadłego mleka: 215 kultur",
     description:
-      "Dobierzesz bakterie do sera, twarogu i zsiadłego mleka spośród 193 kultur starterowych: mezofilne, termofilne, pleśnie, bioprotekcja. Ceny w 6 sklepach.",
+      "Dobierzesz bakterie do sera, twarogu i zsiadłego mleka spośród 215 kultur starterowych: mezofilne, termofilne, pleśnie, bioprotekcja. Ceny w 8 sklepach.",
     mirror: "kultury/baza.html",
   },
   "/sery/emmental": {

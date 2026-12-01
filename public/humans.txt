@@ -9,7 +9,7 @@ Dziękujemy wszystkim serowarom, którzy dzielą się wiedzą i doświadczeniem.
 Dziękujemy społeczności polskich producentów sera rzemieślniczego.
 
 /* SITE */
-Ostatnia aktualizacja: 2026-01-02
+Ostatnia aktualizacja: 2026-12-01
 Język: Polski
 Doctype: HTML5
 IDE: Lovable
@@ -19,7 +19,7 @@ Ikony: Lucide React
 Fonty: System fonts
 
 /* ZAWARTOŚĆ */
-Baza kultur bakteryjnych: zestawienie 180+ kultur
+Baza kultur bakteryjnych: zestawienie 215 kultur
 Przepisy na sery: 30+ przepisów
 Poradniki: RHD, MOL, Prawo UE
 Kalkulatory: Podpuszczka, Koszty, Miary, Beaugel

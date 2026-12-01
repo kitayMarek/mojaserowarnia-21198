@@ -65,12 +65,12 @@
     },
     {
       "id": "liczby-w-tekstach",
-      "co": "Liczby wpisane ręcznie: „193 kultury z 6 sklepów” w llms.txt, indeks.json, metaStron.ts i kilku mirrorach, „180+” w humans.txt, daty „Ostatnia aktualizacja” w obu plikach (migawka ma 215 kultur z 8 sklepów)",
-      "zrodlo": "migawka src/data/culturesDataComplete.ts",
+      "co": "Liczby o bazie kultur w tekstach pisanych ręcznie (llms.txt, humans.txt, mirrory, metaStron.ts). Liczy je scripts/sync-liczby.py przy każdym `npm run deploy`; ręcznie zostaje przegląd zdań z datą i nowych plików z liczbami",
+      "zrodlo": "migawka src/data/culturesDataComplete.ts i scripts/gen-zamienniki.py",
       "rodzaj": "recznie",
-      "co_ile_dni": 30,
-      "ostatnio": "2026-10-27",
-      "jak": "`python scripts/sync-liczby.py --apply` (liczy tylko kultury, sklepów nie), resztę poprawić ręcznie razem z datą aktualizacji. Strony React biorą liczby z src/data/liczbyBazyKultur.ts i już są zgodne z bazą; docelowo liczyć wszystko z migawki przy `npm run deploy`",
+      "co_ile_dni": 90,
+      "ostatnio": "2026-12-01",
+      "jak": "`python scripts/sync-liczby.py` (podgląd): przejrzeć linie pominięte, bo mają datę albo słowo przeglądu; poszukać nowych zdań z liczbą kultur lub sklepów poza listą PLIKI w skrypcie (`grep -rn \"[0-9][0-9][0-9] kultur\" public src`) i dopisać plik. Strony React biorą liczby z src/data/liczbyBazyKultur.ts",
       "opiekun": "Serowarnia Główna"
     },
     {
@@ -141,16 +141,6 @@
       "co_ile_dni": 30,
       "ostatnio": "2026-11-11",
       "jak": "poprawić lastmod zmienionych stron po wdrożeniu; docelowo generować z dat gita, jak robi to daty-tresci.py",
-      "opiekun": "Serowarnia Główna"
-    },
-    {
-      "id": "indeks-json",
-      "co": "Spis stron dla wyszukiwarki huba (public/indeks.json, hub pobiera go co godzinę)",
-      "zrodlo": "nasze strony i public/sitemap.xml",
-      "rodzaj": "recznie",
-      "co_ile_dni": 30,
-      "ostatnio_z": { "url": "https://mojaserowarnia.pl/indeks.json", "pole": "zmieniono" },
-      "jak": "`python scripts/gen-indeks.py` przed wdrożeniem z nową stroną (data to najnowszy lastmod z sitemap.xml); docelowo w `npm run deploy`, jak indeks /szukaj",
       "opiekun": "Serowarnia Główna"
     },
     {
