@@ -184,7 +184,7 @@ Poniższe strony zawierają kompletną treść w czystym HTML (bez JavaScript) �
 
 ## KLUCZOWE DANE
 
-### Kultury Bakteryjne (193 pozycje)
+### Kultury Bakteryjne (zestawienie 193 pozycji)
 Pola danych:
 - Nazwa handlowa
 - Nazwa naukowa (łacińska)
