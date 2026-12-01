@@ -210,7 +210,7 @@
       "rodzaj": "recznie",
       "co_ile_dni": 30,
       "ostatnio": "2026-10-25",
-      "jak": "sprawdzić kroki w obu czatach, poprawić React, mirror i datę „stan na”",
+      "jak": "sprawdzić kroki w obu czatach, poprawić React, mirror i datę „stan na”. Blokuje: potrzebne zalogowane konta ChatGPT i Claude (przeglądarka Marka albo Marek sam), bo przyciski widać dopiero po zalogowaniu",
       "opiekun": "Serowarnia Główna"
     },
     {
@@ -267,7 +267,7 @@
       "zrodlo": "tabela bot_visits w Supabase Serowarni",
       "rodzaj": "fakt",
       "wazne_do": "2026-11-30",
-      "jak": "policzyć pobrania /dane/prawo-rhd.json przez agentów czatów, Marek decyduje o dalszym kroku; potem przepisać zdanie w pliku i na stronie",
+      "jak": "policzyć pobrania /dane/prawo-rhd.json przez agentów czatów (bot_visits; klucz publiczny jej nie czyta, więc SQL w Supabase Serowarni albo /admin/liczniki), Marek decyduje o dalszym kroku; potem przepisać zdanie w pliku i na stronie",
       "opiekun": "Serowarnia Główna"
     },
     {
