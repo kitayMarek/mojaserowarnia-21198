@@ -44,7 +44,7 @@ export const culturesData: Culture[] = [
     price: "28,00 zł",
     price_numeric: 28.0,
     manufacturer: "Biochem s.r.l.",
-    lastChecked: "2026-11-10",
+    lastChecked: "2026-12-01",
   },
   {
     name: "ABY",
@@ -60,7 +60,7 @@ export const culturesData: Culture[] = [
     price_numeric: 20.0,
     packLiters: 100,
     manufacturer: "Biochem s.r.l.",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "ALPHA 10",
@@ -75,7 +75,7 @@ export const culturesData: Culture[] = [
     price: "19,00 zł",
     price_numeric: 19.0,
     packLiters: 100,
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "ALPHA 12",
@@ -92,7 +92,7 @@ export const culturesData: Culture[] = [
     packLiters: 350,
     doseLabel: "1 fiolka DL 3.5 / 350 L",
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "ALPHA 3",
@@ -108,7 +108,7 @@ export const culturesData: Culture[] = [
     price_numeric: 18.0,
     packLiters: 100,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "ALPHA 6",
@@ -124,7 +124,7 @@ export const culturesData: Culture[] = [
     price_numeric: 19.0,
     packLiters: 100,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "ALPHA BLEU",
@@ -140,7 +140,7 @@ export const culturesData: Culture[] = [
     price_numeric: 19.0,
     packLiters: 100,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "ARTiVEG ME-30",
@@ -156,7 +156,7 @@ export const culturesData: Culture[] = [
     price_numeric: 15.0,
     packLiters: 5,
     manufacturer: "Artiser (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "ARTiVEG TH-33",
@@ -172,7 +172,7 @@ export const culturesData: Culture[] = [
     price_numeric: 15.0,
     packLiters: 5,
     manufacturer: "Artiser (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "ARTiVEG YO PRO-12",
@@ -188,7 +188,7 @@ export const culturesData: Culture[] = [
     price_numeric: 15.0,
     packLiters: 5,
     manufacturer: "Artiser (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "ARTiVEG YO-9",
@@ -204,7 +204,7 @@ export const culturesData: Culture[] = [
     price_numeric: 15.0,
     packLiters: 5,
     manufacturer: "Artiser (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "AT",
@@ -220,7 +220,7 @@ export const culturesData: Culture[] = [
     price_numeric: 20.0,
     packLiters: 100,
     manufacturer: "Biochem s.r.l.",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Beaugel 10 25l",
@@ -236,7 +236,7 @@ export const culturesData: Culture[] = [
     price_numeric: 33.0,
     packLiters: 25,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Beaugel 11 25l",
@@ -252,7 +252,7 @@ export const culturesData: Culture[] = [
     price_numeric: 30.0,
     packLiters: 25,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Beaugel 12",
@@ -268,7 +268,7 @@ export const culturesData: Culture[] = [
     price_numeric: 13.0,
     packLiters: 5,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Beaugel Acid 1",
@@ -284,7 +284,7 @@ export const culturesData: Culture[] = [
     price_numeric: 11.5,
     packLiters: 5,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Beaugel Bifi 1",
@@ -300,7 +300,7 @@ export const culturesData: Culture[] = [
     price_numeric: 11.5,
     packLiters: 5,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Beaugel Elben",
@@ -316,7 +316,7 @@ export const culturesData: Culture[] = [
     price_numeric: 11.5,
     packLiters: 5,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Beaugel Kefir 2",
@@ -332,7 +332,7 @@ export const culturesData: Culture[] = [
     price_numeric: 11.5,
     packLiters: 5,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Beaugel Kefir 3",
@@ -348,7 +348,7 @@ export const culturesData: Culture[] = [
     price_numeric: 11.5,
     packLiters: 5,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Beaugel Raieb 1",
@@ -364,7 +364,7 @@ export const culturesData: Culture[] = [
     price_numeric: 12.0,
     packLiters: 5,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Beaugel Soja 1",
@@ -380,7 +380,7 @@ export const culturesData: Culture[] = [
     price_numeric: 12.0,
     packLiters: 5,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Beaugel Yog 1",
@@ -396,7 +396,7 @@ export const culturesData: Culture[] = [
     price_numeric: 11.5,
     packLiters: 5,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Beaugel Yog 2",
@@ -412,7 +412,7 @@ export const culturesData: Culture[] = [
     price_numeric: 11.5,
     packLiters: 5,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Beaugel Yog 3",
@@ -428,7 +428,7 @@ export const culturesData: Culture[] = [
     price_numeric: 11.5,
     packLiters: 5,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Beaugel Yog 4",
@@ -444,7 +444,7 @@ export const culturesData: Culture[] = [
     price_numeric: 11.5,
     packLiters: 5,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "BETA 1",
@@ -460,7 +460,7 @@ export const culturesData: Culture[] = [
     price_numeric: 18.0,
     packLiters: 100,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "BETA 8",
@@ -476,7 +476,7 @@ export const culturesData: Culture[] = [
     price_numeric: 19.0,
     packLiters: 100,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Brevibacterium linens",
@@ -492,7 +492,7 @@ export const culturesData: Culture[] = [
     price_numeric: 20.0,
     packLiters: 100,
     manufacturer: "GAP Poland (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Brevibacterium Linens",
@@ -509,7 +509,7 @@ export const culturesData: Culture[] = [
     packLiters: 100,
     doseLabel: "2 g / 100 L",
     manufacturer: "Artiser (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Brevibacterium Linens",
@@ -525,7 +525,7 @@ export const culturesData: Culture[] = [
     price_numeric: 20.0,
     packLiters: 100,
     manufacturer: "microMilk",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "BTH",
@@ -542,7 +542,7 @@ export const culturesData: Culture[] = [
     packLiters: 100,
     doseLabel: "2 g / 100 L",
     manufacturer: "Artiser (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "BTMH",
@@ -559,7 +559,7 @@ export const culturesData: Culture[] = [
     packLiters: 100,
     doseLabel: "2 g / 100 L",
     manufacturer: "Artiser (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Camembert Mix",
@@ -575,7 +575,7 @@ export const culturesData: Culture[] = [
     price_numeric: 24.0,
     packLiters: 100,
     manufacturer: "DANISCO (IFF)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Choozit Alp",
@@ -591,7 +591,7 @@ export const culturesData: Culture[] = [
     price_numeric: 59.0,
     packLiters: 500,
     manufacturer: "DANISCO (IFF)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Choozit ARN",
@@ -607,7 +607,7 @@ export const culturesData: Culture[] = [
     price_numeric: 69.0,
     packLiters: 5000,
     manufacturer: "DANISCO (IFF)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Choozit DH 2D",
@@ -623,7 +623,7 @@ export const culturesData: Culture[] = [
     price_numeric: 31.0,
     packLiters: 2000,
     manufacturer: "DANISCO (IFF)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Choozit FR 13",
@@ -639,7 +639,7 @@ export const culturesData: Culture[] = [
     price_numeric: 69.0,
     packLiters: 1000,
     manufacturer: "DANISCO (IFF)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Choozit FT 001",
@@ -655,7 +655,7 @@ export const culturesData: Culture[] = [
     price_numeric: 36.0,
     packLiters: 100,
     manufacturer: "DANISCO (IFF)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Choozit GEO 13",
@@ -671,7 +671,7 @@ export const culturesData: Culture[] = [
     price_numeric: 39.0,
     packLiters: 1000,
     manufacturer: "DANISCO (IFF)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Choozit GEO 17",
@@ -683,11 +683,13 @@ export const culturesData: Culture[] = [
     shopUrl: "https://sklep.wanczykowka.com",
     sklepId: "wanczykowka.com",
     productUrl: "https://sklep.wanczykowka.com/kultury-bakterii-aromatyczne-i-dodatkowe/25-34--choozit-geo-17.html",
-    price: "36,00 zł",
-    price_numeric: 36.0,
+    price: "39,00 zł",
+    price_numeric: 39.0,
+    pricePrevious: 36.0,
     packLiters: 1000,
     manufacturer: "DANISCO (IFF)",
-    lastChecked: "2026-10-27",
+    lastChanged: "2026-12-01",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Choozit KAZU",
@@ -703,7 +705,7 @@ export const culturesData: Culture[] = [
     price_numeric: 36.0,
     packLiters: 300,
     manufacturer: "DANISCO (IFF)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Choozit KL 71",
@@ -720,7 +722,7 @@ export const culturesData: Culture[] = [
     packLiters: 1000,
     doseLabel: "2 D / 1000 L",
     manufacturer: "DANISCO (IFF)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Choozit LH 100",
@@ -736,7 +738,7 @@ export const culturesData: Culture[] = [
     price_numeric: 38.0,
     packLiters: 10000,
     manufacturer: "DANISCO (IFF)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Choozit LM 57",
@@ -752,7 +754,7 @@ export const culturesData: Culture[] = [
     price_numeric: 99.0,
     packLiters: 1000,
     manufacturer: "DANISCO (IFF)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Choozit MA 14",
@@ -768,7 +770,7 @@ export const culturesData: Culture[] = [
     price_numeric: 20.0,
     packLiters: 100,
     manufacturer: "DANISCO (IFF)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Choozit MA 4001",
@@ -780,13 +782,13 @@ export const culturesData: Culture[] = [
     shopUrl: "https://sklep.wanczykowka.com",
     sklepId: "wanczykowka.com",
     productUrl: "https://sklep.wanczykowka.com/kultury-bakterii-podstawowe/9-563--choozit-ma-4001.html",
-    price: "25,00 zł",
-    price_numeric: 25.0,
-    pricePrevious: 24.0,
+    price: "26,00 zł",
+    price_numeric: 26.0,
+    pricePrevious: 25.0,
     packLiters: 100,
     manufacturer: "DANISCO (IFF)",
-    lastChanged: "2026-10-27",
-    lastChecked: "2026-10-27",
+    lastChanged: "2026-12-01",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Choozit SR3",
@@ -802,7 +804,7 @@ export const culturesData: Culture[] = [
     price_numeric: 36.0,
     packLiters: 1000,
     manufacturer: "DANISCO (IFF)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Choozit TA 61",
@@ -818,7 +820,7 @@ export const culturesData: Culture[] = [
     price_numeric: 62.0,
     packLiters: 500,
     manufacturer: "DANISCO (IFF)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "CL",
@@ -834,7 +836,7 @@ export const culturesData: Culture[] = [
     price_numeric: 50.0,
     packLiters: 1000,
     manufacturer: "microMilk",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "CLC",
@@ -851,7 +853,7 @@ export const culturesData: Culture[] = [
     packLiters: 100,
     doseLabel: "2 g / 100 L",
     manufacturer: "Artiser (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "CLCH",
@@ -868,7 +870,7 @@ export const culturesData: Culture[] = [
     packLiters: 100,
     doseLabel: "2 g / 100 L",
     manufacturer: "Artiser (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "DELTA 1",
@@ -884,7 +886,7 @@ export const culturesData: Culture[] = [
     price_numeric: 19.0,
     packLiters: 100,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "DELTA 2",
@@ -902,7 +904,7 @@ export const culturesData: Culture[] = [
     packLiters: 100,
     manufacturer: "Coquard",
     lastChanged: "2026-09-08",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "EF LYO",
@@ -918,7 +920,7 @@ export const culturesData: Culture[] = [
     price_numeric: 18.0,
     packLiters: 100,
     manufacturer: "GAP Poland (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "EM",
@@ -934,7 +936,7 @@ export const culturesData: Culture[] = [
     price_numeric: 28.0,
     packLiters: 100,
     manufacturer: "Biochem s.r.l.",
-    lastChecked: "2026-11-10",
+    lastChecked: "2026-12-01",
   },
   {
     name: "EM",
@@ -950,7 +952,7 @@ export const culturesData: Culture[] = [
     price_numeric: 20.0,
     packLiters: 100,
     manufacturer: "Biochem s.r.l.",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "F-YO",
@@ -967,7 +969,7 @@ export const culturesData: Culture[] = [
     packLiters: 100,
     doseLabel: "2 g / 100 L",
     manufacturer: "Artiser (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Flav 54",
@@ -983,7 +985,7 @@ export const culturesData: Culture[] = [
     price_numeric: 36.0,
     packLiters: 500,
     manufacturer: "Wańczykówka (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "GAMMA 1",
@@ -998,7 +1000,7 @@ export const culturesData: Culture[] = [
     price: "19,00 zł",
     price_numeric: 19.0,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "GAMMA 3",
@@ -1011,7 +1013,7 @@ export const culturesData: Culture[] = [
     sklepId: "lactic.pl",
     productUrl: "https://lactic.pl/pl/p/GAMMA-3/1346",
     price: "Niedostępna",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "GEO",
@@ -1027,7 +1029,7 @@ export const culturesData: Culture[] = [
     price_numeric: 28.0,
     packLiters: 100,
     manufacturer: "microMilk",
-    lastChecked: "2026-11-10",
+    lastChecked: "2026-12-01",
   },
   {
     name: "GEO",
@@ -1043,7 +1045,7 @@ export const culturesData: Culture[] = [
     price_numeric: 20.0,
     packLiters: 100,
     manufacturer: "microMilk",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Geotrichum Candidum",
@@ -1060,7 +1062,7 @@ export const culturesData: Culture[] = [
     packLiters: 100,
     doseLabel: "3 g / 100 L",
     manufacturer: "Artiser (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Grzybek kefirowy tybetański",
@@ -1075,7 +1077,7 @@ export const culturesData: Culture[] = [
     price: "49,90 zł",
     price_numeric: 49.9,
     manufacturer: "Serowar.pl (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "HL 06 LYO",
@@ -1090,7 +1092,7 @@ export const culturesData: Culture[] = [
     price: "18,00 zł",
     price_numeric: 18.0,
     manufacturer: "GAP Poland (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "HOLDBAC LC",
@@ -1108,7 +1110,7 @@ export const culturesData: Culture[] = [
     packLiters: 1000,
     manufacturer: "DANISCO (IFF)",
     lastChanged: "2026-10-27",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "IOTA 1",
@@ -1124,7 +1126,7 @@ export const culturesData: Culture[] = [
     price_numeric: 18.0,
     packLiters: 500,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "IOTA 2",
@@ -1141,7 +1143,7 @@ export const culturesData: Culture[] = [
     packLiters: 250,
     doseLabel: "DL 1: 250-500 L",
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "IOTA 4",
@@ -1158,7 +1160,7 @@ export const culturesData: Culture[] = [
     pricePrevious: 18.0,
     manufacturer: "Coquard",
     lastChanged: "2026-09-08",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "IOTA Ca/1",
@@ -1174,7 +1176,7 @@ export const culturesData: Culture[] = [
     price_numeric: 19.0,
     packLiters: 100,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "IOTA Ca/2",
@@ -1190,7 +1192,7 @@ export const culturesData: Culture[] = [
     price_numeric: 19.0,
     packLiters: 100,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "IOTA CL1",
@@ -1208,7 +1210,7 @@ export const culturesData: Culture[] = [
     packLiters: 100,
     manufacturer: "Coquard",
     lastChanged: "2026-08-22",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "IOTA CL2",
@@ -1224,7 +1226,7 @@ export const culturesData: Culture[] = [
     price_numeric: 19.0,
     packLiters: 100,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "IOTA FETA",
@@ -1240,7 +1242,7 @@ export const culturesData: Culture[] = [
     price_numeric: 19.0,
     packLiters: 100,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "IOTA FF1",
@@ -1256,7 +1258,7 @@ export const culturesData: Culture[] = [
     price_numeric: 18.0,
     packLiters: 100,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "IOTA FF2",
@@ -1272,7 +1274,7 @@ export const culturesData: Culture[] = [
     price_numeric: 38.5,
     packLiters: 100,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "IOTA KEFIR 2",
@@ -1291,7 +1293,7 @@ export const culturesData: Culture[] = [
     doseLabel: "DL 1: 20-25 L",
     manufacturer: "Coquard",
     lastChanged: "2026-09-08",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "IOTA KEFIR 3",
@@ -1310,7 +1312,7 @@ export const culturesData: Culture[] = [
     doseLabel: "DL 1: 20-25 L",
     manufacturer: "Coquard",
     lastChanged: "2026-09-08",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "IOTA M",
@@ -1326,7 +1328,7 @@ export const culturesData: Culture[] = [
     price_numeric: 22.0,
     packLiters: 100,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "IOTA PETIT BLEU",
@@ -1342,7 +1344,7 @@ export const culturesData: Culture[] = [
     price_numeric: 21.0,
     packLiters: 100,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "IOTA PROBI 1",
@@ -1361,7 +1363,7 @@ export const culturesData: Culture[] = [
     doseLabel: "DL 1: 20-25 L",
     manufacturer: "Coquard",
     lastChanged: "2026-09-08",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "IOTA RACLETTE",
@@ -1377,7 +1379,7 @@ export const culturesData: Culture[] = [
     price_numeric: 19.0,
     packLiters: 100,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "IOTA ST NECTAIRE 1",
@@ -1393,7 +1395,7 @@ export const culturesData: Culture[] = [
     price_numeric: 18.0,
     packLiters: 100,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "IOTA V",
@@ -1410,7 +1412,7 @@ export const culturesData: Culture[] = [
     packLiters: 100,
     doseLabel: "DL 1: 100 L mleka surowego",
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "KAPPA 1",
@@ -1426,7 +1428,7 @@ export const culturesData: Culture[] = [
     price_numeric: 19.0,
     packLiters: 50,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "KAPPA 2",
@@ -1442,7 +1444,7 @@ export const culturesData: Culture[] = [
     price_numeric: 19.0,
     packLiters: 50,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "KAPPA 3",
@@ -1458,7 +1460,7 @@ export const culturesData: Culture[] = [
     price_numeric: 19.0,
     packLiters: 50,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "KAPPA 4",
@@ -1475,7 +1477,7 @@ export const culturesData: Culture[] = [
     packLiters: 250,
     doseLabel: "DL 1: 250-500 L",
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Kefir 31",
@@ -1492,7 +1494,7 @@ export const culturesData: Culture[] = [
     packLiters: 100,
     doseLabel: "1 g / 10 L",
     manufacturer: "Biochem s.r.l.",
-    lastChecked: "2026-11-10",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Kefir 31",
@@ -1508,7 +1510,7 @@ export const culturesData: Culture[] = [
     price_numeric: 20.0,
     packLiters: 100,
     manufacturer: "Biochem s.r.l.",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Kefir 41 LYO",
@@ -1524,7 +1526,7 @@ export const culturesData: Culture[] = [
     price_numeric: 18.0,
     packLiters: 100,
     manufacturer: "GAP Poland (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Kefir 51",
@@ -1540,7 +1542,7 @@ export const culturesData: Culture[] = [
     price_numeric: 20.0,
     packLiters: 100,
     manufacturer: "Biochem s.r.l.",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Kefir DA",
@@ -1556,7 +1558,7 @@ export const culturesData: Culture[] = [
     price_numeric: 24.9,
     packLiters: 100,
     manufacturer: "DANISCO (IFF)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "KFA1",
@@ -1572,7 +1574,7 @@ export const culturesData: Culture[] = [
     price_numeric: 55.0,
     packLiters: 1000,
     manufacturer: "microMilk",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "KFB1/2",
@@ -1590,7 +1592,7 @@ export const culturesData: Culture[] = [
     packLiters: 1000,
     manufacturer: "microMilk",
     lastChanged: "2026-10-27",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "KFF",
@@ -1607,7 +1609,7 @@ export const culturesData: Culture[] = [
     packLiters: 100,
     doseLabel: "2 g / 100 L",
     manufacturer: "Artiser (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Kultury bakterii do jogurtu",
@@ -1624,7 +1626,7 @@ export const culturesData: Culture[] = [
     packLiters: 30,
     doseLabel: "0,3 g / 3 L",
     manufacturer: "Browin (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Kultury bakterii do jogurtu",
@@ -1641,7 +1643,7 @@ export const culturesData: Culture[] = [
     packLiters: 25,
     doseLabel: "0,3 g / 3 L",
     manufacturer: "Browin (marka własna)",
-    lastChecked: "2026-11-10",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Kultury bakterii do jogurtu",
@@ -1658,7 +1660,7 @@ export const culturesData: Culture[] = [
     packLiters: 25,
     doseLabel: "0,3 g / 3 L",
     manufacturer: "Browin (marka własna)",
-    lastChecked: "2026-11-10",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Kultury bakterii do kefiru i kwaśnego mleka",
@@ -1675,7 +1677,7 @@ export const culturesData: Culture[] = [
     packLiters: 25,
     doseLabel: "0,5-2 g / 10 L",
     manufacturer: "Browin (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Kultury bakterii do sera gouda",
@@ -1692,7 +1694,7 @@ export const culturesData: Culture[] = [
     packLiters: 40,
     doseLabel: "0,5 g / 6 L",
     manufacturer: "Browin (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Kultury bakterii do sera gouda",
@@ -1709,7 +1711,7 @@ export const culturesData: Culture[] = [
     packLiters: 50,
     doseLabel: "0,5 g / 6 L",
     manufacturer: "Browin (marka własna)",
-    lastChecked: "2026-11-10",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Kultury bakterii do sera greckiego",
@@ -1726,7 +1728,7 @@ export const culturesData: Culture[] = [
     packLiters: 40,
     doseLabel: "0,4 g / 6 L",
     manufacturer: "Browin (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Kultury bakterii do sera greckiego",
@@ -1743,7 +1745,7 @@ export const culturesData: Culture[] = [
     packLiters: 50,
     doseLabel: "0,4 g / 6 L",
     manufacturer: "Browin (marka własna)",
-    lastChecked: "2026-11-10",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Kultury bakterii do sera greckiego",
@@ -1759,7 +1761,7 @@ export const culturesData: Culture[] = [
     price_numeric: 18.3,
     doseLabel: "0,4 g / 6 L",
     manufacturer: "Browin (marka własna)",
-    lastChecked: "2026-11-10",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Kultury bakterii do twarogu",
@@ -1776,7 +1778,7 @@ export const culturesData: Culture[] = [
     packLiters: 50,
     doseLabel: "0,3 g / 5 L",
     manufacturer: "Browin (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Kultury bakterii do twarogu",
@@ -1793,7 +1795,7 @@ export const culturesData: Culture[] = [
     packLiters: 50,
     doseLabel: "0,3 g / 5 L",
     manufacturer: "Browin (marka własna)",
-    lastChecked: "2026-11-10",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Kultury bakterii do twarogu",
@@ -1809,7 +1811,7 @@ export const culturesData: Culture[] = [
     price_numeric: 16.5,
     doseLabel: "0,3 g / 5 L",
     manufacturer: "Browin (marka własna)",
-    lastChecked: "2026-11-10",
+    lastChecked: "2026-12-01",
   },
   {
     name: "LAMBDA 10",
@@ -1825,7 +1827,7 @@ export const culturesData: Culture[] = [
     price_numeric: 18.0,
     packLiters: 20,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "LAMBDA 12",
@@ -1841,7 +1843,7 @@ export const culturesData: Culture[] = [
     price_numeric: 17.0,
     packLiters: 20,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "LAMBDA 3",
@@ -1858,7 +1860,7 @@ export const culturesData: Culture[] = [
     packLiters: 20,
     manufacturer: "Coquard",
     strainRatio: "50:50",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "LAMBDA 6",
@@ -1875,7 +1877,7 @@ export const culturesData: Culture[] = [
     packLiters: 20,
     manufacturer: "Coquard",
     strainRatio: "80:20",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "LAMBDA 7",
@@ -1892,7 +1894,7 @@ export const culturesData: Culture[] = [
     packLiters: 20,
     manufacturer: "Coquard",
     strainRatio: "80:20",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "LAMBDA 8",
@@ -1909,7 +1911,7 @@ export const culturesData: Culture[] = [
     packLiters: 20,
     manufacturer: "Coquard",
     strainRatio: "80:20",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "LAMBDA 9",
@@ -1926,7 +1928,7 @@ export const culturesData: Culture[] = [
     packLiters: 20,
     manufacturer: "Coquard",
     strainRatio: "80:20",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "LCR",
@@ -1941,7 +1943,7 @@ export const culturesData: Culture[] = [
     price: "28,00 zł",
     price_numeric: 28.0,
     manufacturer: "Biochem s.r.l.",
-    lastChecked: "2026-11-10",
+    lastChecked: "2026-12-01",
   },
   {
     name: "LCR",
@@ -1957,7 +1959,7 @@ export const culturesData: Culture[] = [
     price_numeric: 20.0,
     packLiters: 100,
     manufacturer: "Biochem s.r.l.",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "LHT",
@@ -1973,7 +1975,7 @@ export const culturesData: Culture[] = [
     price_numeric: 50.0,
     packLiters: 1000,
     manufacturer: "microMilk",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "LHT",
@@ -1989,7 +1991,7 @@ export const culturesData: Culture[] = [
     price_numeric: 20.0,
     packLiters: 100,
     manufacturer: "Wańczykówka (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "LHTB",
@@ -2005,7 +2007,7 @@ export const culturesData: Culture[] = [
     price_numeric: 50.0,
     packLiters: 1000,
     manufacturer: "microMilk",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "LHTBME",
@@ -2021,7 +2023,7 @@ export const culturesData: Culture[] = [
     price_numeric: 50.0,
     packLiters: 1000,
     manufacturer: "microMilk",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "LP",
@@ -2037,7 +2039,7 @@ export const culturesData: Culture[] = [
     price_numeric: 20.0,
     packLiters: 100,
     manufacturer: "Biochem s.r.l.",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "M",
@@ -2054,7 +2056,7 @@ export const culturesData: Culture[] = [
     packLiters: 100,
     doseLabel: "1 g / 10 L",
     manufacturer: "Biochem s.r.l.",
-    lastChecked: "2026-11-10",
+    lastChecked: "2026-12-01",
   },
   {
     name: "M",
@@ -2070,7 +2072,7 @@ export const culturesData: Culture[] = [
     price_numeric: 20.0,
     packLiters: 100,
     manufacturer: "Biochem s.r.l.",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "MA",
@@ -2086,7 +2088,7 @@ export const culturesData: Culture[] = [
     price_numeric: 50.0,
     packLiters: 1000,
     manufacturer: "microMilk",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "ME",
@@ -2102,7 +2104,7 @@ export const culturesData: Culture[] = [
     price_numeric: 50.0,
     packLiters: 1000,
     manufacturer: "microMilk",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "MFC",
@@ -2119,7 +2121,7 @@ export const culturesData: Culture[] = [
     packLiters: 100,
     doseLabel: "1 g / 10 L",
     manufacturer: "Biochem s.r.l.",
-    lastChecked: "2026-11-10",
+    lastChecked: "2026-12-01",
   },
   {
     name: "MFC",
@@ -2135,7 +2137,7 @@ export const culturesData: Culture[] = [
     price_numeric: 20.0,
     packLiters: 100,
     manufacturer: "Biochem s.r.l.",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "microMilk Kefir KFB1",
@@ -2151,7 +2153,7 @@ export const culturesData: Culture[] = [
     price_numeric: 39.0,
     packLiters: 500,
     manufacturer: "microMilk",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "microMilk LHTB",
@@ -2167,7 +2169,7 @@ export const culturesData: Culture[] = [
     price_numeric: 32.0,
     packLiters: 100,
     manufacturer: "microMilk",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "microMilk LHTBM",
@@ -2183,7 +2185,7 @@ export const culturesData: Culture[] = [
     price_numeric: 20.0,
     packLiters: 100,
     manufacturer: "microMilk",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "microMilk ME",
@@ -2199,7 +2201,7 @@ export const culturesData: Culture[] = [
     price_numeric: 32.0,
     packLiters: 500,
     manufacturer: "microMilk",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "microMilk MO (Feta)",
@@ -2215,7 +2217,7 @@ export const culturesData: Culture[] = [
     price_numeric: 32.0,
     packLiters: 100,
     manufacturer: "microMilk",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "microMilk T (Mozzarella)",
@@ -2231,7 +2233,7 @@ export const culturesData: Culture[] = [
     price_numeric: 20.0,
     packLiters: 100,
     manufacturer: "microMilk",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "microMilk TB (Taleggio)",
@@ -2247,7 +2249,7 @@ export const culturesData: Culture[] = [
     price_numeric: 20.0,
     packLiters: 100,
     manufacturer: "microMilk",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "microMilk TB/B (Caciotta)",
@@ -2263,7 +2265,7 @@ export const culturesData: Culture[] = [
     price_numeric: 20.0,
     packLiters: 100,
     manufacturer: "microMilk",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "microMilk TME",
@@ -2279,7 +2281,7 @@ export const culturesData: Culture[] = [
     price_numeric: 20.0,
     packLiters: 100,
     manufacturer: "microMilk",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "microMilk Y",
@@ -2295,7 +2297,7 @@ export const culturesData: Culture[] = [
     price_numeric: 20.0,
     packLiters: 100,
     manufacturer: "microMilk",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "microMilk Y-Probiotyczny",
@@ -2311,7 +2313,7 @@ export const culturesData: Culture[] = [
     price_numeric: 22.0,
     packLiters: 100,
     manufacturer: "microMilk",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "microMilk YG (Jogurt Grecki)",
@@ -2327,7 +2329,7 @@ export const culturesData: Culture[] = [
     price_numeric: 20.0,
     packLiters: 100,
     manufacturer: "microMilk",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "ML",
@@ -2344,7 +2346,7 @@ export const culturesData: Culture[] = [
     packLiters: 100,
     doseLabel: "2 g / 100 L",
     manufacturer: "Artiser (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "ML-O",
@@ -2361,7 +2363,7 @@ export const culturesData: Culture[] = [
     packLiters: 100,
     doseLabel: "2 g / 100 L",
     manufacturer: "Artiser (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "MLE",
@@ -2378,7 +2380,7 @@ export const culturesData: Culture[] = [
     packLiters: 100,
     doseLabel: "2 g / 100 L",
     manufacturer: "Artiser (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "MLL",
@@ -2395,7 +2397,7 @@ export const culturesData: Culture[] = [
     packLiters: 100,
     doseLabel: "2 g / 100 L",
     manufacturer: "Artiser (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "MO",
@@ -2411,7 +2413,7 @@ export const culturesData: Culture[] = [
     price_numeric: 50.0,
     packLiters: 1000,
     manufacturer: "microMilk",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "MP 62 LYO",
@@ -2426,7 +2428,7 @@ export const culturesData: Culture[] = [
     price: "18,00 zł",
     price_numeric: 18.0,
     manufacturer: "GAP Poland (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "MSE",
@@ -2438,12 +2440,11 @@ export const culturesData: Culture[] = [
     shopUrl: "https://nomart.pl",
     sklepId: "nomart.pl",
     productUrl: "https://sklep.nomart.pl/14674523-kultura-starterowa-gouda-cheddar-ser-korycinski-maslo-10g",
-    price: "28,00 zł",
-    price_numeric: 28.0,
+    price: "Niedostępna",
     packLiters: 100,
     doseLabel: "1 g / 10 L",
     manufacturer: "Biochem s.r.l.",
-    lastChecked: "2026-11-10",
+    lastChecked: "2026-12-01",
   },
   {
     name: "MSE",
@@ -2459,7 +2460,7 @@ export const culturesData: Culture[] = [
     price_numeric: 20.0,
     packLiters: 100,
     manufacturer: "Biochem s.r.l.",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "MSE-910",
@@ -2475,7 +2476,7 @@ export const culturesData: Culture[] = [
     price_numeric: 20.0,
     packLiters: 100,
     manufacturer: "Biochem s.r.l.",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "MSO",
@@ -2492,7 +2493,7 @@ export const culturesData: Culture[] = [
     packLiters: 100,
     doseLabel: "1 g / 10 L",
     manufacturer: "Biochem s.r.l.",
-    lastChecked: "2026-11-10",
+    lastChecked: "2026-12-01",
   },
   {
     name: "MSO",
@@ -2508,7 +2509,7 @@ export const culturesData: Culture[] = [
     price_numeric: 20.0,
     packLiters: 100,
     manufacturer: "Biochem s.r.l.",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "MSO-11",
@@ -2525,7 +2526,7 @@ export const culturesData: Culture[] = [
     packLiters: 100,
     doseLabel: "1 g / 10 L",
     manufacturer: "Biochem s.r.l.",
-    lastChecked: "2026-11-10",
+    lastChecked: "2026-12-01",
   },
   {
     name: "MSO-11",
@@ -2541,7 +2542,7 @@ export const culturesData: Culture[] = [
     price_numeric: 20.0,
     packLiters: 100,
     manufacturer: "Biochem s.r.l.",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "MST",
@@ -2558,7 +2559,7 @@ export const culturesData: Culture[] = [
     packLiters: 100,
     doseLabel: "1 g / 10 L",
     manufacturer: "Biochem s.r.l.",
-    lastChecked: "2026-11-10",
+    lastChecked: "2026-12-01",
   },
   {
     name: "MST",
@@ -2574,7 +2575,7 @@ export const culturesData: Culture[] = [
     price_numeric: 20.0,
     packLiters: 100,
     manufacturer: "Biochem s.r.l.",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "MSY",
@@ -2590,7 +2591,7 @@ export const culturesData: Culture[] = [
     price_numeric: 20.0,
     packLiters: 100,
     manufacturer: "Biochem s.r.l.",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "MYE",
@@ -2606,7 +2607,7 @@ export const culturesData: Culture[] = [
     price_numeric: 20.0,
     packLiters: 100,
     manufacturer: "Biochem s.r.l.",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "OMEGA 1",
@@ -2622,7 +2623,7 @@ export const culturesData: Culture[] = [
     price_numeric: 19.0,
     packLiters: 100,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "OMEGA 2",
@@ -2638,7 +2639,7 @@ export const culturesData: Culture[] = [
     price_numeric: 19.0,
     packLiters: 100,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "OMEGA 3",
@@ -2654,7 +2655,7 @@ export const culturesData: Culture[] = [
     price_numeric: 19.0,
     packLiters: 100,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "OMEGA 4",
@@ -2670,7 +2671,7 @@ export const culturesData: Culture[] = [
     price_numeric: 19.0,
     packLiters: 100,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "P-YO",
@@ -2687,7 +2688,7 @@ export const culturesData: Culture[] = [
     packLiters: 100,
     doseLabel: "2 g / 100 L",
     manufacturer: "Artiser (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "PB LYO",
@@ -2702,7 +2703,7 @@ export const culturesData: Culture[] = [
     price: "18,00 zł",
     price_numeric: 18.0,
     manufacturer: "GAP Poland (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "PBat 91 LYO",
@@ -2719,7 +2720,7 @@ export const culturesData: Culture[] = [
     packLiters: 500,
     doseLabel: "1 doza / 100 L",
     manufacturer: "GAP Poland (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "PC",
@@ -2736,7 +2737,7 @@ export const culturesData: Culture[] = [
     packLiters: 100,
     doseLabel: "1 g / 10 L",
     manufacturer: "Biochem s.r.l.",
-    lastChecked: "2026-11-10",
+    lastChecked: "2026-12-01",
   },
   {
     name: "PC",
@@ -2752,7 +2753,7 @@ export const culturesData: Culture[] = [
     price_numeric: 20.0,
     packLiters: 100,
     manufacturer: "Biochem s.r.l.",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Penicillium candidum",
@@ -2768,7 +2769,7 @@ export const culturesData: Culture[] = [
     price_numeric: 18.0,
     packLiters: 100,
     manufacturer: "GAP Poland (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Penicillium Candidum",
@@ -2785,7 +2786,7 @@ export const culturesData: Culture[] = [
     packLiters: 100,
     doseLabel: "3 g / 100 L",
     manufacturer: "Artiser (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Penicillium Candidum PC 22",
@@ -2801,7 +2802,7 @@ export const culturesData: Culture[] = [
     price_numeric: 18.4,
     packLiters: 250,
     manufacturer: "DANISCO (IFF)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Penicillium Candidum PC Neige",
@@ -2819,7 +2820,7 @@ export const culturesData: Culture[] = [
     packLiters: 500,
     manufacturer: "DANISCO (IFF)",
     lastChanged: "2026-10-27",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Penicillium roqueforti",
@@ -2835,7 +2836,7 @@ export const culturesData: Culture[] = [
     price_numeric: 23.0,
     packLiters: 100,
     manufacturer: "GAP Poland (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Penicillium Roqueforti",
@@ -2852,7 +2853,7 @@ export const culturesData: Culture[] = [
     packLiters: 100,
     doseLabel: "3 g / 100 L",
     manufacturer: "Artiser (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Penicillium roqueforti PA",
@@ -2868,7 +2869,7 @@ export const culturesData: Culture[] = [
     price_numeric: 25.45,
     packLiters: 500,
     manufacturer: "DANISCO (IFF)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Penicillium roqueforti PV",
@@ -2884,7 +2885,7 @@ export const culturesData: Culture[] = [
     price_numeric: 25.45,
     packLiters: 500,
     manufacturer: "DANISCO (IFF)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "PG",
@@ -2900,7 +2901,7 @@ export const culturesData: Culture[] = [
     price_numeric: 28.0,
     packLiters: 100,
     manufacturer: "Biochem s.r.l.",
-    lastChecked: "2026-11-10",
+    lastChecked: "2026-12-01",
   },
   {
     name: "PG",
@@ -2916,7 +2917,7 @@ export const culturesData: Culture[] = [
     price_numeric: 20.0,
     packLiters: 100,
     manufacturer: "Biochem s.r.l.",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "PP",
@@ -2931,7 +2932,7 @@ export const culturesData: Culture[] = [
     price: "28,00 zł",
     price_numeric: 28.0,
     manufacturer: "Biochem s.r.l.",
-    lastChecked: "2026-11-10",
+    lastChecked: "2026-12-01",
   },
   {
     name: "PP",
@@ -2947,7 +2948,7 @@ export const culturesData: Culture[] = [
     price_numeric: 20.0,
     packLiters: 100,
     manufacturer: "Biochem s.r.l.",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Probat 222",
@@ -2963,7 +2964,7 @@ export const culturesData: Culture[] = [
     price_numeric: 23.0,
     packLiters: 100,
     manufacturer: "DANISCO (IFF)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Propionibacterium",
@@ -2980,7 +2981,7 @@ export const culturesData: Culture[] = [
     packLiters: 100,
     doseLabel: "2 g / 100 L",
     manufacturer: "Artiser (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Propionibakterium PX",
@@ -2996,7 +2997,7 @@ export const culturesData: Culture[] = [
     price_numeric: 43.9,
     packLiters: 500,
     manufacturer: "DANISCO (IFF)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Protective LYO",
@@ -3013,7 +3014,7 @@ export const culturesData: Culture[] = [
     packLiters: 1000,
     doseLabel: "1 doza / 100 L",
     manufacturer: "GAP Poland (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "RQ",
@@ -3030,7 +3031,7 @@ export const culturesData: Culture[] = [
     packLiters: 100,
     doseLabel: "1 g / 10 L",
     manufacturer: "Biochem s.r.l.",
-    lastChecked: "2026-11-10",
+    lastChecked: "2026-12-01",
   },
   {
     name: "RQ",
@@ -3042,11 +3043,13 @@ export const culturesData: Culture[] = [
     shopUrl: "https://serowar.pl",
     sklepId: "serowar.pl",
     productUrl: "https://serowar.pl/pl/p/RQ-plesn-Penicillium-roqueforti/121",
-    price: "20,00 zł",
-    price_numeric: 20.0,
+    price: "10,00 zł",
+    price_numeric: 10.0,
+    pricePrevious: 20.0,
     packLiters: 100,
     manufacturer: "Biochem s.r.l.",
-    lastChecked: "2026-10-27",
+    lastChanged: "2026-12-01",
+    lastChecked: "2026-12-01",
   },
   {
     name: "SH LYO",
@@ -3061,7 +3064,7 @@ export const culturesData: Culture[] = [
     price: "18,00 zł",
     price_numeric: 18.0,
     manufacturer: "GAP Poland (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "SIGMA 15",
@@ -3078,7 +3081,7 @@ export const culturesData: Culture[] = [
     packLiters: 100,
     doseLabel: "1 fiolka / 100-200 L",
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "SIGMA 17",
@@ -3095,7 +3098,7 @@ export const culturesData: Culture[] = [
     packLiters: 100,
     doseLabel: "1 fiolka / 100-200 L",
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "SIGMA 22 (Debaryomyces Hansenii)",
@@ -3112,7 +3115,7 @@ export const culturesData: Culture[] = [
     packLiters: 100,
     doseLabel: "1 dawka / 100-200 L",
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "SIGMA 30",
@@ -3129,7 +3132,7 @@ export const culturesData: Culture[] = [
     packLiters: 100,
     doseLabel: "1 fiolka / 100-200 L",
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "SIGMA 41",
@@ -3145,7 +3148,7 @@ export const culturesData: Culture[] = [
     price_numeric: 25.0,
     packLiters: 500,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "SIGMA 43",
@@ -3161,7 +3164,7 @@ export const culturesData: Culture[] = [
     price_numeric: 23.0,
     packLiters: 500,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "SIGMA 54",
@@ -3178,7 +3181,7 @@ export const culturesData: Culture[] = [
     packLiters: 100,
     doseLabel: "1 fiolka / 100-200 L",
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "SIGMA 55",
@@ -3195,7 +3198,7 @@ export const culturesData: Culture[] = [
     packLiters: 100,
     doseLabel: "1 fiolka / 100-200 L",
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "SIGMA 63",
@@ -3212,7 +3215,7 @@ export const culturesData: Culture[] = [
     packLiters: 100,
     doseLabel: "1 fiolka / 100-200 L",
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "SIGMA 75",
@@ -3229,7 +3232,7 @@ export const culturesData: Culture[] = [
     packLiters: 250,
     doseLabel: "1 fiolka / 250 L",
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "SIGMA 96 SP",
@@ -3245,7 +3248,7 @@ export const culturesData: Culture[] = [
     price_numeric: 28.0,
     packLiters: 500,
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "SIGMA 97",
@@ -3262,7 +3265,7 @@ export const culturesData: Culture[] = [
     packLiters: 250,
     doseLabel: "1 fiolka / 250 L",
     manufacturer: "Coquard",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "SLBH",
@@ -3278,7 +3281,7 @@ export const culturesData: Culture[] = [
     price_numeric: 20.0,
     packLiters: 100,
     manufacturer: "Biochem s.r.l.",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "SM 02 LYO",
@@ -3295,7 +3298,7 @@ export const culturesData: Culture[] = [
     packLiters: 5,
     doseLabel: "1 doza / 5 L",
     manufacturer: "GAP Poland (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "SR 62 LYO",
@@ -3325,7 +3328,7 @@ export const culturesData: Culture[] = [
     price_numeric: 50.0,
     packLiters: 1000,
     manufacturer: "microMilk",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "TME",
@@ -3341,7 +3344,7 @@ export const culturesData: Culture[] = [
     price_numeric: 50.0,
     packLiters: 1000,
     manufacturer: "microMilk",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "TW 31 LYO",
@@ -3357,7 +3360,7 @@ export const culturesData: Culture[] = [
     price_numeric: 18.0,
     packLiters: 100,
     manufacturer: "GAP Poland (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "VEGE C LYO",
@@ -3372,7 +3375,7 @@ export const culturesData: Culture[] = [
     price: "30,00 zł",
     price_numeric: 30.0,
     packLiters: 100,
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Y 92 LYO",
@@ -3388,7 +3391,7 @@ export const culturesData: Culture[] = [
     price_numeric: 18.0,
     packLiters: 100,
     manufacturer: "GAP Poland (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "YO 122",
@@ -3404,7 +3407,7 @@ export const culturesData: Culture[] = [
     price_numeric: 20.0,
     packLiters: 100,
     manufacturer: "Biochem s.r.l.",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "YO 56 LYO",
@@ -3420,7 +3423,7 @@ export const culturesData: Culture[] = [
     price_numeric: 18.0,
     packLiters: 100,
     manufacturer: "GAP Poland (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "YO-B1 LYO",
@@ -3436,7 +3439,7 @@ export const culturesData: Culture[] = [
     price_numeric: 14.85,
     doseLabel: "1 doza / 1-3 L",
     manufacturer: "GAP Poland (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Yo-Mix 215",
@@ -3452,7 +3455,7 @@ export const culturesData: Culture[] = [
     price_numeric: 19.9,
     packLiters: 100,
     manufacturer: "DANISCO (IFF)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Yo-Mix 401",
@@ -3468,7 +3471,7 @@ export const culturesData: Culture[] = [
     price_numeric: 17.9,
     packLiters: 100,
     manufacturer: "DANISCO (IFF)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Yo-Mix 495",
@@ -3484,7 +3487,7 @@ export const culturesData: Culture[] = [
     price_numeric: 17.9,
     packLiters: 100,
     manufacturer: "DANISCO (IFF)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Yo-Mix 601",
@@ -3500,7 +3503,7 @@ export const culturesData: Culture[] = [
     price_numeric: 15.9,
     packLiters: 100,
     manufacturer: "DANISCO (IFF)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "Yo-Mix 883",
@@ -3516,7 +3519,7 @@ export const culturesData: Culture[] = [
     price_numeric: 17.9,
     packLiters: 100,
     manufacturer: "DANISCO (IFF)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
   {
     name: "YPB LYO",
@@ -3531,6 +3534,6 @@ export const culturesData: Culture[] = [
     price: "18,00 zł",
     price_numeric: 18.0,
     manufacturer: "GAP Poland (marka własna)",
-    lastChecked: "2026-10-27",
+    lastChecked: "2026-12-01",
   },
 ];
