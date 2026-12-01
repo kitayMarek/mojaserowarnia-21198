@@ -79,7 +79,6 @@ const AdminCultureClicks = lazy(() => import("./pages/AdminCultureClicks"));
 const AdminFeedIngredients = lazy(() => import("./pages/AdminFeedIngredients"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 const SystemEwidencji = lazy(() => import("./pages/SystemEwidencji"));
-const Wiadomosci = lazy(() => import("./pages/Wiadomosci"));
 const AutomatyzacjaSocialMedia = lazy(() => import("./pages/AutomatyzacjaSocialMedia"));
 const Slownik = lazy(() => import("./pages/Slownik"));
 const BotyAi = lazy(() => import("./pages/BotyAi"));
@@ -215,7 +214,11 @@ const App = () => (
             <Route path="/kontakt" element={<Contact />} />
             <Route path="/nota-prawna" element={<NotaPrawna />} />
             <Route path="/system-ewidencji" element={<SystemEwidencji />} />
-            <Route path="/wiadomosci" element={<Wiadomosci />} />
+            {/* Dział Wiadomości zdjęty 1.12.2026 na prośbę Marka („na razie”): wiadomości
+                stały od 15.08. Strona zostaje w src/pages/Wiadomosci.tsx, skrypt
+                scripts/wiadomosci-rss.py, mirror i wiadomosci.json w historii gita.
+                Powrót = trasa, menu (navItems.ts), link na stronie głównej, mirror,
+                sitemap, llms.txt, gen-indeks.py i wpis w odswiezanie.json. */}
             <Route path="/automatyzacja-social-media" element={<AutomatyzacjaSocialMedia />} />
             <Route path="/slownik" element={<Slownik />} />
             <Route path="/boty-ai" element={<BotyAi />} />

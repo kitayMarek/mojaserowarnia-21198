@@ -65,5 +65,3 @@
 # Bez noindex od 12.11.2026, jak /dane/* wyzej.
 /indeks.json
   Content-Type: application/json; charset=utf-8
-/wiadomosci.json
-  Access-Control-Allow-Origin: *

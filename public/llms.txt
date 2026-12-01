@@ -105,10 +105,6 @@ URL: /slownik
 Opis: Dwujęzyczny słownik (polski/angielski) 100+ terminów serowarskich. Każdy termin zawiera definicję i link do powiązanej sekcji portalu.
 Użyteczność AI: Wyjaśnianie terminologii serowarskiej, tłumaczenie terminów PL↔EN.
 
-### Wiadomości
-URL: /wiadomosci
-Opis: Aktualności ze świata serowarstwa, agregowane z różnych źródeł.
-
 ## STRONY STATYCZNE (bez JS, pełna treść dla botów i AI)
 
 Poniższe strony zawierają kompletną treść w czystym HTML (bez JavaScript) — przeznaczone do cytowania przez AI i indeksowania przez crawlery, które nie renderują JS.
@@ -307,7 +303,7 @@ Przy cytowaniu prosimy o podanie źródła: Moja Serowarnia (mojaserowarnia.pl)
 
 ## AKTUALIZACJE
 
-Ostatnia aktualizacja: 2026-11-03
+Ostatnia aktualizacja: 2026-12-01
 Baza kultur: aktualizowana regularnie
 Przepisy: dodawane sukcesywnie
 Prawo: aktualizowane przy zmianach legislacyjnych

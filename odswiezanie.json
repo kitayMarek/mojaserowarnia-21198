@@ -204,16 +204,6 @@
       "opiekun": "Serowarnia Główna"
     },
     {
-      "id": "wiadomosci",
-      "co": "Dział Wiadomości (/wiadomosci, link ze strony głównej): wiadomości z kanałów RSS i banery",
-      "zrodlo": "kanały RSS (m.in. cheesereporter.com) i tabela news_banners w Supabase Serowarni",
-      "rodzaj": "recznie",
-      "co_ile_dni": 7,
-      "ostatnio_z": { "url": "https://mojaserowarnia.pl/wiadomosci.json", "pole": "wygenerowano" },
-      "jak": "`python scripts/wiadomosci-rss.py` i wdrożenie. Czeka na decyzję Marka: odświeżać co tydzień albo zdjąć dział",
-      "opiekun": "Serowarnia Główna"
-    },
-    {
       "id": "nowe-w-serwisie",
       "co": "Ramka „Nowe w serwisie” na stronie głównej",
       "zrodlo": "src/data/noweWSerwisie.ts",

@@ -1,7 +1,7 @@
 // Jedna lista dla calej nawigacji: sidebar i pelnoekranowy "Spis tresci"
 // czytaja ten sam obiekt, wiec nowa strona pojawia sie w obu miejscach naraz.
 import {
-  FlaskConical, ChefHat, GraduationCap, Calculator, Scale, Newspaper, ClipboardList, Mail, ScrollText, Droplets, Store, Milk, Compass,
+  FlaskConical, ChefHat, GraduationCap, Calculator, Scale, ClipboardList, Mail, ScrollText, Droplets, Store, Milk, Compass,
   type LucideIcon,
 } from "lucide-react";
 import { mleczneProdukty, sciezkaMlecznegoProduktu } from "@/data/mleczneProdukty";
@@ -129,7 +129,6 @@ export const navItems: NavItem[] = [
     ],
   },
   { label: "Serowarnie w Polsce", href: "/serowarnie", icon: Store, color: "emerald" },
-  { label: "Wiadomości", href: "/wiadomosci", icon: Newspaper, color: "cyan" },
   { label: "Ewidencja RHD", href: "/system-ewidencji", icon: ClipboardList, color: "teal" },
   { label: "Kontakt", href: "/kontakt", icon: Mail, color: "slate" },
 

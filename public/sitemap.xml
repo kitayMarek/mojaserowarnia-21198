@@ -612,14 +612,6 @@
     <priority>0.6</priority>
   </url>
 
-  <!-- WIADOMOŚCI -->
-  <url>
-    <loc>https://mojaserowarnia.pl/wiadomosci</loc>
-    <lastmod>2026-09-07</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.7</priority>
-  </url>
-
   <!-- INNE STRONY PUBLICZNE -->
   <url>
     <loc>https://mojaserowarnia.pl/kontakt</loc>

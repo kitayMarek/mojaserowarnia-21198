@@ -82,7 +82,7 @@ TEKST_RECZNY = {
 
 STRONY = {
     "/", "/baza-kultur", "/porownywarka-kultur", "/slownik", "/narzedzia",
-    "/porownanie-wartosci-odzywczych", "/serowarnie", "/wiadomosci", "/system-ewidencji",
+    "/porownanie-wartosci-odzywczych", "/serowarnie", "/system-ewidencji",
 }
 PRAWO = {"/etykieta-rhd", "/etykieta-do-sprzedazy-rhd", "/faktura-vat-rr", "/jak-wystawic-fakture-vat-rr"}
 

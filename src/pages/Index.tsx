@@ -188,9 +188,6 @@ const Index = () => (
               </li>
             ))}
           </ul>
-          <Link to="/wiadomosci" className="mt-1 text-sm text-muted-foreground underline underline-offset-2 hover:text-primary">
-            Wiadomości ze świata serowarstwa
-          </Link>
         </section>
       </div>
     </main>
