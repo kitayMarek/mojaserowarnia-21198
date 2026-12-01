@@ -1,0 +1,231 @@
+{
+  "wersja": 1,
+  "modul": "moja-pasza",
+  "opis": "Rejestr odświeżania Mojej Paszy (mojapasza.com, łącznik mojapasza.com/mcp; kod w repo MojaPasza). Zasada: ARCHITEKTURA.md huba, rozdział „Świeżość danych”. Spisany z audytu 1.12.2026. Dane od huba (kopia sklepów, wyszukiwarki sklepów, ceny rynkowe, przepisy) pilnuje rejestr huba, tu ich nie powtarzamy. Migawka = src/data/dodatkiPaszowe.ts w repo MojaPasza; baza = tabele feed_offers i feed_ingredients w projekcie Supabase strony.",
+  "pozycje": [
+    {
+      "id": "ceny-ofert-wpis",
+      "co": "Ceny i dostępność 194 ofert pasz w 41 sklepach: wpis zmian do bazy i łącznika po poniedziałkowym sprawdzeniu",
+      "zrodlo": "strony produktów w sklepach (adresy w src/data/dodatkiPaszowe.ts i w tabeli feed_offers)",
+      "rodzaj": "recznie",
+      "co_ile_dni": 7,
+      "ostatnio": "2026-11-27",
+      "jak": "Sprawdza zadanie Claude „Moja Pasza: ceny i dostępność ofert (co poniedziałek)”, pon. 7:10, na komputerze Marka; ręcznie `node scripts/sprawdz-oferty.mts wynik.json` w repo MojaPasza. Wynik zostaje w sesji zadania. Wpis tylko na słowo Marka: migawka, SQL dla feed_offers (wzór supabase/migrations/20261127200000_ceny_ofert_27_11.sql), potem `npm run deploy:mcp` i `npm run deploy`. Data = dzień uruchomienia SQL.",
+      "opiekun": "Moja Pasza"
+    },
+    {
+      "id": "ceny-ofert-najstarsza",
+      "co": "Najstarsza cena oferty w bazie: żadna nie powinna mieć więcej niż 30 dni. Dziś 17 ofert sprzed 27.11 (najstarsze 24.10), w tym Fermowo z 31.10 ze zmianą ceny znalezioną 30.11",
+      "zrodlo": "strony produktów w sklepach (adresy w src/data/dodatkiPaszowe.ts i w tabeli feed_offers)",
+      "rodzaj": "recznie",
+      "co_ile_dni": 30,
+      "ostatnio": "2026-10-24",
+      "jak": "Sprawdzić sklepy z najstarszą datą: `node scripts/sprawdz-oferty.mts wynik.json --sklep domena` w repo MojaPasza; wpis jak w ceny-ofert-wpis. Data = najstarsza wartość sprawdzono w feed_offers po wpisie.",
+      "opiekun": "Moja Pasza"
+    },
+    {
+      "id": "koszty-wysylki",
+      "co": "Koszty wysyłki: cenniki 6 sklepów i stawki przy 8 ofertach (kalkulator „razem z dostawą”); skrypt poniedziałkowy ich nie czyta",
+      "zrodlo": "strony „Dostawa” i regulaminy sklepów (adresy w polu dostawa.zrodlo w src/data/dodatkiPaszowe.ts)",
+      "rodzaj": "recznie",
+      "co_ile_dni": 30,
+      "ostatnio": "2026-10-25",
+      "jak": "Ręcznie: otworzyć strony dostawy, porównać z SKLEPY_DODATKOW[].dostawa i oferty[].dostawaZl w migawce, poprawić z datą; w styczniu zawsze (kurierzy zmieniają cenniki). Wdrożenie na słowo Marka.",
+      "opiekun": "Moja Pasza"
+    },
+    {
+      "id": "sklady-produktow",
+      "co": "Skład i etykiety 139 produktów (dodatki, koncentraty, mieszanki); producent zmienia recepturę bez ogłoszenia",
+      "zrodlo": "etykiety (41), karty producentów (64), tabele wartości pokarmowej (34); adresy w polu zrodlo każdego produktu w src/data/dodatkiPaszowe.ts",
+      "rodzaj": "recznie",
+      "co_ile_dni": 90,
+      "ostatnio": "2026-10-24",
+      "jak": "Ręcznie: porównać karty producentów ze składem w migawce, zdjęcia etykiet od Marka; zmiany w migawce i SQL dla feed_ingredients, pole zweryfikowano. Data = najstarsze zweryfikowano.",
+      "opiekun": "Moja Pasza"
+    },
+    {
+      "id": "dawki-premiksow",
+      "co": "Dawki premiksów z etykiet, np. „2,5% w mieszance” (to dawka producenta, nie próg z przepisu)",
+      "zrodlo": "etykiety i karty producentów (pole dawkowanie w src/data/dodatkiPaszowe.ts)",
+      "rodzaj": "fakt",
+      "wazne_do": "2027-01-22",
+      "jak": "Przegląd razem ze składami (sklady-produktow); po przeglądzie przesunąć wazne_do o 90 dni.",
+      "opiekun": "Moja Pasza"
+    },
+    {
+      "id": "sklepy-migawka-zapasowa",
+      "co": "Zapasowa migawka 21 sklepów (miejscowość, odbiór), gdy łącznik nie odczyta kopii sklepów z huba",
+      "zrodlo": "strony Kontakt, Regulamin i Dostawa sklepów (SKLEPY_DODATKOW w src/data/dodatkiPaszowe.ts)",
+      "rodzaj": "recznie",
+      "co_ile_dni": 90,
+      "ostatnio": "2026-10-25",
+      "jak": "Ręcznie: przepisać z sklepy_z_huba albo zastąpić plikiem z huba; wdrożenie na słowo Marka.",
+      "opiekun": "Moja Pasza"
+    },
+    {
+      "id": "cytowania-przepisow",
+      "co": "Nasze cytowania przepisów: artykuły i numery Dz.U. w poradnikach o sprzedaży jaj i kurach nioskach, zasady GMO i chowu ekologicznego",
+      "zrodlo": "https://danerolne.com/przepisy (teksty aktów), rejestr GMO Komisji Europejskiej; pliki sprzedazJaj.ts, pytaniaNiosek.ts, gmoEkoSurowcow.ts w src/data",
+      "rodzaj": "recznie",
+      "co_ile_dni": 180,
+      "ostatnio": "2026-10-24",
+      "jak": "Ręcznie co pół roku i po każdej zmianie cytowanego aktu w module Przepisy huba; poprawić tekst i datę STAN_ w pliku, przegenerować mirrory.",
+      "opiekun": "Moja Pasza"
+    },
+    {
+      "id": "przypisy-gatunkow",
+      "co": "Przypisy do gatunków przy surowcach i produktach (polecany, z ograniczeniem, niedozwolony), w tym limity salinomycyny 0,7 i 2,1 mg/kg",
+      "zrodlo": "przepisy o kokcydiostatach, książka IFiŻZ PAN 2025, etykiety; src/data/przypisyGatunkow.ts i przypisy w src/data/dodatkiPaszowe.ts",
+      "rodzaj": "recznie",
+      "co_ile_dni": 180,
+      "ostatnio": "2026-10-30",
+      "jak": "Ręcznie: sprawdzić źródło każdego przypisu (pole zrodlo), zmiany w pliku i wdrożenie na słowo Marka.",
+      "opiekun": "Moja Pasza"
+    },
+    {
+      "id": "norma-pit-2026",
+      "co": "Norma szacunkowa PIT na 2026 rok: 3,55 zł dochodu od kury rocznie (poradnik o sprzedaży jaj, mirror, łącznik)",
+      "zrodlo": "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001403",
+      "rodzaj": "fakt",
+      "wazne_do": "2026-12-31",
+      "jak": "Wpisać stawkę z rozporządzenia na 2027 rok w src/data/sprzedazJaj.ts (tekst i odpowiedź), przegenerować mirror, wdrożyć na słowo Marka.",
+      "opiekun": "Moja Pasza"
+    },
+    {
+      "id": "gus-spozycie-jaj",
+      "co": "Dane GUS o spożyciu jaj „w 2024 r.” w poradniku o sprzedaży jaj (nowsze wydanie wychodzi co roku we wrześniu)",
+      "zrodlo": "GUS, „Dostawy na rynek krajowy oraz spożycie niektórych artykułów konsumpcyjnych na 1 mieszkańca”, https://stat.gov.pl",
+      "rodzaj": "fakt",
+      "wazne_do": "2026-10-31",
+      "jak": "Sprawdzić, czy jest wydanie za 2025 r.; wpisać w src/data/sprzedazJaj.ts, przegenerować mirror, wdrożyć na słowo Marka.",
+      "opiekun": "Moja Pasza"
+    },
+    {
+      "id": "wzorzec-hy-line",
+      "co": "Wzorzec produkcyjny Hy-Line Brown (maj 2026) w kalkulatorze kosztu jajka",
+      "zrodlo": "https://www.hyline.com/filesimages/Hy-Line-Products/Hy-Line-Product-PDFs/Brown/Brown%20Alt/BRN%20ALT%20STD%20ENG.pdf",
+      "rodzaj": "fakt",
+      "wazne_do": "2027-05-31",
+      "jak": "Sprawdzić, czy Hy-Line wydało nowszy przewodnik; poprawić src/data/kosztJajka.ts.",
+      "opiekun": "Moja Pasza"
+    },
+    {
+      "id": "ceny-w-tekstach",
+      "co": "Ceny wpisane w teksty: mieszanki dla niosek 2,24–2,36 zł/kg z 3–4.11.2026 (koszt jajka, sprzedaż jaj) i kwoty w pytaniach o nioski",
+      "zrodlo": "oferty w bazie Mojej Paszy; src/data/kosztJajka.ts (CENY_MIESZANEK_NIOSEK), src/data/pytaniaNiosek.ts",
+      "rodzaj": "fakt",
+      "wazne_do": "2026-12-04",
+      "jak": "Przeliczyć z aktualnych ofert, przegenerować mirrory, wdrożyć na słowo Marka; docelowo wyliczać z ofert (zasada 8).",
+      "opiekun": "Moja Pasza"
+    },
+    {
+      "id": "normy-drobiu",
+      "co": "Normy żywienia drobiu (6 grup, 32 okresy) przepisane z książki „Normy żywieniowe”, rok i wydanie nieznane",
+      "zrodlo": "książka „Normy żywieniowe” (wydanie do ustalenia z Markiem); src/data/normyDrobiu.ts",
+      "rodzaj": "recznie",
+      "co_ile_dni": 365,
+      "ostatnio": null,
+      "jak": "Ustalić wydanie, porównać z najnowszym wydaniem IFiŻZ PAN (2025, wyd. 6); poprawki w pliku i wdrożenie na słowo Marka.",
+      "opiekun": "Moja Pasza"
+    },
+    {
+      "id": "surowce-wartosci",
+      "co": "Wartość pokarmowa 121 surowców (kalkulator, łącznik, mirror kalkulatora); energia zbóż poprawiona 9.11 wg IFiŻZ PAN 2025, reszta z arkusza",
+      "zrodlo": "arkusz „Normy żywieniowe do GPT.xls” (tabele książkowe), generator scripts/gen-feed-ingredients.py",
+      "rodzaj": "recznie",
+      "co_ile_dni": 365,
+      "ostatnio": "2026-11-09",
+      "jak": "Przy nowym wydaniu tabel: poprawki w generatorze, `python scripts/gen-feed-ingredients.py`, SQL dla feed_ingredients, `python scripts/gen-pasz-mirror.py`, wdrożenie na słowo Marka.",
+      "opiekun": "Moja Pasza"
+    },
+    {
+      "id": "poradniki-literatura",
+      "co": "Poradniki z literatury: udziały surowców, zioła, wapń, ile paszy, brojlery, kaczki, gęsi, resztki z kuchni, kury nie niosą",
+      "zrodlo": "MODR, IZ PIB, IFiŻZ PAN 2005–2025, Feedipedia, Roczniki Naukowe Zootechniki; adresy w stałych ZRODLA_* w src/data",
+      "rodzaj": "recznie",
+      "co_ile_dni": 365,
+      "ostatnio": "2026-10-24",
+      "jak": "Raz w roku i przy nowym wydaniu IFiŻZ: sprawdzić źródła, poprawić pliki i daty STAN_, `node scripts/gen-mirror-porady-pasz.mts`.",
+      "opiekun": "Moja Pasza"
+    },
+    {
+      "id": "bydlo-wartosci-ceny",
+      "co": "Kalkulator dla bydła: wartości pasz i ceny (np. kiszonka z kukurydzy 0,35 zł/kg) bez źródła i bez daty",
+      "zrodlo": "nie podano (normy: INRA 2018); src/data/cattleFeedData.ts",
+      "rodzaj": "recznie",
+      "co_ile_dni": 90,
+      "ostatnio": null,
+      "jak": "Do decyzji Marka: ceny z modułu Ceny huba albo bez domyślnych cen; dopisać źródło tabel.",
+      "opiekun": "Moja Pasza"
+    },
+    {
+      "id": "pytania-hodowcow",
+      "co": "Pytania hodowców niosek i odpowiedzi (poradnik, łącznik pasze_pytania_hodowcow)",
+      "zrodlo": "grupy hodowców na Facebooku; src/data/pytaniaNiosek.ts",
+      "rodzaj": "recznie",
+      "co_ile_dni": 90,
+      "ostatnio": "2026-11-09",
+      "jak": "Ręcznie: przegląd nowych pytań z Markiem, dopisanie w pliku, przegenerowanie mirrora.",
+      "opiekun": "Moja Pasza"
+    },
+    {
+      "id": "zgloszenia-produktow",
+      "co": "Zgłoszenia produktów od użytkowników (okno „Zgłoś produkt” w kalkulatorze); powiadomienia nie ma",
+      "zrodlo": "tabela feed_submissions, panel /admin/skladniki",
+      "rodzaj": "recznie",
+      "co_ile_dni": 7,
+      "ostatnio": "2026-10-25",
+      "jak": "Ręcznie: przejrzeć panel; nowe produkty wpisujemy my (migawka i SQL). Docelowo liczba nowych zgłoszeń w podsumowaniu poniedziałkowym.",
+      "opiekun": "Moja Pasza"
+    },
+    {
+      "id": "przyklady-lacznika",
+      "co": "Przykłady odpowiedzi łącznika na stronie /dla-tworcow (ceny i oferty z dnia pobrania)",
+      "zrodlo": "łącznik mojapasza.com/mcp; src/data/przykladyLacznika.ts",
+      "rodzaj": "recznie",
+      "co_ile_dni": 30,
+      "ostatnio": "2026-10-30",
+      "jak": "Pobrać odpowiedzi łącznika od nowa (pole zDnia), wdrożenie na słowo Marka.",
+      "opiekun": "Moja Pasza"
+    },
+    {
+      "id": "liczby-w-opisach",
+      "co": "Liczby wpisane w opisy, np. „121 surowców” w llms.txt",
+      "zrodlo": "pasze/public/llms.txt, opisy w mirrorach",
+      "rodzaj": "fakt",
+      "wazne_do": "2026-12-31",
+      "jak": "Porównać z danymi; docelowo liczyć przy budowaniu (zasada 8).",
+      "opiekun": "Moja Pasza"
+    },
+    {
+      "id": "mirrory-i-indeks",
+      "co": "Mirrory dla botów (17 stron) i indeks.json dla wyszukiwarki huba; skrypty nie są częścią builda ani wdrożenia",
+      "zrodlo": "scripts/gen-mirror-porady-pasz.mts, scripts/gen-pasz-mirror.py, scripts/gen-indeks.mts w repo MojaPasza",
+      "rodzaj": "recznie",
+      "co_ile_dni": 30,
+      "ostatnio": "2026-11-09",
+      "jak": "Po każdej zmianie danych: `node scripts/gen-mirror-porady-pasz.mts`, `python scripts/gen-pasz-mirror.py`, `node scripts/gen-indeks.mts`, wdrożenie na słowo Marka.",
+      "opiekun": "Moja Pasza"
+    },
+    {
+      "id": "umiejetnosci-wtyczki",
+      "co": "Umiejętności i wtyczki dla czatów (0.2.1 z 24.10; łącznik od tego czasu doszedł do 0.31.0; Perplexity wstrzymane decyzją Marka z 3.11)",
+      "zrodlo": "pliki w ProjektyLLm/wtyczki (poza gitem)",
+      "rodzaj": "recznie",
+      "co_ile_dni": 90,
+      "ostatnio": "2026-10-24",
+      "jak": "Przy każdej zmianie kształtu odpowiedzi łącznika: porównać umiejętność z odpowiedziami, nowa wersja na słowo Marka.",
+      "opiekun": "Moja Pasza"
+    },
+    {
+      "id": "spec-drob-plik",
+      "co": "Plik z cenami od Spec-Drob (obiecany 2.11.2026, nie przyszedł); do tego czasu ceny ze strony sklepu jak u innych",
+      "zrodlo": "Spec-Drob, specdrob.pl",
+      "rodzaj": "recznie",
+      "co_ile_dni": 30,
+      "ostatnio": "2026-11-02",
+      "jak": "Marek przypomina sklepowi; gdy plik przyjdzie, czytać go co tydzień razem ze sprawdzeniem ofert.",
+      "opiekun": "Moja Pasza"
+    }
+  ]
+}

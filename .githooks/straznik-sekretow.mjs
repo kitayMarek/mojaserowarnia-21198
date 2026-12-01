@@ -143,6 +143,8 @@ const KORZEN_WOLNO = new Set([
   'package-lock.json', 'package.json', 'postcss.config.js',
   'tailwind.config.ts', 'tsconfig.app.json', 'tsconfig.json',
   'tsconfig.node.json', 'vite.config.ts', 'wrangler.jsonc',
+  // Rejestry odświeżania danych (zasada świeżości z ARCHITEKTURA.md huba; Marek 1.12.2026: „Tak, dopisz”).
+  'odswiezanie.json', 'odswiezanie-pasza.json',
 ]);
 
 const SAM_SIEBIE = '.githooks/straznik-sekretow.mjs';
