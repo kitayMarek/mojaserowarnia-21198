@@ -59,7 +59,7 @@
       "zrodlo": "src/data/dodatkiSerowarskie.ts i src/data/floraDanica.ts (adresy produktów w plikach)",
       "rodzaj": "recznie",
       "co_ile_dni": 30,
-      "ostatnio": "2026-10-21",
+      "ostatnio": "2026-12-01",
       "jak": "sprawdzić ceny na stronach sklepów razem z cenami kultur, poprawić pliki i datę w tekście, wdrożyć",
       "opiekun": "Serowarnia Główna"
     },
