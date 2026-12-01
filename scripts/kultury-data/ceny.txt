@@ -36,7 +36,7 @@ Penicillium roqueforti | GAP Poland | 23.0 | 23.0 | etykieta | bez zmian | InSto
 Protective LYO | GAP Poland | 52.7 | 52.7 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
 SH LYO | GAP Poland | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
 SM 02 LYO | GAP Poland | 6.0 | 6.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
-SR 62 LYO | GAP Poland |  | 85.9 | etykieta | DO SPRAWDZENIA RECZNIE (adres -> /pl/p/SR-82-LYO-/22902182) | InStock (duża ilość) | 2026-12-01
+SR 82 LYO | GAP Poland |  | 85.9 | etykieta | nowa (recznie: sklep przemianowal SR 62 LYO na SR 82 LYO, ten sam produkt 22902182; SQL 20261201-sr-82-lyo.sql) | InStock | 2026-12-01
 TW 31 LYO | GAP Poland | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
 VEGE C LYO | GAP Poland | 30.0 | 30.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01
 Y 92 LYO | GAP Poland | 18.0 | 18.0 | etykieta | bez zmian | InStock (duża ilość) | 2026-12-01

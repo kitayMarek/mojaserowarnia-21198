@@ -37,6 +37,9 @@
 # Przewodnik o kulturach scalony z /bakterie-kultury (2026-09-01). Powod: obie
 # strony byly przewodnikami o tym samym i bily sie o te same frazy.
   /kultury/przewodnik /bakterie-kultury 301
+# SR 62 LYO w GAP Poland jest teraz SR 82 LYO pod tym samym numerem produktu
+# w sklepie (22902182); wiersz w bazie przemianowany 1.12.2026, karta ma nowy adres.
+  /kultury/sr-62-lyo /kultury/sr-82-lyo 301
 # Przewodnik po przepisach ma trase /przepisy. Adres /przepisy/przewodnik byl
 # jego duplikatem: bot dostawal pod nim ten sam mirror, a mirror wskazywal go
 # jako canonical (poprawione 15.09.2026).
