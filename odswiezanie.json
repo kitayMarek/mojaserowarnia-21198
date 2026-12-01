@@ -149,7 +149,7 @@
       "zrodlo": "src/data/recipesData.ts wobec tabeli cultures",
       "rodzaj": "recznie",
       "co_ile_dni": 90,
-      "ostatnio": null,
+      "ostatnio": "2026-12-01",
       "jak": "przy przeglądzie oferty sprawdzić wpisy „brak w sklepach”, potem wdrożenie i `npm run deploy:magazyn` (eksportuje przepisy do łącznika)",
       "opiekun": "Serowarnia Główna"
     },
