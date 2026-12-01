@@ -63,7 +63,7 @@ microMilk TB (Taleggio) | 37-45°C | Taleggio, Caciotta, Formagella, Toma | Wań
 microMilk TB/B (Caciotta) | 37-45°C | Caciotta, Taleggio, Formagella, Toma | Wańczykówka
 MP 62 LYO | 37-45°C | Mozzarella, oscypek, kaszkawał, ser do pizzy, Scamorza, Provolone | GAP Poland
 SLBH | 37-45°C | Sery półtwarde i pasta filata: Caciotta, Mozzarella bawola, Scamorza | Serowar.pl
-SR 62 LYO | 37-45°C | Mozzarella, ser do pizzy, sery z masy parzonej (pasta filata) | GAP Poland
+SR 82 LYO | 32-42°C | Mozzarella, ser do pizzy, sery z masy parzonej (pasta filata) | GAP Poland
 TB | 37-45°C | Sery miękkie typu Mozzarella (dojrzewanie 30-40 dni) | Serowar.pl
 
 === KULTURY DO SERÓW TWARDYCH I PÓŁTWARDYCH ===

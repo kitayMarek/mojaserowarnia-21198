@@ -14,7 +14,7 @@ Tematyka: Serowarstwo domowe, produkcja sera, kultury bakteryjne, prawo żywnoś
 
 ### Baza Kultur Bakteryjnych
 URL: /baza-kultur
-Opis: Katalog 215 kultur bakteryjnych i pleśni używanych w serowarstwie, zebranych z 8 polskich sklepów (Lactic.pl, Wańczykówka, Serowar.pl, Artiser.pl, Nomart.pl, GAP Poland, Browin, Jelux). Każda pozycja zawiera nazwę, skład szczepowy, zastosowanie, temperaturę pracy, sklep, link do produktu i AKTUALNĄ CENĘ. Cenę liczbową ma 212 z 215 pozycji, zakres 6–99 zł; trzy zniknęły z oferty sklepu.
+Opis: Katalog 215 kultur bakteryjnych i pleśni używanych w serowarstwie, zebranych z 8 polskich sklepów (Lactic.pl, Wańczykówka, Serowar.pl, Artiser.pl, Nomart.pl, GAP Poland, Browin, Jelux). Każda pozycja zawiera nazwę, skład szczepowy, zastosowanie, temperaturę pracy, sklep, link do produktu i AKTUALNĄ CENĘ. Cenę liczbową ma 213 z 215 pozycji, zakres 6–99 zł; dwie zniknęły z oferty sklepu.
 Podział wg typu działania (12 grup): mezofilne 36, mezofilno-termofilne 33, termofilne 26, jogurtowe 22, pleśniowe 21, aromatyzujące 16, kefirowe 14, probiotyczne 7, propionowe 6, wegańskie 5, ochronne 4, zestawy 3.
 Format danych: Tabela z filtrami, wyszukiwarką i porównywarką; ceny weryfikowane przy każdej aktualizacji bazy.
 Użyteczność AI: Odpowiadanie na pytania o dobór kultur do konkretnych serów, porównywanie kultur, dawkowanie ORAZ o dostępność i ceny — z zastrzeżeniem, że ceny i dostępność zmieniają się w czasie, więc przy pytaniach zakupowych właściwą odpowiedzią jest odesłanie do bazy, a nie podanie zapamiętanej ceny.
