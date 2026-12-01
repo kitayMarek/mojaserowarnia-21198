@@ -179,7 +179,7 @@
       "zrodlo": "tabela serowarnie w Supabase Serowarni",
       "rodzaj": "recznie",
       "co_ile_dni": 30,
-      "ostatnio": "2026-09-15",
+      "ostatnio": "2026-12-01",
       "jak": "porównać updated_at wpisów z datą mirrorów; przy różnicy `python scripts/gen-serowarnie.py` i wdrożenie",
       "opiekun": "Serowarnia Główna"
     },
@@ -199,8 +199,8 @@
       "zrodlo": "src/data/noweWSerwisie.ts",
       "rodzaj": "recznie",
       "co_ile_dni": 30,
-      "ostatnio": "2026-10-24",
-      "jak": "dopisać wpis przy każdej nowej stronie; brakuje m.in. masła, etykiety RHD, nazw chronionych, kultur Nomart i Jelux",
+      "ostatnio": "2026-12-01",
+      "jak": "dopisać wpis na górze src/data/noweWSerwisie.ts przy każdej nowej stronie albo dużej zmianie (strona główna pokazuje 4 najnowsze)",
       "opiekun": "Serowarnia Główna"
     },
     {
