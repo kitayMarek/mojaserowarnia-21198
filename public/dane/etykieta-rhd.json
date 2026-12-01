@@ -116,7 +116,7 @@
       "pewnosc": "potwierdzone",
       "podstawa": [
         {
-          "akt": "Ustawa o jakości handlowej artykułów rolno-spożywczych (tekst jednolity Dz.U. 2023 poz. 1980)",
+          "akt": "Ustawa o jakości handlowej artykułów rolno-spożywczych (tekst jednolity Dz.U. 2023 poz. 1980, zmieniona Dz.U. 2026 poz. 1154)",
           "przepis": "art. 7a ust. 1",
           "url": "https://eli.gov.pl/eli/DU/2023/1980/ogl"
         },
@@ -153,7 +153,7 @@
           "url": "https://eli.gov.pl/eli/DU/2026/1399/ogl"
         },
         {
-          "akt": "Ustawa o jakości handlowej artykułów rolno-spożywczych (tekst jednolity Dz.U. 2023 poz. 1980)",
+          "akt": "Ustawa o jakości handlowej artykułów rolno-spożywczych (tekst jednolity Dz.U. 2023 poz. 1980, zmieniona Dz.U. 2026 poz. 1154)",
           "przepis": "art. 6 ust. 1",
           "url": "https://eli.gov.pl/eli/DU/2023/1980/ogl"
         }
@@ -445,7 +445,7 @@
     },
     {
       "id": "ujh",
-      "akt": "Ustawa o jakości handlowej artykułów rolno-spożywczych (tekst jednolity Dz.U. 2023 poz. 1980)",
+      "akt": "Ustawa o jakości handlowej artykułów rolno-spożywczych (tekst jednolity Dz.U. 2023 poz. 1980, zmieniona Dz.U. 2026 poz. 1154)",
       "url": "https://eli.gov.pl/eli/DU/2023/1980/ogl"
     },
     {

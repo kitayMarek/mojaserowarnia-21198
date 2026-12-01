@@ -24,7 +24,7 @@ export const ZRODLA: Record<IdZrodla, { akt: string; url: string }> = {
     url: "https://eli.gov.pl/eli/DU/2026/1399/ogl",
   },
   ujh: {
-    akt: "Ustawa o jakości handlowej artykułów rolno-spożywczych (tekst jednolity Dz.U. 2023 poz. 1980)",
+    akt: "Ustawa o jakości handlowej artykułów rolno-spożywczych (tekst jednolity Dz.U. 2023 poz. 1980, zmieniona Dz.U. 2026 poz. 1154)",
     url: "https://eli.gov.pl/eli/DU/2023/1980/ogl",
   },
   d2011_91: {

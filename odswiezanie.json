@@ -281,15 +281,6 @@
       "opiekun": "Serowarnia Główna"
     },
     {
-      "id": "etykieta-ustawa-1154",
-      "co": "Strona etykiety RHD nie uwzględnia zmiany ustawy o jakości handlowej artykułów rolno-spożywczych (Dz.U. 2026 poz. 1154, zmienia ją od 16.09.2026)",
-      "zrodlo": "https://danerolne.com/przepisy/dane/przepisy.json (moduł Przepisy huba), ISAP",
-      "rodzaj": "fakt",
-      "wazne_do": "2026-09-16",
-      "jak": "sprawdzić, czy zmiana dotyczy oznakowania nabiału; poprawić src/data/etykietaRhd.ts, `node scripts/gen-dane-etykieta.mjs`, wdrożenie; potem usunąć ten wpis",
-      "opiekun": "Serowarnia Główna"
-    },
-    {
       "id": "kasa-fiskalna-2027",
       "co": "Zwolnienie RHD z kasy fiskalnej do 31.12.2027 (Dz.U. 2024 poz. 1902), podane na stronie RHD",
       "zrodlo": "rozporządzenie Ministra Finansów w sprawie zwolnień z obowiązku kasy (ISAP)",
@@ -300,11 +291,11 @@
     },
     {
       "id": "zmiana-aktu-rhd-2027",
-      "co": "Akt, na którym stoi strona RHD (tekst jednolity Dz.U. 2026 poz. 1399), zmienia się od 1.09.2027 (Dz.U. 2026 poz. 1123); strona podaje stan sprzed zmiany",
+      "co": "Ustawa o bezpieczeństwie żywności i żywienia (tekst jednolity Dz.U. 2026 poz. 1399), na której stoją strony RHD i etykiety, zmienia się od 1.09.2027 (Dz.U. 2026 poz. 1123); strony podają stan sprzed zmiany",
       "zrodlo": "https://danerolne.com/przepisy/dane/przepisy.json (moduł Przepisy huba), ISAP",
       "rodzaj": "fakt",
       "wazne_do": "2027-08-31",
-      "jak": "sprawdzić, czy zmiana dotyka RHD; jeśli tak, poprawić stronę przed 1.09.2027",
+      "jak": "sprawdzić, czy zmiana dotyka RHD i oznakowania; jeśli tak, poprawić strony przed 1.09.2027",
       "opiekun": "Serowarnia Główna"
     },
     {
