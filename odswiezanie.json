@@ -1,0 +1,339 @@
+{
+  "wersja": 1,
+  "modul": "serowarnia",
+  "opis": "Rejestr odświeżania mojaserowarnia.pl i łącznika dane.mojaserowarnia.pl (bez mojapasza.com, ta ma odswiezanie-pasza.json). Zasada: C:\\Moje\\Hub\\ARCHITEKTURA.md, rozdział „Świeżość danych”. Sprawdza go `npm run swiezosc -- --siec` w hubie. Kto robi pracę ręczną, w tym samym commicie przesuwa datę „ostatnio”. Wpisy z „ostatnio_z” przesuwają się same, gdy zmieni się plik.",
+  "pozycje": [
+    {
+      "id": "kopia-bazy",
+      "co": "Kopia bazy Serowarni (pg_dump co niedzielę)",
+      "zrodlo": "Supabase Serowarni",
+      "rodzaj": "automat",
+      "co_ile_dni": 8,
+      "ostatnio_z": { "mtime": "C:\\Moje\\Serowarnia\\kopie-bazy\\dziennik.txt" },
+      "jak": "automat: zadanie Windows „Serowarnia - kopia bazy”, niedziela 20:00; ręcznie `npm run kopia-bazy`. Dziennik zapisuje też błąd, więc przy „BLAD” w ostatniej linii kopia nie powstała mimo świeżej daty",
+      "opiekun": "Serowarnia Główna"
+    },
+    {
+      "id": "ceny-kultur",
+      "co": "Ceny, dostępność i linki kultur ze sklepów (tabela cultures, migawka dla mirrorów kart kultur i łącznika MCP)",
+      "zrodlo": "strony produktów 8 sklepów (Lactic.pl, Wańczykówka, Serowar.pl, Artiser.pl, GAP Poland, Nomart.pl, Browin, Jelux); adresy w polu product_url tabeli cultures",
+      "rodzaj": "recznie",
+      "co_ile_dni": 14,
+      "ostatnio": "2026-10-27",
+      "jak": "`python scripts/pobierz-ceny.py`, potem `python scripts/gen-ceny-sql.py <zrzut bazy>`; SQL wkleja Marek w Supabase Serowarni; potem `python scripts/gen-cultures-ts.py`, mirrory, `npm run deploy`, `npm run deploy:magazyn`, IndexNow. Data to najstarsze sprawdzenie (193 pozycje 27.10, 22 pozycje 10.11)",
+      "opiekun": "Serowarnia Główna"
+    },
+    {
+      "id": "historia-cen",
+      "co": "Historia cen kultur (tabela price_history; z niej zdanie na karcie kultury „Cenę sprawdzaliśmy N razy”)",
+      "zrodlo": "tabela price_history w Supabase Serowarni",
+      "rodzaj": "recznie",
+      "co_ile_dni": 30,
+      "ostatnio": "2026-05-19",
+      "jak": "przy każdym wgraniu cen dopisać wiersz historii (wgrania z 27.10 i 10.11 tego nie zrobiły); najprościej dołożyć to do SQL z `gen-ceny-sql.py`",
+      "opiekun": "Serowarnia Główna"
+    },
+    {
+      "id": "pojemnosc-i-producent",
+      "co": "Pojemność opakowania (na ile litrów mleka), producent i skład kultur; z nich cena za litr",
+      "zrodlo": "strony produktów sklepów, jak przy cenach kultur",
+      "rodzaj": "recznie",
+      "co_ile_dni": 180,
+      "ostatnio": "2026-10-27",
+      "jak": "`python scripts/pobierz-pojemnosc.py` i `python scripts/pobierz-producenta.py`, też przy każdej nowej kulturze. Uwaga: pobierz-pojemnosc.py nie rozumie nowego zapisu Lactic.pl („DL 1: 100 l”), pełny przebieg wyczyściłby ok. 37 wartości; najpierw poprawić skrypt",
+      "opiekun": "Serowarnia Główna"
+    },
+    {
+      "id": "kompletnosc-oferty",
+      "co": "Kompletność oferty: nowe kultury w znanych sklepach i nowe sklepy serowarskie",
+      "zrodlo": "katalogi sklepów serowarskich",
+      "rodzaj": "recznie",
+      "co_ile_dni": 90,
+      "ostatnio": null,
+      "jak": "przejrzeć katalogi sklepów i poszukać nowych; nowe kultury do tabeli cultures (SQL wkleja Marek). Nomart i Jelux doszły 10.11 na prośbę Marka, pełnego przeglądu nie było",
+      "opiekun": "Serowarnia Główna"
+    },
+    {
+      "id": "ceny-dodatkow",
+      "co": "Ceny dodatków serowarskich i Flory Danica wpisane w plikach danych, nie w bazie",
+      "zrodlo": "src/data/dodatkiSerowarskie.ts i src/data/floraDanica.ts (adresy produktów w plikach)",
+      "rodzaj": "recznie",
+      "co_ile_dni": 30,
+      "ostatnio": "2026-10-21",
+      "jak": "sprawdzić ceny na stronach sklepów razem z cenami kultur, poprawić pliki i datę w tekście, wdrożyć",
+      "opiekun": "Serowarnia Główna"
+    },
+    {
+      "id": "liczby-w-tekstach",
+      "co": "Liczby wpisane ręcznie: „193 kultury z 6 sklepów” w llms.txt, indeks.json, metaStron.ts i kilku mirrorach, „180+” w humans.txt, daty „Ostatnia aktualizacja” w obu plikach (migawka ma 215 kultur z 8 sklepów)",
+      "zrodlo": "migawka src/data/culturesDataComplete.ts",
+      "rodzaj": "recznie",
+      "co_ile_dni": 30,
+      "ostatnio": "2026-10-27",
+      "jak": "`python scripts/sync-liczby.py --apply` (liczy tylko kultury, sklepów nie), resztę poprawić ręcznie razem z datą aktualizacji. Strony React biorą liczby z src/data/liczbyBazyKultur.ts i już są zgodne z bazą; docelowo liczyć wszystko z migawki przy `npm run deploy`",
+      "opiekun": "Serowarnia Główna"
+    },
+    {
+      "id": "przepisy-huba-w-mirrorach",
+      "co": "Ramka „Na jakim prawie to stoi” w mirrorach RHD i MOL oraz kopia src/data/przepisyHuba.ts (React czyta ramkę z huba na żywo)",
+      "zrodlo": "https://danerolne.com/przepisy/dane/przepisy.json",
+      "rodzaj": "recznie",
+      "co_ile_dni": 30,
+      "ostatnio": "2026-11-11",
+      "jak": "`python scripts/przepisy-z-huba.py`, potem wdrożenie; także po każdej zmianie aktu w module Przepisy huba",
+      "opiekun": "Serowarnia Główna"
+    },
+    {
+      "id": "prawo-rhd",
+      "co": "Strona RHD i /dane/prawo-rhd.json: limity sprzedaży, podatki i terminy wpisane ręcznie poza ramką huba",
+      "zrodlo": "ISAP Sejmu (Dz.U. 2022 poz. 1971, Dz.U. 2015 poz. 1703, tekst jednolity Dz.U. 2026 poz. 1399), Ministerstwo Finansów, ARiMR",
+      "rodzaj": "recznie",
+      "co_ile_dni": 90,
+      "ostatnio_z": { "url": "https://mojaserowarnia.pl/dane/prawo-rhd.json", "pole": "stan_prawny_na" },
+      "jak": "porównać src/pages/RHD.tsx i public/prawo/rhd.html z tekstami aktów, poprawić obie warstwy i „Ostatnią zmianę treści” w mirrorze, potem `python scripts/gen-dane-prawo.py` (bierze z niej stan_prawny_na) i wdrożenie. Też w pierwszym tygodniu stycznia i po sygnale huba o zmianie aktu",
+      "opiekun": "Serowarnia Główna"
+    },
+    {
+      "id": "etykieta-rhd",
+      "co": "Etykieta do sprzedaży w RHD: wymogi oznakowania nabiału na /etykieta-rhd i w /dane/etykieta-rhd.json",
+      "zrodlo": "EUR-Lex (rozporządzenia 1169/2011 i 853/2004), ISAP",
+      "rodzaj": "recznie",
+      "co_ile_dni": 90,
+      "ostatnio_z": { "url": "https://mojaserowarnia.pl/dane/etykieta-rhd.json", "pole": "stan_prawny_na" },
+      "jak": "sprawdzić wersje aktów, poprawić src/data/etykietaRhd.ts (STAN_PRAWNY_NA), potem `node scripts/gen-dane-etykieta.mjs` i wdrożenie",
+      "opiekun": "Serowarnia Główna"
+    },
+    {
+      "id": "prawo-mol-rzeznia-nazwy",
+      "co": "Strony MOL, rzeźni rolniczej i nazw chronionych: progi (0,5 t nabiału tygodniowo, 50 sztuk drobiu dziennie), poradnik GIW, rejestr eAmbrosia",
+      "zrodlo": "ISAP Sejmu (Dz.U. 2016 poz. 451, Dz.U. 2020 poz. 56), GIW, eAmbrosia Komisji Europejskiej",
+      "rodzaj": "recznie",
+      "co_ile_dni": 90,
+      "ostatnio": "2026-11-07",
+      "jak": "porównać z aktami i rejestrami, poprawić React i mirrory razem z datą „stan na”. Przy okazji wyjaśnić na stronie rzeźni budżet „51 mln euro” (strona dotacji podaje 86,156 mln zł) i link „Dz.U. 2020 poz. 56”, który prowadzi do aktu z 2019 r.",
+      "opiekun": "Serowarnia Główna"
+    },
+    {
+      "id": "prawo-przewodnik-akty-ue",
+      "co": "Przewodnik /prawo i lista aktów UE („Najnowsze (z kwietnia 2024)”); mirror /prawo ma „Ostatnią zmianę treści” z 8 lipca, choć tekst jest nowszy",
+      "zrodlo": "EUR-Lex, ISAP",
+      "rodzaj": "recznie",
+      "co_ile_dni": 90,
+      "ostatnio": null,
+      "jak": "przejrzeć src/pages/Prawo.tsx, AktyPrawneUE.tsx i ich mirrory; poprawić datę zmiany treści w mirrorze",
+      "opiekun": "Serowarnia Główna"
+    },
+    {
+      "id": "mirrory-wobec-react",
+      "co": "Zgodność mirrorów public/*.html z treścią stron React (dwie warstwy, nic ich nie porównuje)",
+      "zrodlo": "src/pages i src/data wobec public/*.html",
+      "rodzaj": "recznie",
+      "co_ile_dni": 30,
+      "ostatnio": null,
+      "jak": "porównać najczęściej czytane strony (kultury, przepisy, prawo) w obu warstwach; różnicę poprawić w mirrorze w tym samym commicie co React",
+      "opiekun": "Serowarnia Główna"
+    },
+    {
+      "id": "sitemap-lastmod",
+      "co": "Daty lastmod w sitemap.xml (183 adresy mają 2026-09-10, choć karty kultur zmieniły się później)",
+      "zrodlo": "public/sitemap.xml",
+      "rodzaj": "recznie",
+      "co_ile_dni": 30,
+      "ostatnio": "2026-11-11",
+      "jak": "poprawić lastmod zmienionych stron po wdrożeniu; docelowo generować z dat gita, jak robi to daty-tresci.py",
+      "opiekun": "Serowarnia Główna"
+    },
+    {
+      "id": "indeks-json",
+      "co": "Spis stron dla wyszukiwarki huba (public/indeks.json, hub pobiera go co godzinę)",
+      "zrodlo": "nasze strony i public/sitemap.xml",
+      "rodzaj": "recznie",
+      "co_ile_dni": 30,
+      "ostatnio_z": { "url": "https://mojaserowarnia.pl/indeks.json", "pole": "zmieniono" },
+      "jak": "`python scripts/gen-indeks.py` przed wdrożeniem z nową stroną (data to najnowszy lastmod z sitemap.xml); docelowo w `npm run deploy`, jak indeks /szukaj",
+      "opiekun": "Serowarnia Główna"
+    },
+    {
+      "id": "przepisy-pole-sklep",
+      "co": "Pole „sklep” przy kulturach w przepisach (17 wpisów „brak w sklepach z naszej bazy”, niesprawdzone po dodaniu Nomart i Jelux)",
+      "zrodlo": "src/data/recipesData.ts wobec tabeli cultures",
+      "rodzaj": "recznie",
+      "co_ile_dni": 90,
+      "ostatnio": null,
+      "jak": "przy przeglądzie oferty sprawdzić wpisy „brak w sklepach”, potem wdrożenie i `npm run deploy:magazyn` (eksportuje przepisy do łącznika)",
+      "opiekun": "Serowarnia Główna"
+    },
+    {
+      "id": "rejestr-mcp",
+      "co": "Wpis łącznika w rejestrze MCP (opublikowana 0.9.5, serwer ma 0.10.0)",
+      "zrodlo": "https://registry.modelcontextprotocol.io, nazwa pl.mojaserowarnia/baza-kultur",
+      "rodzaj": "recznie",
+      "co_ile_dni": 30,
+      "ostatnio": "2026-11-09",
+      "jak": "wyrównać worker-magazyn/server.json z wersją serwera, potem `python scripts/publikuj-rejestr-mcp.py --publikuj`, tylko na słowo Marka",
+      "opiekun": "Serowarnia Główna"
+    },
+    {
+      "id": "umiejetnosci-czatow",
+      "co": "Umiejętności i wtyczki dla czatów (Perplexity, Claude) z nazwami pól łącznika",
+      "zrodlo": "ProjektyLLm/wtyczki/ (poza gitem)",
+      "rodzaj": "recznie",
+      "co_ile_dni": 90,
+      "ostatnio": "2026-11-02",
+      "jak": "po każdej zmianie pól w wyniku łącznika sprawdzić nazwy w umiejętnościach; nową paczkę importuje Marek. Perplexity wstrzymana decyzją Marka z 3.11",
+      "opiekun": "Serowarnia Główna"
+    },
+    {
+      "id": "wizytowki-mirrory",
+      "co": "Mirrory wizytówek serowarni (public/serowarnie.html i strony serowarni)",
+      "zrodlo": "tabela serowarnie w Supabase Serowarni",
+      "rodzaj": "recznie",
+      "co_ile_dni": 30,
+      "ostatnio": "2026-09-15",
+      "jak": "porównać updated_at wpisów z datą mirrorów; przy różnicy `python scripts/gen-serowarnie.py` i wdrożenie",
+      "opiekun": "Serowarnia Główna"
+    },
+    {
+      "id": "robots-boty-trenujace",
+      "co": "Lista botów trenujących zamkniętych w robots.txt (dane podmiotów zamknięte, wiedza otwarta)",
+      "zrodlo": "dokumentacja operatorów botów; wspólna zasada z hubem",
+      "rodzaj": "recznie",
+      "co_ile_dni": 90,
+      "ostatnio": "2026-11-24",
+      "jak": "przejrzeć nowe boty razem z hubem, poprawić public/robots.txt",
+      "opiekun": "Serowarnia Główna"
+    },
+    {
+      "id": "wiadomosci",
+      "co": "Dział Wiadomości (/wiadomosci, link ze strony głównej): wiadomości z kanałów RSS i banery",
+      "zrodlo": "kanały RSS (m.in. cheesereporter.com) i tabela news_banners w Supabase Serowarni",
+      "rodzaj": "recznie",
+      "co_ile_dni": 7,
+      "ostatnio_z": { "url": "https://mojaserowarnia.pl/wiadomosci.json", "pole": "wygenerowano" },
+      "jak": "`python scripts/wiadomosci-rss.py` i wdrożenie. Czeka na decyzję Marka: odświeżać co tydzień albo zdjąć dział",
+      "opiekun": "Serowarnia Główna"
+    },
+    {
+      "id": "nowe-w-serwisie",
+      "co": "Ramka „Nowe w serwisie” na stronie głównej",
+      "zrodlo": "src/data/noweWSerwisie.ts",
+      "rodzaj": "recznie",
+      "co_ile_dni": 30,
+      "ostatnio": "2026-10-24",
+      "jak": "dopisać wpis przy każdej nowej stronie; brakuje m.in. masła, etykiety RHD, nazw chronionych, kultur Nomart i Jelux",
+      "opiekun": "Serowarnia Główna"
+    },
+    {
+      "id": "asystenci-ai",
+      "co": "Strona /asystenci-ai: jak podłączyć łącznik w ChatGPT i Claude",
+      "zrodlo": "pomoc OpenAI i Anthropic",
+      "rodzaj": "recznie",
+      "co_ile_dni": 30,
+      "ostatnio": "2026-10-25",
+      "jak": "sprawdzić kroki w obu czatach, poprawić React, mirror i datę „stan na”",
+      "opiekun": "Serowarnia Główna"
+    },
+    {
+      "id": "spis-projektu",
+      "co": "Spis projektu (stan katalogu przyjęty przez Marka)",
+      "zrodlo": ".spis-projektu.json",
+      "rodzaj": "recznie",
+      "co_ile_dni": 7,
+      "ostatnio_z": { "mtime": "C:\\Moje\\Serowarnia\\mojaserowarnia-21198\\.spis-projektu.json" },
+      "jak": "`npm run spis`, wyjaśnić różnice z Markiem, potem `npm run spis -- --zapisz`",
+      "opiekun": "Serowarnia Główna"
+    },
+    {
+      "id": "supabase-limity",
+      "co": "Zużycie darmowego planu Supabase Serowarni i rozmiar tabel liczników (kopia bazy urosła z 5,7 do 16,8 MB w tydzień)",
+      "zrodlo": "panel Supabase, projekt Serowarni",
+      "rodzaj": "recznie",
+      "co_ile_dni": 30,
+      "ostatnio": null,
+      "jak": "Marek odczytuje zużycie w panelu; sesja sprawdza rozmiar tabel bot_visits, wejscia_ludzi i magazyn_wywolania",
+      "opiekun": "Serowarnia Główna"
+    },
+    {
+      "id": "domeny-i-tokeny",
+      "co": "Daty wygaśnięcia domeny mojaserowarnia.pl i tokenów wdrożenia",
+      "zrodlo": "rejestrator domeny, Cloudflare, Supabase",
+      "rodzaj": "recznie",
+      "co_ile_dni": 365,
+      "ostatnio": null,
+      "jak": "Marek spisuje daty w panelach; potem zamienić ten wpis na fakt z wazne_do 30 dni przed terminem",
+      "opiekun": "Serowarnia Główna"
+    },
+    {
+      "id": "teksty-z-rokiem-2026",
+      "co": "Kwoty i zdania z rokiem 2026: 100 000 zł zwolnienia RHD z PIT, ryczałt 2%, zwrot VAT RR 7%, KSeF „od 1 kwietnia 2026”, dopiski „(2026)”, „stan na 2026 r.” i „W 2026 roku” (RHD, rzeźnia, faktura VAT RR, Klecki)",
+      "zrodlo": "Ministerstwo Finansów, ustawy o PIT i VAT (ISAP)",
+      "rodzaj": "fakt",
+      "wazne_do": "2026-12-31",
+      "jak": "w pierwszym tygodniu stycznia sprawdzić kwoty na 2027, przepisać zdania z rokiem w React i mirrorach, potem `python scripts/gen-dane-prawo.py`",
+      "opiekun": "Serowarnia Główna"
+    },
+    {
+      "id": "termin-wni-2026",
+      "co": "Termin WNI z 18.06.2026 w ramce „Uwaga (2026)” na stronie RHD (RHD.tsx i prawo/rhd.html): minął, a tekst dalej go podaje",
+      "zrodlo": "ARiMR",
+      "rodzaj": "fakt",
+      "wazne_do": "2026-06-18",
+      "jak": "przepisać ramkę na stan po terminie albo ją zdjąć; React i mirror razem, potem `python scripts/gen-dane-prawo.py`",
+      "opiekun": "Serowarnia Główna"
+    },
+    {
+      "id": "dotacja-rhd-nabor",
+      "co": "Dotacja na RHD: nabór 1.10 do 2.11.2026 (86,156 mln zł) i zdanie „kolejny nie jest ogłoszony” w ok. 12 miejscach (stan na 3.11.2026)",
+      "zrodlo": "ARiMR, interwencja I.10.6.1 (zarządzenie Prezesa nr 85/2026); nabory ARiMR zbiera moduł Terminy huba",
+      "rodzaj": "fakt",
+      "wazne_do": "2026-12-03",
+      "jak": "sprawdzić stronę ARiMR i https://danerolne.com/terminy/dane/terminy.json; przy nowym naborze poprawić wszystkie miejsca naraz (RHD, MOL, dokumenty, rzeźnia, /prawo, llms.txt, indeks.json, index-mirror); bez zmian przesunąć wazne_do o miesiąc",
+      "opiekun": "Serowarnia Główna"
+    },
+    {
+      "id": "prawo-rhd-dostep-asystentow",
+      "co": "„Dostęp dla asystentów: w przygotowaniu” w /dane/prawo-rhd.json czeka na wynik progu pobrań pliku przez czaty (termin 30.11.2026)",
+      "zrodlo": "tabela bot_visits w Supabase Serowarni",
+      "rodzaj": "fakt",
+      "wazne_do": "2026-11-30",
+      "jak": "policzyć pobrania /dane/prawo-rhd.json przez agentów czatów, Marek decyduje o dalszym kroku; potem przepisać zdanie w pliku i na stronie",
+      "opiekun": "Serowarnia Główna"
+    },
+    {
+      "id": "etykieta-ustawa-1154",
+      "co": "Strona etykiety RHD nie uwzględnia zmiany ustawy o jakości handlowej artykułów rolno-spożywczych (Dz.U. 2026 poz. 1154, zmienia ją od 16.09.2026)",
+      "zrodlo": "https://danerolne.com/przepisy/dane/przepisy.json (moduł Przepisy huba), ISAP",
+      "rodzaj": "fakt",
+      "wazne_do": "2026-09-16",
+      "jak": "sprawdzić, czy zmiana dotyczy oznakowania nabiału; poprawić src/data/etykietaRhd.ts, `node scripts/gen-dane-etykieta.mjs`, wdrożenie; potem usunąć ten wpis",
+      "opiekun": "Serowarnia Główna"
+    },
+    {
+      "id": "kasa-fiskalna-2027",
+      "co": "Zwolnienie RHD z kasy fiskalnej do 31.12.2027 (Dz.U. 2024 poz. 1902), podane na stronie RHD",
+      "zrodlo": "rozporządzenie Ministra Finansów w sprawie zwolnień z obowiązku kasy (ISAP)",
+      "rodzaj": "fakt",
+      "wazne_do": "2027-12-31",
+      "jak": "sprawdzić, czy zwolnienie przedłużono; poprawić RHD.tsx i prawo/rhd.html, potem `python scripts/gen-dane-prawo.py`",
+      "opiekun": "Serowarnia Główna"
+    },
+    {
+      "id": "zmiana-aktu-rhd-2027",
+      "co": "Akt, na którym stoi strona RHD (tekst jednolity Dz.U. 2026 poz. 1399), zmienia się od 1.09.2027 (Dz.U. 2026 poz. 1123); strona podaje stan sprzed zmiany",
+      "zrodlo": "https://danerolne.com/przepisy/dane/przepisy.json (moduł Przepisy huba), ISAP",
+      "rodzaj": "fakt",
+      "wazne_do": "2027-08-31",
+      "jak": "sprawdzić, czy zmiana dotyka RHD; jeśli tak, poprawić stronę przed 1.09.2027",
+      "opiekun": "Serowarnia Główna"
+    },
+    {
+      "id": "hub-json-aktualne-do",
+      "co": "Wpis Serowarni dla huba (public/.well-known/hub.json): pole aktualne_do",
+      "zrodlo": "public/.well-known/hub.json",
+      "rodzaj": "fakt",
+      "wazne_do": "2027-01-31",
+      "jak": "przejrzeć opis i licencję w pliku, ustawić nową datę, wdrożyć",
+      "opiekun": "Serowarnia Główna"
+    }
+  ]
+}
