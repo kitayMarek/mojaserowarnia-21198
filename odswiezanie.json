@@ -155,12 +155,12 @@
     },
     {
       "id": "rejestr-mcp",
-      "co": "Wpis łącznika w rejestrze MCP (opublikowana 0.9.5, serwer ma 0.10.0)",
+      "co": "Wpis łącznika w rejestrze MCP: opublikowana wersja wobec wersji serwera (1.12.2026 obie 0.10.0)",
       "zrodlo": "https://registry.modelcontextprotocol.io, nazwa pl.mojaserowarnia/baza-kultur",
       "rodzaj": "recznie",
       "co_ile_dni": 30,
-      "ostatnio": "2026-11-09",
-      "jak": "server.json ma już 0.10.0 (1.12.2026); zostało `python scripts/publikuj-rejestr-mcp.py --publikuj`, tylko na słowo Marka. Przy każdej nowej wersji serwera podbić version w server.json",
+      "ostatnio": "2026-12-01",
+      "jak": "przy każdej nowej wersji serwera podbić version w worker-magazyn/server.json, wdrożyć, potem `python scripts/publikuj-rejestr-mcp.py` (sprawdzenie) i `--publikuj`, tylko na słowo Marka",
       "opiekun": "Serowarnia Główna"
     },
     {
