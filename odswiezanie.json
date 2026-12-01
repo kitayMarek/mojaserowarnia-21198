@@ -267,7 +267,7 @@
       "zrodlo": "tabela bot_visits w Supabase Serowarni",
       "rodzaj": "fakt",
       "wazne_do": "2026-11-30",
-      "jak": "policzyć pobrania /dane/prawo-rhd.json przez agentów czatów (bot_visits; klucz publiczny jej nie czyta, więc SQL w Supabase Serowarni albo /admin/liczniki), Marek decyduje o dalszym kroku; potem przepisać zdanie w pliku i na stronie",
+      "jak": "Wynik 1.12.2026 (supabase/sql-do-wklejenia/odczyt-pobrania-prawo-rhd.sql): od 19.10 zero pobrań przez ChatGPT-User, Claude-User i Perplexity-User, tylko roboty wyszukiwarek (Meta 7, Google 2, po 1 OpenAI, Anthropic, Perplexity, Bing). Próg nieosiągnięty; Marek decyduje, co zamiast „w przygotowaniu” (np. odesłanie do łącznika Dane Rolne). Potem przepisać zdanie w pliku i na stronie",
       "opiekun": "Serowarnia Główna"
     },
     {
