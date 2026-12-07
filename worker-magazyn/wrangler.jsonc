@@ -36,6 +36,9 @@
   //   (klucz = nazwa aplikacji), zamiast LIMIT_ADRES; LIMIT_CALOSC dalej obowiazuje.
   //   Klucze siedza w sekrecie KLUCZE_APLIKACJI (JSON {"klucz": "nazwa-aplikacji"}),
   //   bo repo jest publiczne; dodaje je scripts/klucz-aplikacji.mjs.
+  //   Od 7.12.2026 ten sam limit maja Workery rodziny serwisow (hub danerolne.com
+  //   i inne), rozpoznane po CF-Worker z adresu Workerow, bez klucza:
+  //   klucz licznika "rodzina:<strefa>" (src/index.js, strefaRodziny).
   "ratelimits": [
     { "name": "LIMIT_ADRES", "namespace_id": "1101", "simple": { "limit": 30, "period": 60 } },
     { "name": "LIMIT_CALOSC", "namespace_id": "1102", "simple": { "limit": 600, "period": 60 } },

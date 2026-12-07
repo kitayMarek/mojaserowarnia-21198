@@ -126,15 +126,38 @@ function aplikacjaZKlucza(request, env) {
   return klucz && Object.hasOwn(klucze, klucz) ? klucze[klucz] : null;
 }
 
+/**
+ * Workery rodziny serwisow (od 7.12.2026, wzor: hub danerolne.com, worker/src/index.js,
+ * strefaRodziny). Hub pyta tu ze swojego Workera, bez klucza. Zapytanie Workera
+ * przychodzi z adresu z puli Cloudflare, wspolnej dla wszystkich Workerow swiata, wiec
+ * caly ruch huba dzielil 30 na minute "z adresu" z obcymi. Jedno pytanie przez
+ * danerolne.com to 3-4 zapytania HTTP tutaj (polaczenie, potwierdzenie, narzedzie,
+ * zamkniecie), czyli ok. 8 pytan o sery na minute dla wszystkich uzytkownikow huba
+ * razem. Cloudflare dopisuje do takiego zapytania naglowek CF-Worker ze strefa Workera,
+ * ktory pyta. Strefy rodziny dostaja limit jak aplikacja z kluczem (300 na minute,
+ * osobno kazda), bez sekretu. Naglowek liczy sie tylko razem z adresem z puli Workerow:
+ * zwykly klient moze go dopisac, ale nie przyjdzie z tego adresu. Lista stref ta sama
+ * co w hubie; nowa strefa rodziny = dopisac w obu miejscach.
+ */
+const STREFY_RODZINY = new Set(['danerolne.com', 'targrolny.com', 'mojagmina.org', 'mojapasza.com', 'mojekonie.com', 'policzikup.com', 'mojaserowarnia.pl', 'fonofon.com']);
+const ADRESY_WORKEROW = /^2a06:98c0:/i;
+
+function strefaRodziny(request) {
+  const strefa = (request.headers.get('cf-worker') || '').toLowerCase();
+  return STREFY_RODZINY.has(strefa) && ADRESY_WORKEROW.test(request.headers.get('cf-connecting-ip') || '') ? strefa : null;
+}
+
 /** true = wolno. Brak wiazania (np. inny tryb uruchomienia) nie blokuje serwera. */
 async function wLimicie(env, request, aplikacja) {
   if (env.LIMIT_CALOSC) {
     const { success } = await env.LIMIT_CALOSC.limit({ key: 'calosc' });
     if (!success) return false;
   }
-  if (aplikacja) {
+  const rodzina = strefaRodziny(request);
+  const kluczLimitu = rodzina ? `rodzina:${rodzina}` : aplikacja;
+  if (kluczLimitu) {
     if (!env.LIMIT_KLUCZ) return true;
-    const { success } = await env.LIMIT_KLUCZ.limit({ key: aplikacja });
+    const { success } = await env.LIMIT_KLUCZ.limit({ key: kluczLimitu });
     return success;
   }
   if (env.LIMIT_ADRES) {
@@ -300,7 +323,7 @@ const obsluga = {
     // Aplikacja z kluczem, ale bez ?z=: jej wywolania i klikniecia licza sie pod nazwa z klucza.
     const zrodlo = zrodloZAdresu(request) || kanal || aplikacja || '';
     if (opis && !opis.zrodlo && (kanal || aplikacja)) opis.zrodlo = kanal || aplikacja;
-    const limitNaMinute = String(aplikacja ? LIMIT_Z_KLUCZEM : LIMIT_Z_ADRESU);
+    const limitNaMinute = String(aplikacja || strefaRodziny(request) ? LIMIT_Z_KLUCZEM : LIMIT_Z_ADRESU);
 
     if (!(await wLimicie(env, request, aplikacja))) {
       ctx.waitUntil(zliczWywolanie(env, opis, 429));
@@ -310,7 +333,7 @@ const obsluga = {
           id: null,
           error: {
             code: -32000,
-            message: aplikacja
+            message: aplikacja || strefaRodziny(request)
               ? 'Za dużo zapytań. Spróbuj ponownie za minutę.'
               : `Za dużo zapytań. Spróbuj ponownie za minutę. Aplikacja potrzebuje więcej? Darmowy klucz: ${SERWIS.warunki}#aplikacje`,
           },
