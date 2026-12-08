@@ -83,6 +83,7 @@ Blokady, które zostają z decyzji Marka:
 | Co | Gdzie w kodzie | Dlaczego |
 |---|---|---|
 | Meta-ExternalAgent: `Disallow: /` i 403 | `public/robots.txt`, `worker/index.js` (1z) | decyzja z 16.10.2026: najwięcej pobrań, zero ruchu ludzi w zamian |
+| Meta-WebIndexer i KontaktyFirm: `Disallow: /` i 403 | `public/robots.txt`, `worker/index.js` (1z) | decyzja z 8.12.2026: Meta-WebIndexer pobrał w 14 dni 328 tys. stron i 30 GB z Mojej Gminy bez ruchu ludzi w zamian; KontaktyFirm zbierał po kolei wpisy katalogu firm w hubie. Podglądy linków Facebooka zostają |
 | Łącznik dane.mojaserowarnia.pl: noindex na wszystkim, `Disallow: /mcp` | `worker-magazyn/src/index.js`, `odkrywanie.js` | strona techniczna łącznika, nie treść dla wyszukiwarki |
 | Boty trenujące modele (GPTBot, ClaudeBot, CCBot, Google-Extended i inne z listy huba): `Disallow: /serowarnie` i od 24.11.2026 `Disallow: /szukaj` | `public/robots.txt`, grupa „BOTY TRENUJACE MODELE” | zasada Marka z 13.11.2026 dla całej rodziny serwisów: wiedza otwarta do trenowania, dane o konkretnych serowarniach i ludziach nie. Pod wynikami `/szukaj` są wpisy huba (gospodarstwa, sklepy), więc ta strona jest zamknięta tak samo jak `/szukaj` w hubie i w Mojej Paszy. Boty wyszukujące (OAI-SearchBot, Claude-SearchBot, PerplexityBot, Googlebot, Bingbot) czytają katalog jak dotąd. Zdanie o tym jest w warunkach (`/warunki-mcp#licencja`) i w `llms.txt` |
 

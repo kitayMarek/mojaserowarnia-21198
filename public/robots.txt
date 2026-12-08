@@ -23,7 +23,8 @@
 # ai-train = trening modeli. Wszystko "yes": przy ogolnych pytaniach czat
 # odpowiada z pamieci modelu, a tam serwis trafi tylko przez trening. Linia
 # stoi w kazdej grupie z tego samego powodu co zakazy: bot czyta tylko swoja.
-# Grupa Meta-ExternalAgent jej nie ma, bo i tak ma zakaz wejscia.
+# Grupa botow z pelnym zakazem (Meta-ExternalAgent, Meta-WebIndexer,
+# KontaktyFirm) jej nie ma, bo i tak maja zakaz wejscia.
 
 # NOINDEX I ZAKAZY (zasada Marka z 12.11.2026): wszystko na serwerze jest
 # otwarte, chyba ze to zapisany wyjatek. Kazdy Disallow ponizej jest na liscie
@@ -136,7 +137,7 @@ Disallow: /settings
 Disallow: /wewnetrzne/
 Allow: /
 
-# === META-EXTERNALAGENT: ZABLOKOWANY ===
+# === PELNY ZAKAZ: META-EXTERNALAGENT, META-WEBINDEXER, KONTAKTYFIRM ===
 # Decyzja Marka z 16.10.2026. Crawler Mety do trenowania modeli: najwiecej
 # potwierdzonych pobran ze wszystkich botow AI (1939 do 16.10.2026), a zadnego
 # ruchu ludzi w zamian. Worker oddaje mu 403 na wszystko poza tym plikiem,
@@ -146,7 +147,16 @@ Allow: /
 # Jest tez na liscie botow trenujacych huba, ale NIE dopisuj go do grupy
 # wyzej: grupy z ta sama nazwa bota lacza sie, a tamto Allow: / otworzyloby
 # mu caly serwis.
+#
+# Od 8.12.2026 ten sam zakaz maja dwa kolejne (decyzja Marka z tego dnia):
+#  - Meta-WebIndexer, crawler indeksu Meta AI: w 14 dni 328 tys. pobran
+#    i 30 GB z jednego serwisu rodziny, a zadnego ruchu ludzi w zamian;
+#  - KontaktyFirm: od 7.12.2026 pobieral po kolei wszystkie wpisy katalogu
+#    firm w hubie, z trzech sieci. U nas chroni to katalog /serowarnie.
+# Lista jest wspolna z hubem (C:\Moje\Hub\src\boty-trenujace.js, BOTY_ZAKAZANE).
 User-agent: Meta-ExternalAgent
+User-agent: Meta-WebIndexer
+User-agent: KontaktyFirm
 Disallow: /
 
 # === POZOSTALE BOTY ===

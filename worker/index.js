@@ -347,14 +347,22 @@ Disallow: /
       });
     }
 
-    // 1z) META-EXTERNALAGENT: 403. Decyzja Marka z 16.10.2026, opis w
+    // 1z) BOTY Z PELNYM ZAKAZEM: 403. Meta-ExternalAgent: decyzja Marka z 16.10.2026, opis w
     //     public/robots.txt. Stoi PO obsludze /robots.txt, zeby bot mogl
     //     przeczytac zakaz. Licznik zapisuje te zadania z kodem 403, wiec widac,
     //     czy Meta przestrzega robots.txt. facebookexternalhit (podglady linkow)
     //     ma inny podpis i tej regule nie podlega. Blokada zostaje z decyzji
     //     Marka z 12.11.2026: wyjątek od zasady bez noindex (README.md, „Noindex”).
-    if (/meta-externalagent/i.test(request.headers.get('user-agent') || '')) {
-      return new Response('Meta-ExternalAgent is not allowed on this site. See /robots.txt.\n', {
+    //     Od 8.12.2026 (Marek: „metę musimy całkiem zablokować. Nic nam ona nie
+    //     daje tylko robi zbędny ruch” i „Kontaktyfirm na razie zablokuj”) ten sam
+    //     zakaz maja Meta-WebIndexer (indeks Meta AI: 328 tys. pobran i 30 GB
+    //     z Mojej Gminy w 14 dni) i KontaktyFirm (od 7.12 pobral po kolei 3,8 tys.
+    //     wpisow katalogu huba; u nas ten sam cel to /serowarnie). Podglady linkow
+    //     (facebookexternalhit, meta-externalfetcher) zostaja: przysylaja ludzi.
+    const zakazany = /meta-externalagent|meta-webindexer|kontaktyfirm/i.exec(request.headers.get('user-agent') || '');
+    if (zakazany) {
+      const NAZWY = { 'meta-externalagent': 'Meta-ExternalAgent', 'meta-webindexer': 'Meta-WebIndexer', kontaktyfirm: 'KontaktyFirm' };
+      return new Response(`${NAZWY[zakazany[0].toLowerCase()]} is not allowed on this site. See /robots.txt.\n`, {
         status: 403,
         headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'no-store' },
       });
