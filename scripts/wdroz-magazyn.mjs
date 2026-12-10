@@ -57,6 +57,16 @@ if (!existsSync(resolve(MAGAZYN, "node_modules", "@modelcontextprotocol", "serve
 const eksport = spawnSync(process.execPath, ["scripts/eksport-przepisow-magazyn.mjs"], { stdio: "inherit" });
 if (eksport.status !== 0) stop("eksport przepisow (scripts/eksport-przepisow-magazyn.mjs) sie nie udal.");
 
+// Karta lacznika na stronie (public/.well-known/mcp/server-card.json) jest pisana
+// recznie. Gdy rozjedzie sie z serwerem, przypomnij; wdrozenia to nie zatrzymuje.
+const karta = JSON.parse(readFileSync(resolve(KATALOG, "public/.well-known/mcp/server-card.json"), "utf8"));
+const serwerJs = readFileSync(resolve(MAGAZYN, "src/serwer.js"), "utf8");
+const wersja = serwerJs.match(/export const WERSJA = '([^']+)'/)?.[1];
+const brak = karta.tools.filter((t) => !serwerJs.includes(`title: '${t.title}'`)).map((t) => t.name);
+if (karta.serverInfo.version !== wersja || brak.length) {
+  console.warn(`\nUWAGA: karta lacznika na stronie jest nieaktualna (wersja ${karta.serverInfo.version}, serwer ${wersja}${brak.length ? `, inne tytuly: ${brak.join(", ")}` : ""}). Popraw plik i wdroz strone.\n`);
+}
+
 // Lacznik mojapasza.com/mcp (Worker mojapasza-mcp) wdraza od 28.10.2026 repozytorium Mojej Paszy.
 const KONFIGURACJA = "worker-magazyn/wrangler.jsonc";
 

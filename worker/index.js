@@ -631,8 +631,19 @@ Disallow: /
     //      strona nic w tej sprawie nie deklaruje" i stosuje domyslne
     //      zachowanie. Nie trzeba niczego dodawac, trzeba przestac klamac.
     if (url.pathname.startsWith('/.well-known/')) {
-      const plik = await zasob(env, url.origin, url.pathname);
+      // Karta serwera MCP (SEP-1649, 10.12.2026). Szkic zmienia nazwe adresu,
+      // wiec trzy adresy oddaja jeden plik. Wersje i narzedzia pilnuje
+      // scripts/wdroz-magazyn.mjs.
+      const karta = ['/.well-known/mcp/server-card.json', '/.well-known/mcp/server-cards.json', '/.well-known/mcp.json'].includes(url.pathname);
+      const plik = await zasob(env, url.origin, karta ? '/.well-known/mcp/server-card.json' : url.pathname);
       if (plik.status === 200) {
+        if (karta) {
+          const naglowki = new Headers(plik.headers);
+          naglowki.set('content-type', 'application/json; charset=utf-8');
+          naglowki.set('access-control-allow-origin', '*');
+          naglowki.set('cache-control', 'public, max-age=3600');
+          return new Response(plik.body, { status: 200, headers: naglowki });
+        }
         // Ten jeden plik ma wlasny typ tresci i warstwa assetow go nie zna,
         // bo nazwa nie ma rozszerzenia. Bez tego oddawalibysmy poprawna tresc
         // pod niepoprawna etykieta — a klient, ktory jej nie rozpozna, moze

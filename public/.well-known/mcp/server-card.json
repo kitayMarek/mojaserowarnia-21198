@@ -1,0 +1,52 @@
+{
+  "serverInfo": {
+    "name": "pl.mojaserowarnia/baza-kultur",
+    "title": "Moja Serowarnia: kultury i przepisy na sery",
+    "version": "0.10.0",
+    "websiteUrl": "https://mojaserowarnia.pl/asystenci-ai"
+  },
+  "description": "Przepisy na sery i baza kultur z polskich sklepów (ceny, zamienniki). Ten adres jest dla aplikacji. Do dodania w czacie służy łącznik Dane Rolne: https://danerolne.com/mcp (sery, pasze i gospodarstwa w jednym).",
+  "transport": {
+    "type": "streamable-http",
+    "url": "https://dane.mojaserowarnia.pl/mcp"
+  },
+  "endpoint": "https://dane.mojaserowarnia.pl/mcp",
+  "authentication": {
+    "required": false
+  },
+  "capabilities": {
+    "tools": {}
+  },
+  "tools": [
+    {
+      "name": "szukaj_kultur",
+      "title": "Szukaj kultur bakteryjnych",
+      "description": "Kultury do sera, pleśnie, kultury do jogurtu i kefiru z polskich sklepów, z ceną i datą ceny."
+    },
+    {
+      "name": "kultura",
+      "title": "Karta kultury",
+      "description": "Skład, temperatura pracy, dawkowanie i oferty jednej kultury."
+    },
+    {
+      "name": "zamienniki",
+      "title": "Zamienniki kultury",
+      "description": "Kultury o tym samym składzie gatunkowym co wskazana."
+    },
+    {
+      "name": "o_bazie",
+      "title": "O bazie kultur",
+      "description": "Liczba kultur i sklepów, data sprawdzenia cen, sposób cytowania."
+    },
+    {
+      "name": "szukaj_przepisow",
+      "title": "Szukaj przepisów na sery",
+      "description": "Przepisy na sery domowe po nazwie albo cesze."
+    },
+    {
+      "name": "przepis",
+      "title": "Przepis na ser",
+      "description": "Pełny przepis krok po kroku."
+    }
+  ]
+}
