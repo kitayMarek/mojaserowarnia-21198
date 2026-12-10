@@ -44,6 +44,11 @@
 # jego duplikatem: bot dostawal pod nim ten sam mirror, a mirror wskazywal go
 # jako canonical (poprawione 15.09.2026).
   /przepisy/przewodnik /przepisy 301
+# Adresy zgadywane przez roboty (licznik 404, 10.12.2026): w serwisie nie ma
+# do nich linkow, wiec powstaja z nazwy strony. Prowadzimy na wlasciwa.
+  /przepisy/feta-bulgarska /przepisy/feta_bulgarische 301
+  /rhd /prawo/rhd 301
+  /prawo/system-ewidencji /system-ewidencji 301
   /kultury /bakterie-kultury 301
   /kultury/ /bakterie-kultury 301
 
