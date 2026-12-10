@@ -24,6 +24,7 @@ import zrodloAplikacji from '../src/App.tsx';
 import { trasaAplikacji } from './trasy-aplikacji.js';
 import { znacznikLinku, formularzClaude, zapiszKlikniecieLinku, czyPasze, STRONA_ASYSTENTOW_PASZE } from './lacznik-claude.js';
 import { stronaSzukaj } from './szukaj.js';
+import { chceMarkdown, odpowiedzMarkdown } from './markdown.js';
 
 // Boty podglądu linków. Googlebota tu NIE MA celowo — indeksuje wersję
 // kanoniczną (trasę React), a nie mirror. Lista 1:1 z dawnego .htaccess.
@@ -266,6 +267,15 @@ export function botBezPodpisu(request) {
   return !(request.headers.get('sec-fetch-mode') || request.headers.get('accept-language'));
 }
 
+// Naglowek Link na stronach (RFC 8288, 10.12.2026): agent od pierwszej strony wie
+// o spisie uslug, karcie lacznika i opisie podlaczenia.
+const NAGLOWEK_LINK = [
+  '</.well-known/api-catalog>; rel="api-catalog"',
+  '</.well-known/mcp/server-card.json>; rel="service-desc"; type="application/json"',
+  '</asystenci-ai>; rel="service-doc"; type="text/html"',
+  '</sitemap.xml>; rel="sitemap"; type="application/xml"',
+].join(', ');
+
 const router = {
   /**
    * Cały router siedzi w metodzie `trasuj` niżej — ta funkcja tylko go woła,
@@ -282,6 +292,19 @@ const router = {
       const naglowki = new Headers(surowa.headers);
       naglowki.delete(MIRROR);
       odpowiedz = new Response(surowa.body, { status: surowa.status, headers: naglowki });
+    }
+
+    // Strony HTML dostaja naglowek Link, a lustro na zyczenie idzie jako Markdown
+    // (worker/markdown.js). Licznik nizej widzi juz to, co faktycznie wyszlo.
+    if (odpowiedz.status === 200 && (odpowiedz.headers.get('content-type') || '').startsWith('text/html')) {
+      const naglowki = new Headers(odpowiedz.headers);
+      naglowki.append('link', NAGLOWEK_LINK);
+      naglowki.append('vary', 'Accept');
+      odpowiedz = new Response(odpowiedz.body, { status: odpowiedz.status, headers: naglowki });
+      if (mirror && request.method === 'GET' && chceMarkdown(request)) {
+        const adres = new URL(request.url);
+        odpowiedz = await odpowiedzMarkdown(odpowiedz, adres.origin + adres.pathname);
+      }
     }
 
     // Odczyt kontraktu licznika z właściwym kluczem to nasz własny ruch
@@ -659,6 +682,14 @@ Disallow: /
         // potwierdza rejestrowi MCP, ze nazwa pl.mojaserowarnia/* jest nasza.
         // Katalog ma wlasny typ tresci i otwarty CORS wedlug specyfikacji;
         // plik klucza nie ma rozszerzenia, wiec typ trzeba podac recznie.
+        // Spis uslug (RFC 9727): plik bez rozszerzenia, typ trzeba podac recznie.
+        if (url.pathname === '/.well-known/api-catalog') {
+          const naglowki = new Headers(plik.headers);
+          naglowki.set('content-type', 'application/linkset+json; charset=utf-8');
+          naglowki.set('access-control-allow-origin', '*');
+          naglowki.set('cache-control', 'public, max-age=3600');
+          return new Response(plik.body, { status: 200, headers: naglowki });
+        }
         if (url.pathname === '/.well-known/ai-catalog.json' || url.pathname === '/.well-known/mcp-registry-auth') {
           const naglowki = new Headers(plik.headers);
           if (url.pathname.endsWith('.json')) {
@@ -703,7 +734,8 @@ Disallow: /
     //    uruchamia JavaScriptu, więc na trasie React zobaczyłby pustą skorupę.
     //    Człowiek tego nie zobaczy: warunek dotyczy wyłącznie User-Agenta.
     const ua = request.headers.get('user-agent') || '';
-    if (BOTY_PODGLADU.test(ua) || BOTY_MODELI.test(ua) || botBezPodpisu(request)) {
+    //    Tak samo kazdy, kto prosi o Markdown: tresc jest w lustrze, nie w skorupie.
+    if (BOTY_PODGLADU.test(ua) || BOTY_MODELI.test(ua) || botBezPodpisu(request) || chceMarkdown(request)) {
       const mirror = MIRROR_POD_INNA_NAZWA[bezUkosnika]
         || (bezUkosnika === '/' || ROZSZERZENIE_PLIKU.test(bezUkosnika) ? null : bezUkosnika + '.html');
       if (mirror) {

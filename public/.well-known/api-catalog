@@ -1,0 +1,38 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://dane.mojaserowarnia.pl/mcp",
+      "service-desc": [
+        {
+          "href": "https://mojaserowarnia.pl/.well-known/mcp/server-card.json",
+          "type": "application/json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://mojaserowarnia.pl/asystenci-ai",
+          "type": "text/html"
+        }
+      ]
+    },
+    {
+      "anchor": "https://mojaserowarnia.pl/dane/",
+      "service-doc": [
+        {
+          "href": "https://mojaserowarnia.pl/llms.txt",
+          "type": "text/plain"
+        }
+      ],
+      "item": [
+        {
+          "href": "https://mojaserowarnia.pl/dane/prawo-rhd.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://mojaserowarnia.pl/dane/etykieta-rhd.json",
+          "type": "application/json"
+        }
+      ]
+    }
+  ]
+}
