@@ -115,7 +115,7 @@
     },
     {
       "id": "prawo-przewodnik-akty-ue",
-      "co": "Przewodnik /prawo i lista aktów UE („Najnowsze (z kwietnia 2024)”); mirror /prawo ma „Ostatnią zmianę treści” z 8 lipca, choć tekst jest nowszy",
+      "co": "Przewodnik /prawo i lista aktów UE („Najnowsze (z kwietnia 2024)”); 11.12.2026 poprawione daty w mirrorach, same akty jeszcze nieprzejrzane",
       "zrodlo": "EUR-Lex, ISAP",
       "rodzaj": "recznie",
       "co_ile_dni": 90,
@@ -135,11 +135,11 @@
     },
     {
       "id": "sitemap-lastmod",
-      "co": "Daty lastmod w sitemap.xml (183 adresy mają 2026-09-10, choć karty kultur zmieniły się później)",
+      "co": "Daty lastmod w sitemap.xml (11.12.2026 przesunięte 161 adresów do dat zmiany treści z historii gita)",
       "zrodlo": "public/sitemap.xml",
       "rodzaj": "recznie",
       "co_ile_dni": 30,
-      "ostatnio": "2026-11-11",
+      "ostatnio": "2026-12-11",
       "jak": "poprawić lastmod zmienionych stron po wdrożeniu; docelowo generować z dat gita, jak robi to daty-tresci.py",
       "opiekun": "Serowarnia Główna"
     },
