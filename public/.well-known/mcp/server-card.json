@@ -2,7 +2,7 @@
   "serverInfo": {
     "name": "pl.mojaserowarnia/baza-kultur",
     "title": "Moja Serowarnia: kultury i przepisy na sery",
-    "version": "0.10.0",
+    "version": "0.11.0",
     "websiteUrl": "https://mojaserowarnia.pl/asystenci-ai"
   },
   "description": "Przepisy na sery i baza kultur z polskich sklepów (ceny, zamienniki). Ten adres jest dla aplikacji. Do dodania w czacie służy łącznik Dane Rolne: https://danerolne.com/mcp (sery, pasze i gospodarstwa w jednym).",

@@ -24,8 +24,9 @@
 
 import { createMcpHandler } from '@modelcontextprotocol/server';
 import { WERSJA, listaNarzedzi, zbudujSerwer } from './serwer.js';
-import { opisWywolania, opisPobrania, zliczWywolanie, zrodloZAdresu } from './pomiar.js';
-import { oBazie } from './kultury.js';
+import { opisWywolania, opisPobrania, zliczOferty, zliczWywolanie, zrodloZAdresu } from './pomiar.js';
+import { ADRES_IDZ, oBazie, ofertaPoId } from './kultury.js';
+import { SCIEZKA_IDZ, idz } from './idz.js';
 import { SCIEZKA_KARTY, SCIEZKA_KATALOGU, kartaSerwera, katalogAi, odpowiedzOdkrywania } from './odkrywanie.js';
 import { SERWIS } from './serwis.js';
 
@@ -71,14 +72,22 @@ const CORS = {
 // zeby licznik wejsc widzial, ktora aplikacja przyslala kogos na strone
 // („Magazyn: asystent-jana”, worker/wizyty-botow.js). Od 25.10.2026, obietnica
 // z wyzwania dla tworcow aplikacji. Znacznik jest juz oczyszczony w zrodloZAdresu
-// (a-z, 0-9, / _ -), wiec nie psuje ani JSON-a, ani adresu. Linki do sklepow
-// (utm_source=mojaserowarnia) zostaja bez zmian.
+// (a-z, 0-9, / _ -), wiec nie psuje ani JSON-a, ani adresu.
 const ZNACZNIK_LINKOW = 'utm_source=magazyn';
 
+// Linki do sklepow ida przez /idz/ (od 0.11.0). Tu dopisujemy im znacznik aplikacji
+// i zbieramy numery ofert z odpowiedzi do licznika pokazan.
+const WZOR_IDZ = new RegExp(`${ADRES_IDZ.replaceAll('.', '\\.')}/(o[0-9a-z]{14})`, 'g');
+
 async function zZnacznikiemAplikacji(odpowiedz, zrodlo) {
-  if (!zrodlo || !odpowiedz.body) return odpowiedz.body;
-  const tresc = await odpowiedz.text();
-  return tresc.replaceAll(ZNACZNIK_LINKOW, `${ZNACZNIK_LINKOW}&utm_campaign=${encodeURIComponent(zrodlo)}`);
+  if (!odpowiedz.body) return { tresc: odpowiedz.body, oferty: [] };
+  const oferty = new Set();
+  let tresc = (await odpowiedz.text()).replace(WZOR_IDZ, (adres, id) => {
+    oferty.add(id);
+    return zrodlo ? `${adres}?z=${encodeURIComponent(zrodlo)}` : adres;
+  });
+  if (zrodlo) tresc = tresc.replaceAll(ZNACZNIK_LINKOW, `${ZNACZNIK_LINKOW}&utm_campaign=${encodeURIComponent(zrodlo)}`);
+  return { tresc, oferty: [...oferty] };
 }
 
 function tekst(tresc, status = 200, dodatkowe = {}) {
@@ -303,6 +312,11 @@ const obsluga = {
       return odpowiedz;
     }
 
+    // Przekierowanie do sklepu z licznikiem klikniec (idz.js).
+    if (url.pathname.startsWith(SCIEZKA_IDZ)) {
+      return idz(request, env, ctx, url, { wLimicie });
+    }
+
     const kanal = url.pathname.startsWith(`${SCIEZKA_MCP}/`) && KANALY.has(url.pathname.slice(SCIEZKA_MCP.length + 1))
       ? url.pathname.slice(SCIEZKA_MCP.length + 1)
       : '';
@@ -362,7 +376,16 @@ const obsluga = {
     naglowki.set('x-limit-na-minute', limitNaMinute);
     // Tresc moze zmienic dlugosc po dopisaniu znacznika.
     naglowki.delete('content-length');
-    const tresc = await zZnacznikiemAplikacji(odpowiedz, zrodlo);
+    const { tresc, oferty } = await zZnacznikiemAplikacji(odpowiedz, zrodlo);
+    // Pokazania ofert: kazda oferta raz na odpowiedz, pod ta sama aplikacja co wywolanie.
+    if (oferty.length && odpowiedz.status === 200) {
+      ctx.waitUntil(zliczOferty(env, {
+        oferty: oferty.map((id) => ({ id, sklep: ofertaPoId(id)?.sklepId ?? null })),
+        aplikacja: zrodlo,
+        rodzaj: 'wyswietlenie',
+        wlasne: opis?.wlasne,
+      }));
+    }
     return new Response(tresc, { status: odpowiedz.status, headers: naglowki });
   },
 };

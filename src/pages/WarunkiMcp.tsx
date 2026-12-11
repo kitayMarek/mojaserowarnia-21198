@@ -297,8 +297,8 @@ const WarunkiMcp = () => {
                 </CardHeader>
                 <CardContent>
                   <p>
-                    Serwer nie zapisuje treści pytań, adresu IP ani godziny zapytania. Liczy tylko sumy dzienne użycia
-                    narzędzi. Szczegóły są w{" "}
+                    Serwer nie zapisuje treści pytań, adresu IP ani godziny zapytania. Liczy tylko sumy dzienne:
+                    użycia narzędzi oraz pokazań i kliknięć ofert sklepów. Szczegóły są w{" "}
                     <Link to="/nota-prawna#serwer-mcp" className="underline">nocie prawnej</Link>.
                   </p>
                 </CardContent>
@@ -345,14 +345,14 @@ const WarunkiMcp = () => {
                     above.
                   </p>
                   <p>
-                    Privacy: no request content, IP addresses or timestamps are stored, only daily usage counts (see
-                    /nota-prawna#serwer-mcp). Contact: admin@mojaserowarnia.pl.
+                    Privacy: no request content, IP addresses or timestamps are stored, only daily counts of tool usage and of
+                    shop offer views and clicks (see /nota-prawna#serwer-mcp). Contact: admin@mojaserowarnia.pl.
                   </p>
                 </CardContent>
               </Card>
 
               <p className="text-center text-muted-foreground">
-                Obowiązuje od 23 października 2026. Ostatnia zmiana: 2 listopada 2026 (łącznik Dane Rolne do zwykłych czatów).
+                Obowiązuje od 23 października 2026. Ostatnia zmiana: 11 grudnia 2026 (licznik kliknięć ofert sklepów).
               </p>
             </div>
           </div>

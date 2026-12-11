@@ -210,6 +210,12 @@ const NotaPrawna = () => {
                 godziny ani treści pytań i odpowiedzi.
               </p>
               <p>
+                Linki do sklepów w odpowiedziach serwera prowadzą przez <code>dane.mojaserowarnia.pl/idz/</code>,
+                który od razu przekierowuje do sklepu. Liczymy dzienne sumy pokazań i kliknięć oferty: oferta, sklep,
+                znacznik źródła i czy to ruch własny. Nie zapisujemy adresu IP, ciasteczek, podpisu programu ani
+                godziny. Do adresu sklepu dopisujemy znacznik, po którym sklep widzi, że wejście pochodzi od nas.
+              </p>
+              <p>
                 Limit zapytań liczy się na skrócie adresu IP, który istnieje tylko w liczniku limitu i nie trafia do
                 żadnej bazy. Zapytania obsługuje Cloudflare, a sumy przechowujemy w bazie Supabase.
               </p>
@@ -295,7 +301,7 @@ const NotaPrawna = () => {
           </Card>
 
           <div className="mt-8 text-center text-sm text-muted-foreground">
-            <p>Ostatnia aktualizacja: 6 listopada 2026</p>
+            <p>Ostatnia aktualizacja: 11 grudnia 2026</p>
           </div>
 
           {/* See Also Section */}

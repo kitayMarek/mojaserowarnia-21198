@@ -127,6 +127,47 @@ export async function opisPobrania(request, env, nazwa) {
   };
 }
 
+/**
+ * Dzienne sumy pokazań ofert kultur w odpowiedziach i kliknięć przez /idz/ (od 0.11.0).
+ * Tabela oferty_kultur_liczniki (migracja 20261211100000). Tylko numer oferty, domena sklepu,
+ * znacznik aplikacji i ruch własny; bez IP, User-Agenta i godziny.
+ * oferty = [{ id, sklep }], rodzaj = 'wyswietlenie' | 'klikniecie'.
+ */
+export async function zliczOferty(env, { oferty, aplikacja, rodzaj, wlasne }) {
+  if (!oferty?.length) return;
+  const wpis = {
+    _ids: oferty.map((o) => o.id),
+    _sklepy: oferty.map((o) => o.sklep),
+    _aplikacja: aplikacja || '',
+    _rodzaj: rodzaj,
+    _wlasne: Boolean(wlasne),
+  };
+  if (!env.SUPABASE_URL || !env.SUPABASE_SERVICE_KEY) {
+    console.log(JSON.stringify({ liczniki_ofert: wpis }));
+    return;
+  }
+  try {
+    const odp = await fetch(`${env.SUPABASE_URL}/rest/v1/rpc/zlicz_oferty_kultur`, {
+      method: 'POST',
+      headers: {
+        apikey: env.SUPABASE_SERVICE_KEY,
+        authorization: `Bearer ${env.SUPABASE_SERVICE_KEY}`,
+        'content-type': 'application/json',
+      },
+      body: JSON.stringify(wpis),
+    });
+    if (!odp.ok) console.log(JSON.stringify({ liczniki_ofert_blad: odp.status }));
+  } catch {
+    console.log(JSON.stringify({ liczniki_ofert_blad: 'brak polaczenia' }));
+  }
+}
+
+/** Ruch własny (test-marek albo ?wlasne=), ten sam test co przy wywołaniach. */
+export const czyRuchWlasny = (request, env) => ruchWlasny(request, env);
+
+/** Znacznik ?z=test-marek: kliknięcie idzie ze zwykłej przeglądarki, bez znacznika w User-Agencie. */
+export const znacznikWlasny = (z) => WLASNE.test(z);
+
 export async function zliczWywolanie(env, opis, status) {
   if (!opis) return;
   const wpis = {

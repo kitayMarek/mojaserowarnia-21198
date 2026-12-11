@@ -128,6 +128,32 @@ function zakresTemperatury(opis) {
   return null;
 }
 
+// Licznik kliknięć do sklepów (od 0.11.0, 11.12.2026, prośba Huba Rolnego, Marek: „Tak, przekaż”; wzór z Mojej Paszy).
+// strona_produktu idzie przez /idz/ (idz.js), czysty adres zostaje w strona_produktu_bez_licznika.
+export const ADRES_IDZ = 'https://dane.mojaserowarnia.pl/idz';
+const adresSklepu = (k) => k.productUrl || k.shopUrl || null;
+
+/** 14 znaków z adresu strony produktu (dwa FNV-1a): numer oferty stały po zmianie nazwy kultury. */
+function skrot(tekst) {
+  const fnv = (ziarno) => {
+    let h = ziarno >>> 0;
+    for (let i = 0; i < tekst.length; i++) h = Math.imul(h ^ tekst.charCodeAt(i), 16777619) >>> 0;
+    return h.toString(36).padStart(7, '0');
+  };
+  return fnv(2166136261) + fnv(3339675911);
+}
+const idOferty = (k) => `o${skrot(adresSklepu(k))}`;
+
+const PO_ID_OFERTY = new Map(culturesData.filter(adresSklepu).map((k) => [idOferty(k), k]));
+
+/** Adres i domena sklepu po numerze oferty; null = nie ma takiej oferty. */
+export function ofertaPoId(id) {
+  const k = PO_ID_OFERTY.get(id);
+  if (!k) return null;
+  const url = adresSklepu(k);
+  return { url, sklepId: k.sklepId || new URL(url).hostname.replace(/^www\./, '') };
+}
+
 function oferta(k) {
   const litr = zaLitr(k.price_numeric, k.packLiters);
   return {
@@ -137,7 +163,8 @@ function oferta(k) {
     opakowanie_na_litrow: k.packLiters ?? null,
     cena_za_litr_zl: zaokraglij(litr),
     cena_z_dnia: k.lastChecked ?? null,
-    strona_produktu: k.productUrl || k.shopUrl || null,
+    strona_produktu: adresSklepu(k) ? `${ADRES_IDZ}/${idOferty(k)}` : null,
+    strona_produktu_bez_licznika: adresSklepu(k),
   };
 }
 
