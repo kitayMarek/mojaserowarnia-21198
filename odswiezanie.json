@@ -19,8 +19,8 @@
       "zrodlo": "strony produktów 8 sklepów (Lactic.pl, Wańczykówka, Serowar.pl, Artiser.pl, GAP Poland, Nomart.pl, Browin, Jelux); adresy w polu product_url tabeli cultures",
       "rodzaj": "recznie",
       "co_ile_dni": 14,
-      "ostatnio": "2026-12-01",
-      "jak": "`python scripts/pobierz-ceny.py`, potem `python scripts/gen-ceny-sql.py <zrzut bazy>`; SQL wkleja Marek w Supabase Serowarni; potem `python scripts/gen-cultures-ts.py`, mirrory, `npm run deploy`, `npm run deploy:magazyn`, IndexNow. Data to najstarsze sprawdzenie (193 pozycje 27.10, 22 pozycje 10.11)",
+      "ostatnio": "2026-12-12",
+      "jak": "`python scripts/pobierz-ceny.py`, potem `python scripts/gen-ceny-sql.py <zrzut bazy>`; SQL wkleja Marek w Supabase Serowarni; potem `python scripts/gen-cultures-ts.py`, mirrory, `npm run deploy`, `npm run deploy:magazyn`, IndexNow. Data to najstarsze sprawdzenie",
       "opiekun": "Serowarnia Główna"
     },
     {
@@ -29,7 +29,7 @@
       "zrodlo": "tabela price_history w Supabase Serowarni",
       "rodzaj": "recznie",
       "co_ile_dni": 30,
-      "ostatnio": "2026-12-01",
+      "ostatnio": "2026-12-12",
       "jak": "SQL z `gen-ceny-sql.py` dopisuje historię sam (od 1.12.2026, także brakujące sprawdzenia z daty last_checked); sprawdzić po wgraniu: select recorded_at::date, count(*) from price_history group by 1 order by 1 desc",
       "opiekun": "Serowarnia Główna"
     },
