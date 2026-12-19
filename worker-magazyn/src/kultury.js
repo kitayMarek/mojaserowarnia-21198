@@ -64,6 +64,14 @@ function normalizuj(tekst) {
     .trim();
 }
 
+/** "ma4001" i "MA-4001" jako "ma 4001": granica miedzy litera a cyfra to granica slowa. */
+function rozdzielCyfry(tekst) {
+  return normalizuj(tekst).replace(/([a-z])(\d)|(\d)([a-z])/g, '$1$3 $2$4').replace(/\s+/g, ' ').trim();
+}
+
+/** Bez zadnych odstepow: "choozitma4001". */
+const ciagla = (tekst) => normalizuj(tekst).replace(/ /g, '');
+
 // Slowa, ktore pojawiaja sie w prawie kazdym pytaniu i niczego nie zawezaja.
 const NIC_NIE_ZNACZA = new Set([
   'do', 'na', 'dla', 'z', 'ze', 'i', 'w', 'we', 'o', 'a', 'jaka', 'jaki', 'jakie', 'ktora', 'ktory',
@@ -251,24 +259,31 @@ function znajdz(nazwa) {
   const dokladna = znajdzKulture(culturesData, adres);
   if (dokladna) return dokladna;
 
-  const szukane = ` ${normalizuj(nazwa)} `;
+  // Zapis ze spacja albo bez ("MA 4001", "MA4001", "ma-4001"), z marka albo bez niej.
+  // Porownujemy dwie formy: z rozdzielonymi literami i cyframi oraz sama ciagla.
+  const szukane = ` ${rozdzielCyfry(nazwa)} `;
+  const ciagle = ciagla(nazwa);
   const adresy = new Set(
-    culturesData.filter((k) => ` ${normalizuj(k.name)} `.includes(szukane)).map((k) => adresKultury(k.name)),
+    culturesData
+      .filter((k) => ` ${rozdzielCyfry(k.name)} `.includes(szukane) || (ciagle.length >= 5 && ciagla(k.name).includes(ciagle)))
+      .map((k) => adresKultury(k.name)),
   );
   return adresy.size === 1 ? znajdzKulture(culturesData, [...adresy][0]) : null;
 }
 
 /** Najblizsze nazwy, gdy dokladnego trafienia nie ma: "MA 4001" -> "Choozit MA 4001". */
 function podobneNazwy(nazwa) {
-  const szukane = normalizuj(nazwa);
+  const szukane = rozdzielCyfry(nazwa);
   if (!szukane) return [];
   const kawalki = szukane.split(' ');
+  const ciagleSzukane = ciagla(nazwa);
   const nazwy = [...new Set(culturesData.map((k) => k.name))];
   return nazwy
     .map((n) => {
-      const w = normalizuj(n);
+      const w = rozdzielCyfry(n);
       const ile = kawalki.filter((c) => w.split(' ').some((s) => s.startsWith(c))).length;
-      return [n, ile + (w.includes(szukane) ? kawalki.length : 0)];
+      const calosc = w.includes(szukane) || (ciagleSzukane.length >= 5 && ciagla(n).includes(ciagleSzukane));
+      return [n, ile + (calosc ? kawalki.length : 0)];
     })
     .filter(([, ile]) => ile > 0)
     .sort(([a, x], [b, y]) => y - x || a.localeCompare(b, 'pl'))

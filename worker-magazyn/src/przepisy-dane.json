@@ -3,6 +3,11 @@
   "id": "korycinski",
   "nazwa": "Ser Koryciński Swojski",
   "trudnosc": "Łatwy",
+  "rodzaj": [
+   "półtwardy",
+   "podpuszczkowy dojrzewający",
+   "żółty"
+  ],
   "opis": "Ser Koryciński Swojski to polski ser podpuszczkowy z Podlasia (gminy Korycin, Suchowola, Janów) z Chronionym Oznaczeniem Geograficznym (ChOG od 2012 r., tradycja od 2005 r.). Formowany w koszykach krąg o karbowanej powierzchni i drobnych oczkach, z mleka krowiego, często z czarnuszką lub ziołami. Smak łagodny i śmietankowy, z czasem bardziej wyrazisty i lekko pikantny; barwa kremowożółta, konsystencja elastyczna i gąbczasta. Jedzony świeży lub leżakowany.",
   "wydajnosc": "≈ 1,2–1,5 kg z 10 L mleka (tradycyjny krąg: 2,5–5 kg)",
   "dojrzewanie": "Świeży: 1–2 dni · leżakowany: 2–6 tygodni",
@@ -159,6 +164,12 @@
   "id": "asiago",
   "nazwa": "Asiago",
   "trudnosc": "Średni",
+  "rodzaj": [
+   "twardy",
+   "półtwardy",
+   "podpuszczkowy dojrzewający",
+   "żółty"
+  ],
   "opis": "Asiago to tradycyjny ser alpejski z regionu Veneto we Włoszech. Młody Asiago dolce (świeży) ma delikatny, słodkawy smak z aromatem przypominającym jogurt i masło. Tekstura jest miękka i elastyczna, a jasna barwa odzwierciedla krótki okres dojrzewania. Smak jest słodki, z jasną, młodzieńczą jakością.",
   "wydajnosc": "≈ 2,7 kg z 22,7 L mleka",
   "dojrzewanie": "30–40 dni (młode Asiago dolce)",
@@ -339,6 +350,11 @@
   "id": "caciotta",
   "nazwa": "Caciotta",
   "trudnosc": "Średni",
+  "rodzaj": [
+   "półtwardy",
+   "podpuszczkowy dojrzewający",
+   "żółty"
+  ],
   "opis": "Caciotta to kremowy, półmiękki ser z środkowych Włoch, tradycyjnie wytwarzany z mleka owczego, krowiego, koziego lub bawolego. Charakteryzuje się niezwykłym procesem \"stufatura\" (gotowanie parą), który nadaje serowi unikalną teksturę. Ten ser dla początkujących znajdzie się na każdym włoskim stole - od regionu Pienza/Siena w południowej Toskanii po całe Włochy.",
   "wydajnosc": "≈ 0,9 kg z 7,6 L mleka",
   "dojrzewanie": "2 miesiące (można jeść młodszą)",
@@ -496,6 +512,11 @@
   "id": "dunlop",
   "nazwa": "Dunlop",
   "trudnosc": "Średni",
+  "rodzaj": [
+   "półtwardy",
+   "podpuszczkowy dojrzewający",
+   "żółty"
+  ],
   "opis": "Dunlop to tradycyjny ser półtwardy ze Szkocji. Charakteryzuje się jędrną i sprężystą konsystencją. Ma łagodny, nieco maślany smak — słodki, ale z delikatną, kwaskowatą nutą. Czas dojrzewania wynosi około 6 miesięcy. Ser Dunlop zdobył nagrodę dla najlepszego Modern British Cheese.",
   "wydajnosc": "≈ 1,4 kg z 15 L mleka",
   "dojrzewanie": "3–9 miesięcy (typowo 6 mies.)",
@@ -658,6 +679,11 @@
   "id": "feta_bulgarische",
   "nazwa": "Feta Bułgarska (Sirene)",
   "trudnosc": "Średni",
+  "rodzaj": [
+   "miękki",
+   "biały",
+   "solankowy"
+  ],
   "opis": "Bułgarska Feta (Sirene) to tradycyjny biały ser solankowy o gładkiej, kremowej i elastycznej teksturze. W przeciwieństwie do greckiej Fety, która się kruszy, bułgarska wersja zachowuje więcej wilgoci dzięki łagodniejszemu odsączaniu i niższej kwasowości. Można ją kroić w kostki lub plastry, a po kilku tygodniach dojrzewania staje się smarowna jak młody Camembert.",
   "wydajnosc": "≈ 0,9 kg z 3,8 L mleka",
   "dojrzewanie": "1 miesiąc w solance (można do roku)",
@@ -820,6 +846,11 @@
   "id": "yorkshire",
   "nazwa": "Yorkshire (Wensleydale)",
   "trudnosc": "Zaawansowany",
+  "rodzaj": [
+   "półtwardy",
+   "podpuszczkowy dojrzewający",
+   "żółty"
+  ],
   "opis": "Wensleydale to historyczny ser z północnej Anglii, kojarzony m.in. z Wallace'em i Gromitem. Wywodzi się ze średniowiecznych tradycji klasztornych Yorkshire Dales. Wersja domowa daje delikatny, lekko maślany smak z subtelną kwaśną nutą, teksturę kruchą do sprężystej i kremowy odczucie w ustach.",
   "wydajnosc": "≈ 0,9–1,0 kg z 7,6 L mleka",
   "dojrzewanie": "2–4 miesiące (typowo 3 mies.)",
@@ -965,6 +996,12 @@
   "id": "gouda",
   "nazwa": "Gouda",
   "trudnosc": "Średni",
+  "rodzaj": [
+   "twardy",
+   "półtwardy",
+   "podpuszczkowy dojrzewający",
+   "żółty"
+  ],
   "opis": "Gouda to holenderski ser o łagodnym, kremowym smaku i charakterystycznej słodkiej nucie. Jest jednym z najpopularniejszych serów na świecie, ceniony za swoją wszechstronność - od młodych, miękkich wersji po dojrzałe, krystaliczne odmiany.",
   "wydajnosc": "≈ 1,8 kg z 15 L mleka",
   "dojrzewanie": "2-12 miesięcy",
@@ -1076,6 +1113,11 @@
   "id": "cheddar",
   "nazwa": "Cheddar",
   "trudnosc": "Zaawansowany",
+  "rodzaj": [
+   "twardy",
+   "podpuszczkowy dojrzewający",
+   "żółty"
+  ],
   "opis": "Cheddar to kultowy brytyjski ser o ostrym, wyrazistym smaku. Charakteryzuje się unikalnym procesem 'cheddaringu' - układania i obracania bloków twarogu, który nadaje serowi charakterystyczną teksturę i smak.",
   "wydajnosc": "≈ 2 kg z 20 L mleka",
   "dojrzewanie": "3-24 miesiące",
@@ -1188,6 +1230,11 @@
   "id": "mozzarella",
   "nazwa": "Mozzarella",
   "trudnosc": "Łatwy",
+  "rodzaj": [
+   "świeży",
+   "miękki",
+   "parzony"
+  ],
   "opis": "Mozzarella to włoski ser typu pasta filata, znany z elastycznej, ciągnącej się tekstury. Świeża mozzarella jest idealna do pizzy, sałatek caprese i zapiekanek. To jeden z najszybszych serów do przygotowania w domu.",
   "wydajnosc": "≈ 0,5 kg z 4 L mleka",
   "dojrzewanie": "Świeży (1-7 dni)",
@@ -1295,6 +1342,11 @@
   "id": "camembert",
   "nazwa": "Camembert",
   "trudnosc": "Zaawansowany",
+  "rodzaj": [
+   "miękki",
+   "pleśniowy",
+   "biała pleśń"
+  ],
   "opis": "Camembert to francuski ser pleśniowy o kremowej, rozpływającej się konsystencji i intensywnym aromacie. Charakterystyczna biała pleśń Penicillium candidum tworzy jadalną skórkę, pod którą kryje się aksamitne wnętrze.",
   "wydajnosc": "≈ 0,5 kg z 4 L mleka",
   "dojrzewanie": "3-5 tygodni",
@@ -1414,6 +1466,11 @@
   "id": "halloumi",
   "nazwa": "Halloumi",
   "trudnosc": "Łatwy",
+  "rodzaj": [
+   "półtwardy",
+   "świeży",
+   "solankowy"
+  ],
   "opis": "Halloumi to cypryjski ser o unikalnej właściwości - nie topi się podczas smażenia czy grillowania. Dzięki temu jest idealny na grilla, patelnię czy do sałatek. Charakteryzuje się słono-mlecznym smakiem i sprężystą teksturą.",
   "wydajnosc": "≈ 0,6 kg z 4 L mleka",
   "dojrzewanie": "Świeży (do 2 tygodni w solance)",
@@ -1527,6 +1584,11 @@
   "id": "brie",
   "nazwa": "Brie",
   "trudnosc": "Zaawansowany",
+  "rodzaj": [
+   "miękki",
+   "pleśniowy",
+   "biała pleśń"
+  ],
   "opis": "Brie to królowa serów miękkich z Francji, pokryta białą pleśnią Penicillium candidum. Ser o kremowej, rozpływającej się konsystencji i intensywnym, grzybowym aromacie. Pochodzi z regionu Brie w północnej Francji i jest jednym z najstarszych serów na świecie.",
   "wydajnosc": "≈ 0,5 kg z 7,6 L mleka",
   "dojrzewanie": "4-6 tygodni",
@@ -1665,6 +1727,11 @@
   "id": "parmezan",
   "nazwa": "Parmezan (Parmigiano-Reggiano)",
   "trudnosc": "Zaawansowany",
+  "rodzaj": [
+   "twardy",
+   "podpuszczkowy dojrzewający",
+   "żółty"
+  ],
   "opis": "Parmigiano-Reggiano to król serów włoskich, dojrzewający minimum 12 miesięcy. Charakteryzuje się krystaliczną strukturą, intensywnym smakiem umami i orzechowymi nutami. Ten ser wymaga cierpliwości, ale efekt jest niezrównany.",
   "wydajnosc": "≈ 2 kg z 22,7 L mleka",
   "dojrzewanie": "12-24 miesiące",
@@ -1802,6 +1869,10 @@
   "id": "ricotta",
   "nazwa": "Ricotta",
   "trudnosc": "Łatwy",
+  "rodzaj": [
+   "świeży",
+   "serwatkowy"
+  ],
   "opis": "Ricotta to tradycyjny włoski ser serwatkowy, wytwarzany z serwatki pozostałej po produkcji innych serów. Nazwa pochodzi od włoskiego 'ricotta' - 'ponownie gotowana'. Ser ma delikatny, słodkawy smak i kremową teksturę, idealny do deserów i dań makaronowych.",
   "wydajnosc": "≈ 0,5 kg z 4 L serwatki + 2 L mleka",
   "dojrzewanie": "Świeża (do 7 dni)",
@@ -1905,6 +1976,10 @@
   "id": "mascarpone",
   "nazwa": "Mascarpone",
   "trudnosc": "Łatwy",
+  "rodzaj": [
+   "świeży",
+   "śmietankowy"
+  ],
   "opis": "Mascarpone to luksusowy włoski ser kremowy z regionu Lombardii. Charakteryzuje się aksamitną teksturą i delikatnym, słodkawym smakiem. Jest niezbędnym składnikiem tiramisu i wielu włoskich deserów. Produkcja jest bardzo prosta - to idealny ser dla początkujących.",
   "wydajnosc": "≈ 0,4 kg z 1 L śmietanki",
   "dojrzewanie": "Świeży (do 5 dni)",
@@ -1998,6 +2073,11 @@
   "id": "feta-grecka",
   "nazwa": "Feta Grecka",
   "trudnosc": "Średni",
+  "rodzaj": [
+   "miękki",
+   "biały",
+   "solankowy"
+  ],
   "opis": "Feta to tradycyjny grecki ser solankowy z mleka owczego lub mieszanki owczo-koziej. Charakteryzuje się białą barwą, kruchą teksturą i słono-kwaśnym smakiem. To jeden z najstarszych serów świata, wspomniany już w Odysei Homera.",
   "wydajnosc": "≈ 1 kg z 7,6 L mleka",
   "dojrzewanie": "2-3 miesiące w solance",
@@ -2129,6 +2209,11 @@
   "id": "gorgonzola",
   "nazwa": "Gorgonzola",
   "trudnosc": "Zaawansowany",
+  "rodzaj": [
+   "miękki",
+   "pleśniowy",
+   "niebieska pleśń"
+  ],
   "opis": "Gorgonzola to włoski ser z niebieską pleśnią z regionu Lombardii i Piemontu. Znany od IX wieku, jest jednym z najstarszych serów pleśniowych świata. Dostępny w dwóch odmianach: Dolce (kremowy, łagodny) i Piccante (twardy, ostry).",
   "wydajnosc": "≈ 1,5 kg z 11 L mleka",
   "dojrzewanie": "2-4 miesiące",
@@ -2252,6 +2337,10 @@
   "id": "roquefort",
   "nazwa": "Roquefort",
   "trudnosc": "Zaawansowany",
+  "rodzaj": [
+   "pleśniowy",
+   "niebieska pleśń"
+  ],
   "opis": "Roquefort to król francuskich serów pleśniowych, wytwarzany wyłącznie z mleka owiec rasy Lacaune w regionie Roquefort-sur-Soulzon. Dojrzewa w naturalnych jaskiniach przez minimum 3 miesiące. Ma status AOC od 1925 roku.",
   "wydajnosc": "≈ 1,2 kg z 10 L mleka",
   "dojrzewanie": "3-5 miesięcy",
@@ -2375,6 +2464,11 @@
   "id": "stilton",
   "nazwa": "Stilton",
   "trudnosc": "Zaawansowany",
+  "rodzaj": [
+   "półtwardy",
+   "pleśniowy",
+   "niebieska pleśń"
+  ],
   "opis": "Stilton to angielski ser z niebieską pleśnią, często nazywany 'Królem Serów'. Może być produkowany tylko w trzech hrabstwach: Derbyshire, Leicestershire i Nottinghamshire. Znany od XVIII wieku, ma status PDO.",
   "wydajnosc": "≈ 2 kg z 15 L mleka",
   "dojrzewanie": "9-12 tygodni",
@@ -2498,6 +2592,11 @@
   "id": "gruyere",
   "nazwa": "Gruyère",
   "trudnosc": "Zaawansowany",
+  "rodzaj": [
+   "twardy",
+   "podpuszczkowy dojrzewający",
+   "żółty"
+  ],
   "opis": "Gruyère to szwajcarski ser alpejski z kantonu Fribourg, znany od XII wieku. Charakteryzuje się kremową teksturą z małymi oczkami i kompleksowym, orzechowym smakiem. Ma status AOC i jest podstawą fondue oraz quiche.",
   "wydajnosc": "≈ 3 kg z 30 L mleka",
   "dojrzewanie": "5-12 miesięcy",
@@ -2634,6 +2733,11 @@
   "id": "emmental",
   "nazwa": "Emmental",
   "trudnosc": "Zaawansowany",
+  "rodzaj": [
+   "twardy",
+   "podpuszczkowy dojrzewający",
+   "żółty"
+  ],
   "opis": "Emmental (Emmentaler) to słynny szwajcarski ser z doliny Emme w kantonie Berno. Znany z charakterystycznych dużych oczek tworzonych przez bakterie propionowe. Jest jednym z największych serów świata - szwajcarskie bochny ważą 75–100 kg.",
   "wydajnosc": "≈ 4 kg z 40 L mleka",
   "dojrzewanie": "4-12 miesięcy",
@@ -2778,6 +2882,10 @@
   "id": "quartirolo",
   "nazwa": "Quartirolo Lombardo",
   "trudnosc": "Średni",
+  "rodzaj": [
+   "miękki",
+   "świeży"
+  ],
   "opis": "Quartirolo Lombardo to miękki ser z Lombardii o delikatnej, kremowej konsystencji i subtelnym, lekko kwaskowatym smaku. Nazwa pochodzi od \"quartirola\" — czwartego pokosu trawy, którym karmiono krowy wracające z alpejskich pastwisk jesienią. Ser należy do rodziny stracchino (od \"stracca\" — zmęczona krowa po zejściu z gór). Jan Licznerski opisał go w \"Praktycznym serowarstwie\" (1922) jako ser włoski o unikalnym procesie stufatury — gotowania parą, który nadaje mu kremową teksturę bez potrzeby prasowania. Quartirolo ma PDO od 1996 roku.",
   "wydajnosc": "≈ 0,8–1,0 kg z 8 L mleka",
   "dojrzewanie": "Młody: 5–10 dni · dojrzały: 30–60 dni",
@@ -2931,6 +3039,11 @@
   "id": "limburski",
   "nazwa": "Ser Limburski",
   "trudnosc": "Zaawansowany",
+  "rodzaj": [
+   "miękki",
+   "z mytą skórką",
+   "dojrzewający"
+  ],
   "opis": "Ser limburski (limburger) to miękki ser z mytą skórką, znany z intensywnego, przenikliwego zapachu i kremowej, rozlewnej konsystencji. Pochodzi z regionu Limburgii (pogranicze Belgii, Holandii i Niemiec). Charakterystyczną pomarańczowo-różową skórkę tworzą bakterie Brevibacterium linens, rozwijające się dzięki regularnemu myciu powierzchni roztworem solankowym. Jan Licznerski opisał go w \"Praktycznym serowarstwie\" (1922) jako ser \"który pachnie tak, że nie każdy wytrzyma\" — ale podał jeden z najdokładniejszych opisów jego produkcji w polskim piśmiennictwie.",
   "wydajnosc": "≈ 0,8–1,0 kg z 8 L mleka",
   "dojrzewanie": "4–8 tygodni (mycie skórki co 2–3 dni)",
@@ -3097,6 +3210,11 @@
   "id": "twarog",
   "nazwa": "Twaróg (ser biały)",
   "trudnosc": "Łatwy",
+  "rodzaj": [
+   "świeży",
+   "kwasowy",
+   "biały"
+  ],
   "opis": "Twaróg to najczęściej wytwarzany ser w Polsce i jednocześnie najprostszy — powstaje bez podpuszczki, wyłącznie przez ukwaszenie mleka. Bakterie fermentacji mlekowej obniżają pH do około 4,6, czyli do punktu izoelektrycznego kazeiny, w którym białko traci ładunek, przestaje wiązać wodę i wytrąca się ze skrzepem. Delikatne podgrzanie oddziela go od serwatki. Zależnie od zawartości tłuszczu mówimy o twarogu chudym, półtłustym lub tłustym, a zależnie od formy — o klinku, krajance albo twarogu wiaderkowym. To baza sernika, pierogów ruskich, leniwych, naleśników i domowego sera topionego.",
   "wydajnosc": "≈ 1–1,2 kg z 8 L mleka pełnego (chudy z odtłuszczonego: ok. 0,9 kg)",
   "dojrzewanie": "Gotowy po 1–2 dni od zaszczepienia (12–24 h ukwaszania + 2–6 h odciekania). Bez dojrzewania; najlepszy w pierwszych dniach",
@@ -3253,6 +3371,9 @@
   "id": "ser-topiony",
   "nazwa": "Ser Topiony (Parowany)",
   "trudnosc": "Łatwy",
+  "rodzaj": [
+   "topiony"
+  ],
   "opis": "Ser topiony (schmelzkäse) to produkt powstający z przetopienia dojrzałego sera z dodatkiem soli emulgujących i wody. Licznerski opisał go w \"Praktycznym serowarstwie\" (1922) jako sposób na \"uratowanie\" serów z wadami — zbyt kwaśnych, za twardych, z dziurami w niewłaściwych miejscach. Zamiast je wyrzucać, topiono je z masłem i solami emulgującymi, uzyskując produkt jednolity, trwały i łatwy do krojenia. Z recyklingu wad wyrósł globalny rynek wart miliardy — Licznerski opisał narodziny kategorii.",
   "wydajnosc": "≈ 500–600 g sera topionego z 500 g sera bazowego",
   "dojrzewanie": "Gotowy natychmiast (opcjonalnie: 1–3 dni w lodówce dla lepszej tekstury)",

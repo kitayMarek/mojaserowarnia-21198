@@ -53,12 +53,50 @@ const { outputFiles } = await build({
 const kod = outputFiles[0].text;
 const { recipesData, ramkaNazwyChronionej, WYKAZ_PRODUCENTOW_IJHARS } = await import(`data:text/javascript;base64,${Buffer.from(kod).toString("base64")}`);
 
+// Rodzaj sera (od 0.12.0, 19.12.2026, zgłoszenie testera: „ser twardy” nie znajdował Goudy, Cheddara ani Parmezanu,
+// bo przepisy nie miały pola z rodzajem, a liczyły się słowa z opisu). Pole jest tu, a nie w recipesData.ts,
+// bo służy tylko wyszukiwaniu w łączniku; eksport przeżywa każde wdrożenie. „żółty” to potoczne określenie
+// serów podpuszczkowych dojrzewających. Nowy przepis bez wpisu tutaj eksport odrzuca, żeby nie wypadł z wyszukiwania.
+const RODZAJE = {
+  korycinski: ["półtwardy", "podpuszczkowy dojrzewający", "żółty"],
+  asiago: ["twardy", "półtwardy", "podpuszczkowy dojrzewający", "żółty"],
+  caciotta: ["półtwardy", "podpuszczkowy dojrzewający", "żółty"],
+  dunlop: ["półtwardy", "podpuszczkowy dojrzewający", "żółty"],
+  feta_bulgarische: ["miękki", "biały", "solankowy"],
+  yorkshire: ["półtwardy", "podpuszczkowy dojrzewający", "żółty"],
+  gouda: ["twardy", "półtwardy", "podpuszczkowy dojrzewający", "żółty"],
+  cheddar: ["twardy", "podpuszczkowy dojrzewający", "żółty"],
+  mozzarella: ["świeży", "miękki", "parzony"],
+  camembert: ["miękki", "pleśniowy", "biała pleśń"],
+  halloumi: ["półtwardy", "świeży", "solankowy"],
+  brie: ["miękki", "pleśniowy", "biała pleśń"],
+  parmezan: ["twardy", "podpuszczkowy dojrzewający", "żółty"],
+  ricotta: ["świeży", "serwatkowy"],
+  mascarpone: ["świeży", "śmietankowy"],
+  "feta-grecka": ["miękki", "biały", "solankowy"],
+  gorgonzola: ["miękki", "pleśniowy", "niebieska pleśń"],
+  roquefort: ["pleśniowy", "niebieska pleśń"],
+  stilton: ["półtwardy", "pleśniowy", "niebieska pleśń"],
+  gruyere: ["twardy", "podpuszczkowy dojrzewający", "żółty"],
+  emmental: ["twardy", "podpuszczkowy dojrzewający", "żółty"],
+  quartirolo: ["miękki", "świeży"],
+  limburski: ["miękki", "z mytą skórką", "dojrzewający"],
+  twarog: ["świeży", "kwasowy", "biały"],
+  "ser-topiony": ["topiony"],
+};
+const bezRodzaju = recipesData.filter((r) => !RODZAJE[r.id]).map((r) => r.id);
+if (bezRodzaju.length) {
+  console.error(`Brak rodzaju sera w RODZAJE (scripts/eksport-przepisow-magazyn.mjs) dla: ${bezRodzaju.join(", ")}`);
+  process.exit(1);
+}
+
 // Tylko treść przepisu. Bez zdjęć, filmów i wartości odżywczych: model ich nie
 // potrzebuje, a każde pole to kontekst, za który płaci przy każdym wywołaniu.
 const przepisy = recipesData.map((r) => ({
   id: r.id,
   nazwa: r.name,
   trudnosc: r.difficulty,
+  rodzaj: RODZAJE[r.id],
   opis: r.description,
   wydajnosc: r.yield,
   dojrzewanie: r.ageTime,

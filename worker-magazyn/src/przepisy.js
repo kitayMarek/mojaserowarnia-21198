@@ -47,7 +47,9 @@ const slowaZapytania = (zapytanie) =>
   normalizuj(zapytanie).split(' ').filter((s) => s.length >= 2 && !NIC_NIE_ZNACZA.has(s)).map(rdzen);
 
 // Wagi pól: trafienie w nazwie mówi najwięcej.
+// Rodzaj sera (twardy, żółty, pleśniowy…) waży więcej niż opis: „ser twardy” ma dać Goudę i Parmezan, nie ser, w którego opisie pada słowo „twardy”.
 const POLA = [
+  [(p) => (p.rodzaj || []).join(' '), 6],
   [(p) => p.nazwa + ' ' + p.id, 5],
   [(p) => p.opis + ' ' + (p.zastosowanie || ''), 2],
   [(p) => [p.mleko, p.kultura_startowa, p.koagulant, ...p.kultury.map((k) => k.nazwa + ' ' + k.typ)].join(' '), 1],
@@ -74,6 +76,7 @@ function wiersz(p) {
     id: p.id,
     nazwa: p.nazwa,
     trudnosc: p.trudnosc,
+    rodzaj: p.rodzaj,
     wydajnosc: p.wydajnosc,
     dojrzewanie: p.dojrzewanie,
     opis: krotko(p.opis),
