@@ -40,6 +40,9 @@ const ZRODLA_ZAKRESOW = {
   // Jedna lista dla wszystkich trzech botów Anthropic (ClaudeBot, Claude-User,
   // Claude-SearchBot) — operator wystawia je pod wspólnym adresem.
   Anthropic: ['https://claude.com/crawling/bots.json'],
+  // Apple publikuje adresy Applebota w tym samym formacie (sprawdzone 21.12.2026, 200). Do tego dnia Applebot
+  // nie mial zadnej metody i kazda wizyta wychodzila jako niesprawdzona (55 tys. na mojagmina.org w 14 dni).
+  Apple: ['https://search.developer.apple.com/applebot.json'],
   // Perplexity oddaje te dwa adresy przez 302 (stan na 2026-09-04). fetch()
   // w Workers domyślnie podąża za przekierowaniem, więc działa — ale gdyby
   // kiedyś przestało, listy przyjdą puste i operator zacznie wychodzić NULL.
@@ -83,7 +86,7 @@ const BOTY = [
   //   i nie model — kategoria_bota() slusznie zostawia go w 'inne'.
   [/adidxbot/i,          'Microsoft',  'AdIdxBot'],
   [/Bingbot/i,           'Microsoft',  'Bingbot'],
-  [/Applebot/i,          'inny',       'Applebot'],
+  [/Applebot/i,          'Apple',      'Applebot'],
   [/Seznam-?Bot/i,       'inny',       'Seznam-Bot'],
   [/YandexBot|Yandex/i,  'inny',       'YandexBot'],
   [/Baiduspider/i,       'inny',       'Baiduspider'],
