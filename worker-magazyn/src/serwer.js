@@ -16,7 +16,7 @@ import { szukajPrzepisow, przepis, TRUDNOSCI } from './przepisy.js';
 import { SERWIS } from './serwis.js';
 
 // 0.11.0 (11.12.2026): linki do sklepów przez /idz/ z licznikiem kliknięć, pole strona_produktu_bez_licznika.
-export const WERSJA = '0.12.0';
+export const WERSJA = '0.12.1';
 export const TYTUL = 'Moja Serowarnia: kultury i przepisy na sery';
 
 // Hub danerolne.com wstawia te instrukcje do swoich bez pierwszego akapitu (Hub/src/moduly.js):

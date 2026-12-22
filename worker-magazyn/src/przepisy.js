@@ -14,7 +14,7 @@
  */
 
 import PRZEPISY from './przepisy-dane.json' with { type: 'json' };
-import { szukajKultur, kulturaZPrzepisu, LICENCJA, CENY_SPRAWDZONE_OD } from './kultury.js';
+import { szukajKultur, kulturaZPrzepisu, krotszyRdzen, LICENCJA, CENY_SPRAWDZONE_OD } from './kultury.js';
 
 const BAZA = 'https://mojaserowarnia.pl';
 // Ten sam znacznik co w kultury.js: licznik wejść zapisuje go jako "Magazyn".
@@ -92,12 +92,12 @@ const cytujJako = (p) =>
 export function szukajPrzepisow({ zapytanie, trudnosc, limit = 10 }) {
   const slowa = slowaZapytania(zapytanie);
   const trafione = [];
-  for (const p of PRZEPISY) {
-    if (trudnosc && p.trudnosc !== trudnosc) continue;
-    const wynik = slowa.length ? trafnosc(p, slowa) : 0;
-    if (wynik === null) continue;
-    trafione.push([p, wynik]);
-  }
+  const przejrzyj = (slowa) => PRZEPISY.filter((p) => !trudnosc || p.trudnosc === trudnosc)
+    .map((p) => [p, slowa.length ? trafnosc(p, slowa) : 0]).filter(([, wynik]) => wynik !== null);
+  trafione.push(...przejrzyj(slowa));
+  // „goudę” i „fety” nie trafiały w nazwę przepisu; krótszy rdzeń tylko, gdy żaden przepis nie pasuje nazwą ani rodzajem.
+  const krotsze = slowa.map(krotszyRdzen);
+  if (krotsze.some((s, i) => s !== slowa[i]) && !trafione.some(([, wynik]) => wynik >= 5)) trafione.splice(0, trafione.length, ...przejrzyj(krotsze));
   trafione.sort(([a, x], [b, y]) => y - x || a.nazwa.localeCompare(b.nazwa, 'pl'));
   const odpowiedz = {
     znaleziono: trafione.length,

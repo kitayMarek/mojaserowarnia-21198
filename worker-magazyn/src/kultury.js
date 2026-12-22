@@ -20,6 +20,7 @@
 import { culturesData } from '../../src/data/culturesDataComplete.ts';
 import { adresKultury, znajdzKulture, zaLitr } from '../../src/lib/adresKultury.ts';
 import { grupujPoSkladzie, rozbijSklad, czyLacinska, ladnyGatunek } from '../../src/lib/grupyKultur.ts';
+import { kulturyPrzepisow } from '../../src/data/kulturyPrzepisow.ts';
 
 const BAZA = 'https://mojaserowarnia.pl';
 
@@ -89,6 +90,12 @@ function rdzen(slowo) {
   if (slowo.length === 6) return slowo.slice(0, 5);
   return slowo;
 }
+
+/**
+ * Krótszy rdzeń na drugą próbę, tylko gdy pierwsza nic nie dała: "goudy", "goudę" i "fety" gubiły "gouda" i "feta",
+ * bo słów do pięciu liter rdzen() nie skraca (22.12.2026, "kultury do goudy" dawało zero).
+ */
+export const krotszyRdzen = (s) => (/^[a-z]{3,4}[aeiouy]$/.test(s) ? s.slice(0, -1) : s);
 
 function slowaZapytania(zapytanie) {
   return normalizuj(zapytanie)
@@ -203,6 +210,48 @@ function poCenieZaLitr(a, b) {
   return x - y;
 }
 
+// Kultury z przepisów, których nie sprzedaje żaden sklep z bazy. Zamienniki z tej samej mapy, co lista zakupów na stronie
+// przepisu (kulturyPrzepisow.ts, pole wOryginale), więc łącznik nie wskazuje niczego, czego nie ma na stronie.
+const POZA_BAZA = [
+  { nazwa: 'Flora Danica', wzor: /floradanica/, strona: `${BAZA}/kultury/flora-danica?${ZNACZNIK}` },
+  { nazwa: 'MM 100', wzor: /mm100/ },
+  { nazwa: 'MA 011', wzor: /ma011/ },
+  { nazwa: 'R-704', wzor: /r704/ },
+  { nazwa: 'Propionic Shermanii', wzor: /propionicshermanii/ },
+];
+
+function zamiennikiSpozaBazy(zapytanie) {
+  const p = POZA_BAZA.find((x) => x.wzor.test(ciagla(zapytanie)));
+  if (!p) return null;
+  let sery = Object.entries(kulturyPrzepisow).map(([ser, m]) => [ser, m.role.filter((r) => r.wOryginale?.includes(p.nazwa)).flatMap((r) => r.kultury.map((k) => k.nazwa))]).filter(([, k]) => k.length);
+  // "MM100 do camemberta": tylko zamienniki do tego sera.
+  const slowa = slowaZapytania(zapytanie).map(krotszyRdzen);
+  const wybrane = sery.filter(([ser]) => normalizuj(ser).split(' ').some((w) => slowa.some((s) => s.length >= 3 && w.startsWith(s))));
+  if (wybrane.length) sery = wybrane;
+  const doSera = new Map();
+  for (const [ser, nazwy] of sery) for (const n of nazwy) {
+    const adres = adresKultury(n);
+    doSera.set(adres, [...(doSera.get(adres) ?? []), ser]);
+  }
+  return { ...p, doSera };
+}
+
+// Pytania o coś, co nie jest kulturą bakteryjną: krótkie wyjaśnienie i strona zamiast samego "brak trafień".
+const NIE_KULTURA = [
+  { temat: 'podpuszczka', wzor: /^podpuszczk(?!ow)[a-z]*$/, zawsze: true, tekst: 'Podpuszczka to enzym ścinający mleko, a nie kultura bakteryjna, więc w tej bazie jej nie ma. Porównanie podpuszczek i sklepów jest na stronie.', strona: 'gdzie-kupic-podpuszczke.html' },
+  { temat: 'chlorek wapnia', wzor: /^(?:chlor\w* wapni\w*|cacl2|cacl 2)/, tekst: 'Chlorek wapnia to dodatek do mleka, a nie kultura bakteryjna, więc w tej bazie go nie ma. Ile go dodać i kiedy, jest na stronie.', strona: 'chlorek-wapnia-do-mleka.html' },
+  { temat: 'lipaza', wzor: /^lipaz\w*$/, tekst: 'Lipaza to enzym rozkładający tłuszcz, a nie kultura bakteryjna, i nie ma jej w tej bazie.', strona: 'slownik.html#lipaza' },
+  { temat: 'kwas cytrynowy', wzor: /^kwas\w* cytrynow\w*/, tekst: 'Kwas cytrynowy to nie kultura bakteryjna. W przepisie na mozzarellę jest drogą zamiast kultury: ok. 7 g na 4 l mleka, do kupienia w sklepie spożywczym.', strona: 'przepisy/mozzarella' },
+  { temat: 'ricotta', wzor: /^ricott\w*$/, tekst: 'Ricottę robi się bez kultury bakteryjnej, to ser kwasowy. Składniki są w przepisie.', strona: 'przepisy/ricotta' },
+  { temat: 'mascarpone', wzor: /^mascarpone$/, tekst: 'Mascarpone robi się bez kultury bakteryjnej, to ser kwasowy. Składniki są w przepisie.', strona: 'przepisy/mascarpone' },
+  { temat: 'halloumi', wzor: /^halloumi$/, tekst: 'Halloumi tradycyjnie robi się bez kultury starterowej, na samej podpuszczce. Składniki są w przepisie.', strona: 'przepisy/halloumi' },
+];
+const linkStrony = (s) => { const [sciezka, kotwica] = s.split('#'); return `${BAZA}/${sciezka}?${ZNACZNIK}${kotwica ? `#${kotwica}` : ''}`; };
+const nieKultura = (zapytanie) => {
+  const t = normalizuj(zapytanie).split(' ').filter((s) => s && !NIC_NIE_ZNACZA.has(s)).join(' ');
+  return NIE_KULTURA.find((x) => x.wzor.test(t)) ?? null;
+};
+
 export function szukajKultur({ zapytanie, typ, temperatura, sklep, sortuj = 'trafnosc', limit = 10 }) {
   const slowa = slowaZapytania(zapytanie);
   if (slowa.length === 0 && !typ && temperatura == null && !sklep) {
@@ -214,8 +263,14 @@ export function szukajKultur({ zapytanie, typ, temperatura, sklep, sortuj = 'tra
     };
   }
 
+  const obok = nieKultura(zapytanie);
+  const wyjasnienie = obok ? { wyjasnienie: { temat: obok.temat, tekst: obok.tekst, strona: linkStrony(obok.strona) } } : null;
+  // "podpuszczka" trafiała w opisy "sery twarogowo-podpuszczkowe" i zwracała kultury, o które nikt nie pytał.
+  if (obok?.zawsze) return { znaleziono: 0, pokazano: 0, wyniki: [], ...wyjasnienie, ...stopka() };
+
+  let trafione = [];
   let pominieteBezTemperatury = 0;
-  const trafione = [];
+  const przejrzyj = (slowa, wlasnyWynik) => { trafione = []; pominieteBezTemperatury = 0;
   for (const k of culturesData) {
     if (typ && k.type !== typ) continue;
     if (sklep && k.shop !== sklep) continue;
@@ -224,13 +279,19 @@ export function szukajKultur({ zapytanie, typ, temperatura, sklep, sortuj = 'tra
       if (!z) { pominieteBezTemperatury++; continue; }
       if (temperatura < z[0] - 1 || temperatura > z[1] + 1) continue;
     }
-    const wynik = slowa.length ? trafnosc(k, slowa) : 0;
+    const wynik = wlasnyWynik ? wlasnyWynik(k) : slowa.length ? trafnosc(k, slowa) : 0;
     if (wynik === null) continue;
     trafione.push([k, wynik]);
-  }
+  } };
+  przejrzyj(slowa);
+  const krotsze = slowa.map(krotszyRdzen);
+  if (!trafione.length && krotsze.some((s, i) => s !== slowa[i])) przejrzyj(krotsze);
+  // Kultura spoza polskich sklepów: zamienniki z listy zakupów, te do większej liczby serów wyżej.
+  const poza = !trafione.length && zapytanie ? zamiennikiSpozaBazy(zapytanie) : null;
+  if (poza) przejrzyj([], (k) => poza.doSera.get(adresKultury(k.name))?.length ?? null);
 
   trafione.sort(([a, x], [b, y]) => (sortuj === 'cena_za_litr' ? poCenieZaLitr(a, b) : y - x || poCenieZaLitr(a, b)));
-  const pokaz = trafione.slice(0, limit).map(([k]) => wiersz(k));
+  const pokaz = trafione.slice(0, limit).map(([k]) => (poza ? { ...wiersz(k), zamiennik_do_sera: poza.doSera.get(adresKultury(k.name)) } : wiersz(k)));
 
   const odpowiedz = {
     znaleziono: trafione.length,
@@ -238,7 +299,9 @@ export function szukajKultur({ zapytanie, typ, temperatura, sklep, sortuj = 'tra
     sortowanie: sortuj,
     wyniki: pokaz,
   };
-  if (trafione.length === 0) {
+  if (poza) odpowiedz.zamiast = { szukano: poza.nazwa, uwaga: `Kultury ${poza.nazwa} nie sprzedaje żaden sklep z bazy. Wyniki to nie ona, tylko kultury z polskich sklepów, które polecamy w zamian do serów z pola zamiennik_do_sera.`, ...(poza.strona ? { strona: poza.strona } : {}) };
+  if (trafione.length === 0 && wyjasnienie) Object.assign(odpowiedz, wyjasnienie);
+  else if (trafione.length === 0) {
     odpowiedz.podpowiedz = 'Brak trafień. Spróbuj krótszego zapytania (np. sama nazwa sera) albo filtra typ. Każde słowo zapytania musi wystąpić w nazwie, zastosowaniu, typie albo składzie.';
   }
   if (pominieteBezTemperatury) {
